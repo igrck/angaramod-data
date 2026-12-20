@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-20T12:33:37Z",
+ "generatedAt": "2026-12-20T13:52:02Z",
  "events": [
   {
    "id": "abb-halacli-mehmet-aga-konagi",
@@ -12,14 +12,13 @@
    "venue": {
     "name": "Kültür ve Sanat Merkezi"
    },
-   "imageURL": "https://kultursanat.ankara.bel.tr/storage/events/ObteEK3bsV4A4NWDWVEDslMWiNo2Yt5aXRBYiG1K.jpg",
    "offers": [
     {
      "source": "Ankara Büyükşehir Kültür Sanat",
      "url": "https://kultursanat.ankara.bel.tr/event/halacli-mehmet-aga-konagi"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "abb-beygir-gucu-sergisi-esat-hal-galeride",
@@ -34,7 +33,6 @@
    "venue": {
     "name": "Kültür ve Sanat Merkezi"
    },
-   "imageURL": "https://kultursanat.ankara.bel.tr/storage/events/pzzXYTir4l0vEMwvECtY1Nm3LHNxYl6ZjeEaxMpC.jpg",
    "isFree": true,
    "offers": [
     {
@@ -42,7 +40,7 @@
      "url": "https://kultursanat.ankara.bel.tr/event/beygir-gucu-sergisi-esat-hal-galeride"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "abb-yalan-makinesi-komedi",
@@ -54,14 +52,13 @@
    "venue": {
     "name": "Kültür ve Sanat Merkezi"
    },
-   "imageURL": "https://kultursanat.ankara.bel.tr/storage/events/lRYDKfSrI1hwrvpl7EAjTbjk6v2kaRRZ7VhITYFV.jpg",
    "offers": [
     {
      "source": "Biletinial",
      "url": "https://biletinial.com/tr-tr/tiyatro/yalan-makinasi-abb"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5ATKD",
@@ -77,7 +74,6 @@
     "name": "Atakule Çim Teras",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5ATKD-GORSEL.png",
    "isFree": false,
    "offers": [
     {
@@ -86,7 +82,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5ATKF",
@@ -103,7 +99,6 @@
     "name": "Atakule Event Hall",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5ATKE-GORSEL.png",
    "isFree": false,
    "offers": [
     {
@@ -112,7 +107,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5FRS2",
@@ -125,7 +120,6 @@
     "name": "Congresium Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/kuzeymasali-16-11-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -134,7 +128,7 @@
      "price": 806.5
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5PE27",
@@ -147,7 +141,6 @@
     "name": "Congresium Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/nutcrackerank_guncel_19201080_27112026.png",
    "isFree": false,
    "offers": [
     {
@@ -156,7 +149,7 @@
      "price": 2795.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bt-1ehn",
@@ -170,7 +163,6 @@
     "district": "Çankaya",
     "address": "71 Büklüm Cd."
    },
-   "imageURL": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65435/1920x1080.jpg",
    "isFree": false,
    "offers": [
     {
@@ -180,30 +172,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
-  },
-  {
-   "id": "eio-322566",
-   "title": "Hello Kitty ve Kuromi",
-   "summary": "Neşeli bir piknik, sürpriz bir doğum günü partisi ve heyecan dolu bir rap yarışması! Hello Kitty ve arkadaşlarının birlikte geçirecekleri gün için harika planları vardır. Ancak Kuromi’nin…",
-   "category": "family",
-   "tags": [
-    "Çocuk Tiyatrosu"
-   ],
-   "startsAt": "2026-12-20T16:00:00+03:00",
-   "venue": {
-    "name": "Elya Center Avm",
-    "district": "Çankaya",
-    "address": "Konutkent, Dumlupınar Blv. No:399"
-   },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/hello-kitty-ve-kuromi-322566.avif",
-   "offers": [
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/322566/hello-kitty-ve-kuromi"
-    }
-   ],
-   "updatedAt": "2026-11-26T17:44:05Z"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "tvf-20261220-zeren-spor-aras-kargo",
@@ -220,35 +189,12 @@
      "url": "https://tvf.org.tr/lig/sultanlar-ligi"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
-   "id": "eio-323905",
-   "title": "Ankara Açık Büfe Mum Workshop - Ankara Mum Atölyesi",
-   "summary": "Bu kez ne yapacağına biz değil, sen karar veriyorsun! Birbirinden renkli çiçekler, meyveler, kurdeleler, kalpler, deniz kabukları, doğal süslemeler ve çok daha fazlası... Tıpkı bir açık büfede olduğu…",
-   "category": "workshop",
-   "tags": [
-    "Hobi & Yaşam Tarzı"
-   ],
-   "startsAt": "2026-12-20T16:30:00+03:00",
-   "venue": {
-    "name": "Bo Essences & Workshop Studio",
-    "district": "Yenimahalle",
-    "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
-   },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-323905.avif",
-   "offers": [
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/323905/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi"
-    }
-   ],
-   "updatedAt": "2026-12-01T17:26:08Z"
-  },
-  {
-   "id": "bx-53391",
+   "id": "eio-320067",
    "title": "Heykel - Tilki Mumluk",
-   "summary": "Kendi Heykelinizi Şekillendirin! Keyifli bir ortamda, harika müzikler eşliğinde, kendi ellerinizle üç boyutlu bir eser yaratmanın büyüsünü keşfedin. Masterpiece, sanatla dolu bir deneyim atölyesi ve…",
+   "summary": "Kendi Heykelinizi Şekillendirin!Keyifli bir ortamda, harika müzikler eşliğinde, kendi ellerinizle üç boyutlu bir eser yaratmanın büyüsünü keşfedin. Masterpiece, sanatla dolu bir deneyim atölyesi ve…",
    "category": "workshop",
    "tags": [
     "Sanat"
@@ -259,28 +205,18 @@
     "district": "Çankaya",
     "address": "Mutlukent Mah. Doğan Taşdelen Bulv. No: 97-A35 K:2 Galleria Avm"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/53062-bu26tilki.png",
-   "isFree": false,
    "offers": [
-    {
-     "source": "Biletix",
-     "url": "https://www.biletix.com/etkinlik/53391/TURKIYE/tr/other-heykel-tilki-mumluk-20-12-2026-ankara",
-     "price": 475.0
-    },
     {
      "source": "etkinlik.io",
      "url": "https://etkinlik.io/etkinlik/320067/heykel-tilki-mumluk"
     }
    ],
-   "updatedAt": "2026-11-17T20:41:03Z",
-   "aliases": [
-    "eio-320067"
-   ]
+   "updatedAt": "2026-11-17T20:41:03Z"
   },
   {
-   "id": "bx-53304",
+   "id": "eio-321013",
    "title": "Resim - Starry Autumn",
-   "summary": "Kendi Sanat Yağlıboya Tablonuzu Yaratın! Keyifli bir ortamda, harika müzikler eşliğinde, sonunda sizi bile şaşırtacak bir yağlıboya tablo yaratmaya ne dersiniz? Masterpiece, sanatla dolu bir deneyim…",
+   "summary": "Kendi Sanat Yağlıboya Tablonuzu Yaratın!Keyifli bir ortamda, harika müzikler eşliğinde, sonunda sizi bile şaşırtacak bir yağlıboya tablo yaratmaya ne dersiniz? Masterpiece, sanatla dolu bir deneyim…",
    "category": "workshop",
    "tags": [
     "Sanat"
@@ -291,23 +227,13 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/53173-BU27.png",
-   "isFree": false,
    "offers": [
-    {
-     "source": "Biletix",
-     "url": "https://www.biletix.com/etkinlik/53304/TURKIYE/tr/other-resim-starry-autumn-20-12-2026-ankara",
-     "price": 475.0
-    },
     {
      "source": "etkinlik.io",
      "url": "https://etkinlik.io/etkinlik/321013/resim-starry-autumn"
     }
    ],
-   "updatedAt": "2026-11-23T20:58:07Z",
-   "aliases": [
-    "eio-321013"
-   ]
+   "updatedAt": "2026-11-23T20:58:07Z"
   },
   {
    "id": "eio-322702",
@@ -324,7 +250,6 @@
     "district": "Çankaya",
     "address": "Konutkent, Dumlupınar Blv. No:399"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/soz-mu-322702.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -347,7 +272,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/parfum-workshop-ankara-parfum-atolyesi-323258.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -370,7 +294,6 @@
     "district": "Çayyolu",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5MS0P-cimri.png",
    "isFree": false,
    "offers": [
     {
@@ -402,7 +325,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/8/the-nutcracker-findikkiran-balesi-299851.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -425,7 +347,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5VY04-dktt-1920.png",
    "isFree": false,
    "offers": [
     {
@@ -457,7 +378,6 @@
     "district": "Çankaya",
     "address": "Konutkent, Dumlupınar Blv. No:399"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/la-bize-her-angara-322707.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -480,7 +400,6 @@
     "district": "Çankaya",
     "address": "Erzurum, Talatpaşa Blv 156D"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/milenaya-mektuplar-320774.jpg",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -503,7 +422,6 @@
     "name": "Etimesgut Belediyesi Korkut Ata Kültür ve Kongre Merkezi",
     "district": "Etimesgut"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/Shirleyguncel2025su.jpg",
    "offers": [
     {
      "source": "Biletix",
@@ -532,7 +450,6 @@
     "name": "Etimesgut 100. Yıl Cumhuriyet Kültür ve Sanat Merkezi",
     "district": "Etimesgut"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5QF9M_26su.png",
    "isFree": false,
    "offers": [
     {
@@ -564,7 +481,6 @@
     "district": "Kavaklıdere",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5K7DB-gorsel.png",
    "isFree": false,
    "offers": [
     {
@@ -596,7 +512,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5BDGQ-bu27.png",
    "isFree": false,
    "offers": [
     {
@@ -629,7 +544,6 @@
     "district": "Çankaya",
     "address": "Mustafa Kemal, 2123. Cad. No:2 D:424"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/wonderluma-320241.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -652,7 +566,6 @@
     "district": "Çankaya",
     "address": "Tunus Cad. No:66 Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5HMCD-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -685,7 +598,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/kuzeymasali-16-11-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -717,7 +629,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-324898.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -740,7 +651,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/parfum-workshop-ankara-parfum-atolyesi-324922.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -763,7 +673,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-324899.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -784,7 +693,6 @@
     "district": "Çankaya",
     "address": "Meşrutiyet, Selanik Cd No:70, 06420 Çankaya/Ankara, Türkiye"
    },
-   "imageURL": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65506/1920x1080.jpg",
    "isFree": false,
    "offers": [
     {
@@ -794,7 +702,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bt-1eqq",
@@ -808,7 +716,6 @@
     "district": "Çankaya",
     "address": "Güvenevler, Cinnah Caddesi No:10, Çankaya/Ankara, Türkiye"
    },
-   "imageURL": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65762/1920x1080.jpg",
    "isFree": false,
    "offers": [
     {
@@ -818,7 +725,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-324923",
@@ -834,7 +741,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/parfum-workshop-ankara-parfum-atolyesi-324923.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -857,7 +763,6 @@
     "district": "Çankaya",
     "address": "Kule Vale Katı, Çankaya, Atakule"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/eslesmeli-kis-tadimi-325493.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -880,7 +785,6 @@
     "district": "Altındağ",
     "address": "ULUS, Vakıf Apartmanı No:8, Çirmen Sokak, İstiklal Caddesi"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/raporlu-catlak-320486.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -903,7 +807,6 @@
     "district": "Çankaya",
     "address": "Bahçelievler, Azerbaycan Cd. No:23, 06490"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/ankara-stand-up-gecesi-320802.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -926,7 +829,6 @@
     "district": "Çankaya",
     "address": "Konur Sk. No:26"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/acik-mikrofon-stand-up-322134.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -950,7 +852,6 @@
     "district": "Çankaya",
     "address": "Mustafa Kemal, 2123. Cad. No:2 D:424"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/wonderluma-320242.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -974,7 +875,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/kuzeymasali-16-11-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -1006,7 +906,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-324900.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1029,7 +928,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/parfum-workshop-ankara-parfum-atolyesi-324924.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1052,7 +950,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-324901.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1075,7 +972,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/parfum-workshop-ankara-parfum-atolyesi-324925.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1098,7 +994,6 @@
     "district": "Çankaya",
     "address": "Erzurum, Talatpaşa Blv 156D"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/bir-delinin-hatira-defteri-oguzhan-karadavut-320761.png",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1121,7 +1016,6 @@
     "district": "Çayyolu",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5MS2026.png",
    "isFree": false,
    "offers": [
     {
@@ -1153,7 +1047,6 @@
     "district": "Çankaya",
     "address": "Kavaklıdere, Konur Sok. 73/B, 06640"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/terapi-stand-up-3lu-sov-322131.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1176,7 +1069,6 @@
     "district": "Kavaklıdere",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5K7DC-gorsel.png",
    "isFree": false,
    "offers": [
     {
@@ -1209,7 +1101,6 @@
     "district": "Çankaya",
     "address": "Mustafa Kemal, 2123. Cad. No:2 D:424"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/wonderluma-320243.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1233,7 +1124,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/kuzeymasali-16-11-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -1265,7 +1155,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-324902.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1288,7 +1177,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/parfum-workshop-ankara-parfum-atolyesi-324926.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1311,7 +1199,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-324903.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1334,7 +1221,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/parfum-workshop-ankara-parfum-atolyesi-324927.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1357,7 +1243,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/kuzeye-dogru45245.jpg",
    "isFree": false,
    "offers": [
     {
@@ -1389,7 +1274,6 @@
     "district": "Çankaya",
     "address": "Erzurum, Talatpaşa Blv 156D"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/bir-delinin-hatira-defteri-oguzhan-karadavut-320762.png",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1412,7 +1296,6 @@
     "district": "Çankaya",
     "address": "Bahçelievler, Azerbaycan Cd. No:23, 06490"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/iliskisel-geyik-talk-show-326408.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1435,7 +1318,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5BDGI-juke.png",
    "offers": [
     {
      "source": "Biletix",
@@ -1466,7 +1348,6 @@
     "district": "Çankaya",
     "address": "Mustafa Kemal, 2123. Cad. No:2 D:424"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/wonderluma-320244.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1489,7 +1370,6 @@
     "district": "Kızılay",
     "address": "KIZILAY, Yenişehir Postanesi Karşısı Tüpgeçit Ayağı"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/4MGE2-murat-2025bu.jpg",
    "isFree": false,
    "offers": [
     {
@@ -1521,7 +1401,6 @@
     "district": "Kavaklıdere",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/emrenlbntoglu5HO55.png",
    "isFree": false,
    "offers": [
     {
@@ -1554,7 +1433,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/kuzeymasali-16-11-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -1586,7 +1464,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-324904.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1609,7 +1486,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/parfum-workshop-ankara-parfum-atolyesi-324928.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1632,7 +1508,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-324905.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1656,7 +1531,6 @@
     "district": "Çankaya",
     "address": "Hilal, 701. Sk. 23/A, 06550 Çankaya/Ankara, Türkiye"
    },
-   "imageURL": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65760/1920x1080.jpg",
    "isFree": false,
    "offers": [
     {
@@ -1666,7 +1540,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bt-1eeg",
@@ -1680,7 +1554,6 @@
     "district": "Çankaya",
     "address": "Meşrutiyet, Selanik Caddesi No:70, Çankaya/Ankara, Türkiye"
    },
-   "imageURL": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65320/1920x1080.jpg",
    "isFree": false,
    "offers": [
     {
@@ -1690,7 +1563,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-324929",
@@ -1706,7 +1579,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/parfum-workshop-ankara-parfum-atolyesi-324929.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1729,7 +1601,6 @@
     "district": "Çankaya",
     "address": "Mutlukent Mah. Doğan Taşdelen Bulv. No: 97-A35 K:2 Galleria Avm"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/53408-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -1762,7 +1633,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/yilbasisusleri-914.jpg",
    "isFree": false,
    "offers": [
     {
@@ -1794,7 +1664,6 @@
     "district": "Çankaya",
     "address": "Erzurum, Talatpaşa Blv 156D"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/bir-delinin-hatira-defteri-oguzhan-karadavut-320763.png",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1817,7 +1686,6 @@
     "district": "Çankaya",
     "address": "Bahçelievler, Azerbaycan Cd. No:23, 06490"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/ankara-stand-up-gecesi-320803.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1840,7 +1708,6 @@
     "district": "Çankaya",
     "address": "Bahçelievler, Azerbaycan Cd. No:23, 06490"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/psikolog-esliginde-vision-board-atolyesi-325126.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1863,7 +1730,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5DSZZmertdemir-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -1896,7 +1762,6 @@
     "district": "Çankaya",
     "address": "Mustafa Kemal, 2123. Cad. No:2 D:424"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/wonderluma-320245.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1920,7 +1785,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/kuzeymasali-16-11-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -1952,7 +1816,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-323906.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -1973,7 +1836,6 @@
     "district": "Yenimahalle",
     "address": "Prof. Dr. Ahmet Taner Kışlalı, 2811. Caddesi no 50, Çankaya/Ankara, Türkiye"
    },
-   "imageURL": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65141/1920x1080.jpg",
    "isFree": false,
    "offers": [
     {
@@ -1983,7 +1845,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-323259",
@@ -1999,7 +1861,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/parfum-workshop-ankara-parfum-atolyesi-323259.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -2023,7 +1884,6 @@
     "district": "Çankaya",
     "address": "Tunus Cd. No:20 Kavaklıdere"
    },
-   "imageURL": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65716/1920x1080.jpg",
    "isFree": false,
    "offers": [
     {
@@ -2033,7 +1893,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-323907",
@@ -2049,7 +1909,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-323907.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -2070,7 +1929,6 @@
     "district": "Çankaya",
     "address": "Üniversiteler, ODTÜ Kampüsü, Çankaya/Ankara, Türkiye"
    },
-   "imageURL": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65756/1920x1080.jpg",
    "isFree": false,
    "offers": [
     {
@@ -2080,7 +1938,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bt-1etr",
@@ -2097,7 +1955,6 @@
     "district": "Çankaya",
     "address": "Kavaklıdere Mah. Tunus Cad. No:14/A"
    },
-   "imageURL": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65871/1920x1080.jpg",
    "isFree": false,
    "offers": [
     {
@@ -2107,7 +1964,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bt-1egy",
@@ -2124,7 +1981,6 @@
     "district": "Çankaya",
     "address": "Kavaklıdere Mah. Tunus Cad. No:14/A"
    },
-   "imageURL": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65410/1920x1080.jpg",
    "isFree": false,
    "offers": [
     {
@@ -2134,7 +1990,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bt-1enl",
@@ -2148,7 +2004,6 @@
     "district": "Çankaya",
     "address": "Gaziosmanpaşa, Şht. Ömer Haluk Sipahioğlu Sk., Çankaya/Ankara, Türkiye"
    },
-   "imageURL": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65649/1920x1080.jpg",
    "isFree": false,
    "offers": [
     {
@@ -2158,7 +2013,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-323260",
@@ -2174,7 +2029,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/parfum-workshop-ankara-parfum-atolyesi-323260.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -2196,7 +2050,6 @@
     "name": "Masterpiece Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/cifte-kumrular45249.jpg",
    "isFree": false,
    "offers": [
     {
@@ -2227,7 +2080,6 @@
     "name": "Masterpiece Ümitköy",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/53400-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -2257,7 +2109,6 @@
     "district": "Çankaya",
     "address": "Kavaklıdere, Tahran Cd. Ankara Hiltonsa no: 12/1, 06690 Çankaya/Ankara"
    },
-   "imageURL": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65413/1920x1080.jpg",
    "isFree": false,
    "offers": [
     {
@@ -2267,7 +2118,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5LA78",
@@ -2282,7 +2133,6 @@
     "name": "Günay Restaurant Ankara",
     "district": "Gölbaşı"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6LW04-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -2314,7 +2164,6 @@
     "district": "Çankaya",
     "address": "Oran, 235, Panora, AVM, Turan Güneş Blv. No:182, 06450"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/hisseli-15-9-26-su.png",
    "isFree": false,
    "offers": [
     {
@@ -2346,7 +2195,6 @@
     "district": "Çankaya",
     "address": "Konutkent, Dumlupınar Blv. No:399"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/kac-baba-kac-320728.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -2369,7 +2217,6 @@
     "district": "Çankaya",
     "address": "Erzurum, Talatpaşa Blv 156D"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/milenaya-mektuplar-320775.jpg",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -2392,7 +2239,6 @@
     "district": "Çankaya",
     "address": "Altınsoy Cad. No:3 06101"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5IB11-BU27-NEW.png",
    "isFree": false,
    "offers": [
     {
@@ -2419,14 +2265,13 @@
    "venue": {
     "name": "Kültür ve Sanat Merkezi"
    },
-   "imageURL": "https://kultursanat.ankara.bel.tr/storage/events/2vyKQe43fHJItCunlzFVn4AuwKJcg2x2KvSrIdlg.jpg",
    "offers": [
     {
      "source": "Biletinial",
      "url": "https://biletinial.com/tr-tr/tiyatro/seb-i-arus-"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-315587",
@@ -2442,7 +2287,6 @@
     "district": "Çankaya",
     "address": "Güvenevler Mahallesi, Cinnah Caddesi, Farabi Sk. 39/A, 06690"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/10/3lu-stand-up-gecesi-falan-315587.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -2465,7 +2309,6 @@
     "district": "Çayyolu",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/4CZ83-bosanmateklifi.jpg",
    "isFree": false,
    "offers": [
     {
@@ -2497,7 +2340,6 @@
     "district": "Yenimahalle",
     "address": "Urankent Girişi, No: 50"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/10/hayrettin-ile-kaos-night-313763.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -2520,7 +2362,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5mn26_afifee.png",
    "isFree": false,
    "offers": [
     {
@@ -2552,7 +2393,6 @@
     "district": "Çankaya",
     "address": "Konur Sk. No:26"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/alti-ustu-stand-up-gecesi-322067.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -2576,7 +2416,6 @@
     "district": "Çankaya",
     "address": "Mustafa Kemal, 2123. Cad. No:2 D:424"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/wonderluma-320246.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -2599,7 +2438,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/celikjojo-1-10-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -2631,7 +2469,6 @@
     "district": "Çankaya",
     "address": "Bahçelievler Mah. Azerbaycan Cad. No:41 Bahçelievler"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5OT9D-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -2663,7 +2500,6 @@
     "district": "Çankaya",
     "address": "Tunus Cad. No:66 Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5HKF0_19201080.png",
    "isFree": false,
    "offers": [
     {
@@ -2696,7 +2532,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/kuzeymasali-16-11-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -2728,7 +2563,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-323908.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -2751,7 +2585,6 @@
     "district": "Yenimahalle",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/kucuk-prens-320477.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -2774,7 +2607,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/53401-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -2809,7 +2641,6 @@
     "district": "Çankaya",
     "address": "Oran, 235, Panora, AVM, Turan Güneş Blv. No:182, 06450"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5FFSZ-findikkiran.png",
    "isFree": false,
    "offers": [
     {
@@ -2841,7 +2672,6 @@
     "district": "Çankaya",
     "address": "Konutkent, Dumlupınar Blv. No:399"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/garfield-322569.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -2864,7 +2694,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/parfum-workshop-ankara-parfum-atolyesi-323261.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -2887,7 +2716,6 @@
     "district": "Çankaya",
     "address": "Bestekar Cad. 32/12 Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/madam-bovary-320360.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -2911,7 +2739,6 @@
     "district": "Yenimahalle",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/pamuk-prenses-ve-sihirli-ayna-320465.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -2934,7 +2761,6 @@
     "district": "Çankaya",
     "address": "Oran, 235, Panora, AVM, Turan Güneş Blv. No:182, 06450"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/8/findikkiranin-sihirli-dunyasi-bale-gosterisi-302259.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -2957,7 +2783,6 @@
     "district": "Çankaya",
     "address": "Lizbon Caddesi 48/B Öveçler"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/10/lady-macbeth-313258.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -2980,7 +2805,6 @@
     "district": "Çankaya",
     "address": "Konutkent, Dumlupınar Blv. No:399"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/stitch-322723.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3003,7 +2827,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-323909.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3026,7 +2849,6 @@
     "district": "Çankaya",
     "address": "Bestekar Cad. 32/12 Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/ask-ve-gurur-320363.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3049,7 +2871,6 @@
     "district": "Çankaya",
     "address": "Lizbon Caddesi 48/B Öveçler"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/10/gece-yarisi-kutuphanesi-313260.png",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3072,7 +2893,6 @@
     "district": "Çankaya",
     "address": "Bahçelievler, Azerbaycan Cd. No:23, 06490"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/psikolog-esliginde-vision-board-atolyesi-325127.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3095,7 +2915,6 @@
     "district": "Çankaya",
     "address": "Bestekar Cad. 32/12 Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5R316bu26.png",
    "isFree": false,
    "offers": [
     {
@@ -3127,7 +2946,6 @@
     "district": "Çankaya",
     "address": "Lizbon Caddesi 48/B Öveçler"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/10/kurk-mantolu-madonna-313261.png",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3148,7 +2966,6 @@
     "district": "Çankaya",
     "address": "Kavaklıdere, Tunus Caddesi 50/B, Çankaya/Ankara, Türkiye"
    },
-   "imageURL": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65653/1920x1080.jpg",
    "isFree": false,
    "offers": [
     {
@@ -3158,7 +2975,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bt-1epr",
@@ -3172,7 +2989,6 @@
     "district": "Çankaya",
     "address": "Gaziosmanpaşa, Şht. Ömer Haluk Sipahioğlu Sk., Çankaya/Ankara, Türkiye"
    },
-   "imageURL": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65727/1920x1080.jpg",
    "isFree": false,
    "offers": [
     {
@@ -3182,7 +2998,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bt-1ep6",
@@ -3199,7 +3015,6 @@
     "district": "Çankaya",
     "address": "İşçi Blokları Mah. 1536. Sok. No 7"
    },
-   "imageURL": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65706/1920x1080.jpg",
    "isFree": false,
    "offers": [
     {
@@ -3209,7 +3024,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5ZEA5",
@@ -3225,7 +3040,6 @@
     "district": "Altındağ",
     "address": "Hamam Arkası Sakarya Mah. Basamaklı Sok. No:3"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5ZEA5-GORSEL.png",
    "isFree": false,
    "offers": [
     {
@@ -3257,7 +3071,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/parfum-workshop-ankara-parfum-atolyesi-323262.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3280,7 +3093,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/53408-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -3312,7 +3124,6 @@
     "district": "Çankaya",
     "address": "Mutlukent Mah. Doğan Taşdelen Bulv. No: 97-A35 K:2 Galleria Avm"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/53401-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -3344,7 +3155,6 @@
     "district": "Çankaya",
     "address": "Bestekar Cad. 32/12 Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/lady-macbeth-320366.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3367,7 +3177,6 @@
     "district": "Çankaya",
     "address": "Lizbon Caddesi 48/B Öveçler"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/10/calikusu-313262.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3389,7 +3198,6 @@
     "name": "Yenimahalle Bld.4 Mevsim Tiyatro Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/7kocali-14-9-26-su.png",
    "isFree": false,
    "offers": [
     {
@@ -3421,7 +3229,6 @@
     "district": "Çankaya",
     "address": "Erzurum, Talatpaşa Blv 156D"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/bir-delinin-hatira-defteri-oguzhan-karadavut-320764.png",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3444,7 +3251,6 @@
     "district": "Çayyolu",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5MS0P-cimri.png",
    "isFree": false,
    "offers": [
     {
@@ -3471,14 +3277,13 @@
    "venue": {
     "name": "Kültür ve Sanat Merkezi"
    },
-   "imageURL": "https://kultursanat.ankara.bel.tr/storage/events/K4hYWqp5RIhWhSz2NpipX61cNc8R9BDLNSuYPQlj.jpg",
    "offers": [
     {
      "source": "Biletinial",
      "url": "https://biletinial.com/tr-tr/tiyatro/gunun-adi-kizilca?cinemaId=62"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5BYOO",
@@ -3493,7 +3298,6 @@
     "name": "Ankara Sanat Tiyatrosu",
     "district": "Bilkent"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/4AFAE-miray-2025bu.jpg",
    "isFree": false,
    "offers": [
     {
@@ -3525,7 +3329,6 @@
     "district": "Çankaya",
     "address": "Tankut İş Merkezi, Meşrutiyet, Selanik Cd No:82 D:34"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/terapi-stand-up-4lu-sov-322073.jpg",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3549,7 +3352,6 @@
     "district": "Çankaya",
     "address": "Bahçelievler, Azerbaycan Cd. No:23, 06490"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/iliskisel-geyik-talk-show-326409.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3572,7 +3374,6 @@
     "district": "Çankaya",
     "address": "Lizbon Caddesi 48/B Öveçler"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/10/icimizdeki-seytan-313263.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3595,7 +3396,6 @@
     "district": "Çankaya",
     "address": "Bestekar Cad. 32/12 Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/icimizdeki-seytan-320368.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3618,7 +3418,6 @@
     "district": "Çankaya",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/90lar-turkce-pop-partisi-319387.jpg",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3641,7 +3440,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5mn26_afifee.png",
    "isFree": false,
    "offers": [
     {
@@ -3673,7 +3471,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/turkce-pop-partisi-319381.png",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3697,7 +3494,6 @@
     "district": "Çankaya",
     "address": "Mustafa Kemal, 2123. Cad. No:2 D:424"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/wonderluma-320248.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3720,7 +3516,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/YK-7-10-26-su.png",
    "isFree": false,
    "offers": [
     {
@@ -3752,7 +3547,6 @@
     "district": "Çankaya",
     "address": "Bestekar Cad. 32/12 Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/sinekli-bakkal-320358.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3776,7 +3570,6 @@
     "district": "Altındağ",
     "address": "Kale Mahallesi, Gözcü Sokak, No: 10"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/56F84-GORSEL.png",
    "isFree": false,
    "offers": [
     {
@@ -3809,7 +3602,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/kuzeymasali-16-11-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -3841,7 +3633,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-323910.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3864,7 +3655,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/53409-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -3896,7 +3686,6 @@
     "name": "Tatbikat Sahnesi Ankara",
     "district": "Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5GX43-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -3905,7 +3694,7 @@
      "price": 648.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-322884",
@@ -3921,7 +3710,6 @@
     "district": "Çankaya",
     "address": "Konutkent, Dumlupınar Blv. No:399"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/buz-devri-322884.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3944,7 +3732,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/parfum-workshop-ankara-parfum-atolyesi-323263.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3967,7 +3754,6 @@
     "district": "Çankaya",
     "address": "Konutkent, Dumlupınar Blv. No:399"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/rapunzel-322705.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -3990,7 +3776,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-323911.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4013,7 +3798,6 @@
     "district": "Çankaya",
     "address": "Bahçelievler, Azerbaycan Cd. No:23, 06490"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/psikolog-esliginde-vision-board-atolyesi-325128.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4036,7 +3820,6 @@
     "district": "Çankaya",
     "address": "Mutlukent Mah. Doğan Taşdelen Bulv. No: 97-A35 K:2 Galleria Avm"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/53409-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -4068,7 +3851,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/wonderland45248.jpg",
    "isFree": false,
    "offers": [
     {
@@ -4100,7 +3882,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/parfum-workshop-ankara-parfum-atolyesi-323264.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4123,7 +3904,6 @@
     "district": "Beşevler",
     "address": "BEŞEVLER, Milli Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğü Beşevler Kampüsü K Blok"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5UCOT26su.png",
    "isFree": false,
    "offers": [
     {
@@ -4155,7 +3935,6 @@
     "district": "Çankaya",
     "address": "Erzurum, Talatpaşa Blv 156D"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/milenaya-mektuplar-320776.jpg",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4177,7 +3956,6 @@
     "name": "Ankara Devlet Tiyatrosu Şinasi Sahnesi",
     "district": "Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5IB11-BU27-NEW.png",
    "isFree": false,
    "offers": [
     {
@@ -4210,7 +3988,6 @@
     "district": "Çankaya",
     "address": "Mustafa Kemal, 2123. Cad. No:2 D:424"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/wonderluma-320249.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4233,7 +4010,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-324906.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4256,7 +4032,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/parfum-workshop-ankara-parfum-atolyesi-324930.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4279,7 +4054,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-324907.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4302,7 +4076,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/parfum-workshop-ankara-parfum-atolyesi-324931.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4325,7 +4098,6 @@
     "district": "Beşevler",
     "address": "BEŞEVLER, Milli Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğü Beşevler Kampüsü K Blok"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5UCOZ-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -4357,7 +4129,6 @@
     "district": "Çankaya",
     "address": "Bahçelievler, Azerbaycan Cd. No:23, 06490"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/ankara-stand-up-gecesi-320804.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4380,7 +4151,6 @@
     "district": "Çankaya",
     "address": "Konur Sk. No:26"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/acik-mikrofon-stand-up-322135.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4403,7 +4173,6 @@
     "district": "Çankaya",
     "address": "Bahçelievler, Azerbaycan Cd. No:23, 06490"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/bahceli-stand-up-gecesi-325120.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4426,7 +4195,6 @@
     "district": "Çankaya",
     "address": "Bahçelievler, Azerbaycan Cd. No:23, 06490"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/psikolog-esliginde-vision-board-atolyesi-325129.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4445,7 +4213,6 @@
     "name": "Route Ankara Sahnesi",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6YD17-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -4454,7 +4221,7 @@
      "price": 500.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-320250",
@@ -4471,7 +4238,6 @@
     "district": "Çankaya",
     "address": "Mustafa Kemal, 2123. Cad. No:2 D:424"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/wonderluma-320250.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4494,7 +4260,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-324908.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4517,7 +4282,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/parfum-workshop-ankara-parfum-atolyesi-324932.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4540,7 +4304,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-324909.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4563,7 +4326,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/parfum-workshop-ankara-parfum-atolyesi-324933.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4586,7 +4348,6 @@
     "district": "Çankaya",
     "address": "Erzurum, Talatpaşa Blv 156D"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/bir-delinin-hatira-defteri-oguzhan-karadavut-320765.png",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4610,7 +4371,6 @@
     "district": "Çankaya",
     "address": "Mustafa Kemal, 2123. Cad. No:2 D:424"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/wonderluma-320251.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4633,7 +4393,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-324910.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4656,7 +4415,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/parfum-workshop-ankara-parfum-atolyesi-324934.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4679,7 +4437,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-324911.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4702,7 +4459,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/parfum-workshop-ankara-parfum-atolyesi-324935.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4725,7 +4481,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/51018-wintercat.png",
    "isFree": false,
    "offers": [
     {
@@ -4757,7 +4512,6 @@
     "district": "Çankaya",
     "address": "Erzurum, Talatpaşa Blv 156D"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/milenaya-mektuplar-320777.jpg",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4781,7 +4535,6 @@
     "district": "Çankaya",
     "address": "Mustafa Kemal, 2123. Cad. No:2 D:424"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/wonderluma-320252.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4804,7 +4557,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-324912.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4827,7 +4579,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/parfum-workshop-ankara-parfum-atolyesi-324936.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4851,7 +4602,6 @@
     "district": "Gölbaşı",
     "address": "Taşpınar, 06830 Gölbaşı/Ankara, Türkiye"
    },
-   "imageURL": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65325/1920x1080.jpg",
    "isFree": false,
    "offers": [
     {
@@ -4861,7 +4611,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-324913",
@@ -4877,7 +4627,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-324913.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4900,7 +4649,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/parfum-workshop-ankara-parfum-atolyesi-324937.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -4924,7 +4672,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5BDL8-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -4955,7 +4702,6 @@
     "name": "Günay Restaurant Ankara",
     "district": "Gölbaşı"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/emrahyilbasiozl-9-12.png",
    "isFree": false,
    "offers": [
     {
@@ -4987,7 +4733,6 @@
     "name": "Route Ankara Sahnesi",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5FBAW-BU277.png",
    "isFree": false,
    "offers": [
     {
@@ -5018,7 +4763,6 @@
     "name": "Coffee Up Bahçelievler",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5FFN6-GORSEL.png",
    "isFree": false,
    "offers": [
     {
@@ -5027,7 +4771,7 @@
      "price": 450.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5VY02",
@@ -5044,7 +4788,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/redd-7-10-26-su.png",
    "isFree": false,
    "offers": [
     {
@@ -5077,7 +4820,6 @@
     "district": "Çankaya",
     "address": "Mustafa Kemal, 2123. Cad. No:2 D:424"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/wonderluma-320253.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -5101,7 +4843,6 @@
     "district": "Çankaya",
     "address": "Tunus Cad. No:66 Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5HMCE-171226su.png",
    "isFree": false,
    "offers": [
     {
@@ -5134,7 +4875,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5BCC3-GORSEL.png",
    "isFree": false,
    "offers": [
     {
@@ -5167,7 +4907,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5BCC0-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -5199,7 +4938,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi-325623.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -5222,7 +4960,6 @@
     "district": "Yenimahalle",
     "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/parfum-workshop-ankara-parfum-atolyesi-325685.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -5246,7 +4983,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5BDJ7-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -5278,7 +5014,6 @@
     "district": "Kavaklıdere",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6K706-GORSEL.png",
    "isFree": false,
    "offers": [
     {
@@ -5311,7 +5046,6 @@
     "district": "Çankaya",
     "address": "Mustafa Kemal, 2123. Cad. No:2 D:424"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/wonderluma-320254.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -5319,6 +5053,28 @@
     }
    ],
    "updatedAt": "2026-12-08T17:30:08Z"
+  },
+  {
+   "id": "eio-325624",
+   "title": "Ankara Açık Büfe Mum Workshop - Ankara Mum Atölyesi",
+   "summary": "Bu kez ne yapacağına biz değil, sen karar veriyorsun!Birbirinden renkli çiçekler, meyveler, kurdeleler, kalpler, deniz kabukları, doğal süslemeler ve çok daha fazlası... Tıpkı bir açık büfede olduğu…",
+   "category": "workshop",
+   "tags": [
+    "Hobi & Yaşam Tarzı"
+   ],
+   "startsAt": "2027-01-02T12:30:00+03:00",
+   "venue": {
+    "name": "Bo Essences & Workshop Studio",
+    "district": "Yenimahalle",
+    "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
+   },
+   "offers": [
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/325624/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi"
+    }
+   ],
+   "updatedAt": "2026-12-16T18:06:04Z"
   },
   {
    "id": "bx-6MS08",
@@ -5336,7 +5092,6 @@
     "district": "Çayyolu",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5MS0Y-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -5368,7 +5123,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/resim-geceye-karsi-325751.avif",
    "isFree": false,
    "offers": [
     {
@@ -5401,7 +5155,6 @@
     "district": "Çayyolu",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5MS0D-pamukprenses.png",
    "isFree": false,
    "offers": [
     {
@@ -5433,7 +5186,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/4.jpg",
    "isFree": false,
    "offers": [
     {
@@ -5469,7 +5221,7 @@
      "price": 981.9
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "tvf-20270102-i-lbank-zeren-spor",
@@ -5486,7 +5238,7 @@
      "url": "https://tvf.org.tr/lig/sultanlar-ligi"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6K703",
@@ -5502,7 +5254,6 @@
     "name": "IF Performance Hall",
     "district": "Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/2K724-gorsel.jpg",
    "isFree": false,
    "offers": [
     {
@@ -5534,7 +5285,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/kerimcan-7-10-26.png",
    "isFree": false,
    "offers": [
     {
@@ -5566,7 +5316,6 @@
     "name": "IF Performance Hall Tepe Prime",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5BDL1-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -5599,7 +5348,6 @@
     "district": "Çankaya",
     "address": "Mustafa Kemal, 2123. Cad. No:2 D:424"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/wonderluma-320255.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -5622,7 +5370,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/4.jpg",
    "isFree": false,
    "offers": [
     {
@@ -5656,7 +5403,6 @@
     "district": "Çayyolu",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/4MS01-rapunzell.jpg",
    "isFree": false,
    "offers": [
     {
@@ -5690,7 +5436,6 @@
     "district": "Çayyolu",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5MS14-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -5709,6 +5454,26 @@
    ]
   },
   {
+   "id": "bx-60042",
+   "title": "Heykel - Groot",
+   "summary": "Kendi Heykelinizi Şekillendirin! Keyifli bir ortamda, harika müzikler eşliğinde, kendi ellerinizle üç boyutlu bir eser yaratmanın büyüsünü keşfedin. Masterpiece, sanatla dolu bir deneyim atölyesi ve…",
+   "category": "workshop",
+   "startsAt": "2027-01-03T17:30:00+03:00",
+   "venue": {
+    "name": "Masterpiece Ümitköy",
+    "district": "Çankaya"
+   },
+   "isFree": false,
+   "offers": [
+    {
+     "source": "Biletix",
+     "url": "https://www.biletix.com/etkinlik/60042/TURKIYE/tr/other-heykel-groot-03-01-2027-ankara",
+     "price": 600.0
+    }
+   ],
+   "updatedAt": "2026-12-20T16:52:02+03:00"
+  },
+  {
    "id": "bx-60002",
    "title": "Resim - Büyülü Ay",
    "summary": "Kendi Sanat Yağlıboya Tablonuzu Yaratın! Keyifli bir ortamda, harika müzikler eşliğinde, sonunda sizi bile şaşırtacak bir yağlıboya tablo yaratmaya ne dersiniz? Masterpiece, sanatla dolu bir deneyim…",
@@ -5722,7 +5487,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/resim-buyulu-ay-325761.avif",
    "isFree": false,
    "offers": [
     {
@@ -5751,7 +5515,6 @@
     "name": "Çayyolu Sahne",
     "district": "Çayyolu"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5MS0Q-faustbu.png",
    "isFree": false,
    "offers": [
     {
@@ -5760,7 +5523,7 @@
      "price": 672.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-320256",
@@ -5777,7 +5540,6 @@
     "district": "Çankaya",
     "address": "Mustafa Kemal, 2123. Cad. No:2 D:424"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/wonderluma-320256.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -5796,7 +5558,6 @@
     "name": "Yılmaz Güney Sahnesi",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6HSN2-16-12-26_.png",
    "isFree": false,
    "offers": [
     {
@@ -5805,7 +5566,7 @@
      "price": 672.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "tvf-20270106-halkbank-modena-volley-ita",
@@ -5822,7 +5583,7 @@
      "url": "https://tvf.org.tr/"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-60003",
@@ -5838,7 +5599,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/resim-wonderland-325775.avif",
    "isFree": false,
    "offers": [
     {
@@ -5867,7 +5627,6 @@
     "name": "Elya Center Avm - Actor Studio Sahnesi",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5VF70-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -5876,7 +5635,7 @@
      "price": 400.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "tvf-20270106-spor-toto-vk-jihostroj-ceske-budejovice-cze",
@@ -5893,7 +5652,7 @@
      "url": "https://tvf.org.tr/"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-60021",
@@ -5909,7 +5668,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/1.jpg",
    "isFree": false,
    "offers": [
     {
@@ -5928,6 +5686,26 @@
    ]
   },
   {
+   "id": "bx-60043",
+   "title": "Heykel - Antik",
+   "summary": "Kendi Heykelinizi Şekillendirin! Keyifli bir ortamda, harika müzikler eşliğinde, kendi ellerinizle üç boyutlu bir eser yaratmanın büyüsünü keşfedin. Masterpiece, sanatla dolu bir deneyim atölyesi ve…",
+   "category": "workshop",
+   "startsAt": "2027-01-07T19:00:00+03:00",
+   "venue": {
+    "name": "Masterpiece Ümitköy",
+    "district": "Çankaya"
+   },
+   "isFree": false,
+   "offers": [
+    {
+     "source": "Biletix",
+     "url": "https://www.biletix.com/etkinlik/60043/TURKIYE/tr/other-heykel-antik-07-01-2027-ankara",
+     "price": 981.9
+    }
+   ],
+   "updatedAt": "2026-12-20T16:52:02+03:00"
+  },
+  {
    "id": "bx-5BDJ9",
    "title": "Berkay Akalın",
    "summary": "Berkay Akalın, 7 Ocak'ta IF Performance Hall Tepe Prime'da sizlerle. Kapı Açılış: 20.00 Konser Saati: 21.00",
@@ -5941,7 +5719,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5BDJ9-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -5973,7 +5750,6 @@
     "district": "Çankaya",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/mert-codur-320183.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -5993,7 +5769,6 @@
     "name": "Kinesis Stage & Art Space",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/kuyucakliyusuf-28-8-26.png",
    "isFree": false,
    "offers": [
     {
@@ -6002,7 +5777,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6FK28",
@@ -6015,7 +5790,6 @@
     "name": "Kinesis Stage & Art Space",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/calikusu-28-8-26.png",
    "isFree": false,
    "offers": [
     {
@@ -6024,7 +5798,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-60004",
@@ -6040,7 +5814,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/moonlight-17-12-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -6076,7 +5849,7 @@
      "price": 981.9
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6FK27",
@@ -6088,7 +5861,6 @@
     "name": "Kinesis Stage & Art Space",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/ladymacbeth-28-8-26.png",
    "isFree": false,
    "offers": [
     {
@@ -6097,7 +5869,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6AST0",
@@ -6109,7 +5881,6 @@
     "name": "Ankara Sanat Tiyatrosu",
     "district": "Bilkent"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5AST1-GORSEL.png",
    "isFree": false,
    "offers": [
     {
@@ -6118,7 +5889,7 @@
      "price": 487.5
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6RS11",
@@ -6130,7 +5901,6 @@
     "name": "Yaşar Kemal Kültür ve Sanat Merkezi",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/hisseli-15-9-26-su.png",
    "isFree": false,
    "offers": [
     {
@@ -6139,7 +5909,7 @@
      "price": 684.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6YD19",
@@ -6151,7 +5921,6 @@
     "name": "Route Ankara Sahnesi",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6YD14-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -6160,7 +5929,7 @@
      "price": 250.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6FK26",
@@ -6173,7 +5942,6 @@
     "name": "Kinesis Stage & Art Space",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/icimzdekisytan-28-8-26.png",
    "isFree": false,
    "offers": [
     {
@@ -6182,7 +5950,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6VV03",
@@ -6198,7 +5966,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/nihatsirdr-7-10-su.png",
    "isFree": false,
    "offers": [
     {
@@ -6231,7 +5998,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5BDG9-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -6263,7 +6029,6 @@
     "district": "Kavaklıdere",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/bdmks1920x.png",
    "isFree": false,
    "offers": [
     {
@@ -6295,7 +6060,6 @@
     "district": "Çankaya",
     "address": "Tunus Cad. No:66 Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5HKF0_19201080.png",
    "isFree": false,
    "offers": [
     {
@@ -6327,7 +6091,6 @@
     "district": "Yenimahalle",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/bloklarla-koy-macerasi-326162.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -6350,7 +6113,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/resim-horse-klimt-325804.avif",
    "isFree": false,
    "offers": [
     {
@@ -6382,7 +6144,6 @@
     "district": "Yenimahalle",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/kucuk-prens-326185.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -6406,7 +6167,7 @@
      "url": "https://tvf.org.tr/lig/sultanlar-ligi"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-60022",
@@ -6422,7 +6183,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/3.jpg",
    "isFree": false,
    "offers": [
     {
@@ -6458,7 +6218,7 @@
      "price": 981.9
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5PESR",
@@ -6470,7 +6230,6 @@
     "name": "Çayyolu Sahne",
     "district": "Çayyolu"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/seninlevelenirmiyim_newgorsel-.jpg",
    "isFree": false,
    "offers": [
     {
@@ -6479,7 +6238,7 @@
      "price": 650.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6TED0",
@@ -6495,7 +6254,6 @@
     "name": "Ata Sahne - TED Ankara Koleji Sahne Sanatları ve Gösteri Merkezi",
     "district": "Gölbaşı"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6TED0-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -6523,7 +6281,6 @@
     "name": "Çankaya Sahne",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5T679-meksikabu26.png",
    "isFree": false,
    "offers": [
     {
@@ -6532,7 +6289,7 @@
      "price": 1250.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-324387",
@@ -6548,7 +6305,6 @@
     "district": "Çankaya",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/90lar-turkce-pop-partisi-324387.jpg",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -6571,7 +6327,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5JM64-BU26.png",
    "isFree": false,
    "offers": [
     {
@@ -6603,7 +6358,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/turkce-pop-partisi-324642.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -6627,7 +6381,6 @@
     "name": "Etimesgut Belediyesi Korkut Ata Kültür ve Kongre Merkezi",
     "district": "Etimesgut"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5YSN5-91126su.png",
    "isFree": false,
    "offers": [
     {
@@ -6659,7 +6412,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/1.jpg",
    "isFree": false,
    "offers": [
     {
@@ -6692,7 +6444,6 @@
     "district": "Etimesgut",
     "address": "Topçu, 1558. Cd. No:33, 06796"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/elsa-sihirli-macera-324527.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -6716,7 +6467,6 @@
     "district": "Etimesgut",
     "address": "Topçu, 1558. Cd. No:33, 06796"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/elsa-sihirli-macera-324528.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -6724,6 +6474,26 @@
     }
    ],
    "updatedAt": "2026-12-16T18:35:02Z"
+  },
+  {
+   "id": "bx-60044",
+   "title": "Heykel - Tatlı Pati",
+   "summary": "Kendi Heykelinizi Şekillendirin! Keyifli bir ortamda, harika müzikler eşliğinde, kendi ellerinizle üç boyutlu bir eser yaratmanın büyüsünü keşfedin. Masterpiece, sanatla dolu bir deneyim atölyesi ve…",
+   "category": "workshop",
+   "startsAt": "2027-01-10T17:30:00+03:00",
+   "venue": {
+    "name": "Masterpiece Ümitköy",
+    "district": "Çankaya"
+   },
+   "isFree": false,
+   "offers": [
+    {
+     "source": "Biletix",
+     "url": "https://www.biletix.com/etkinlik/60044/TURKIYE/tr/other-heykel-tatli-pati-10-01-2027-ankara",
+     "price": 600.0
+    }
+   ],
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-60006",
@@ -6739,7 +6509,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/3.jpg",
    "isFree": false,
    "offers": [
     {
@@ -6767,7 +6536,6 @@
     "name": "Ankara Sanat Tiyatrosu",
     "district": "Bilkent"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5BZA9-18-11-26.png",
    "isFree": false,
    "offers": [
     {
@@ -6776,7 +6544,7 @@
      "price": 1100.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6PE21",
@@ -6793,7 +6561,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6PE20_19201080.png",
    "isFree": false,
    "offers": [
     {
@@ -6825,7 +6592,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6BD01-hudatoprakk.png",
    "isFree": false,
    "offers": [
     {
@@ -6857,7 +6623,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/resim-klimt-modern-kiss-325812.avif",
    "isFree": false,
    "offers": [
     {
@@ -6890,7 +6655,7 @@
      "url": "https://tvf.org.tr/"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5BDL7",
@@ -6906,7 +6671,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5BDL7-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -6938,7 +6702,6 @@
     "district": "Çankaya",
     "address": "Tunus Cad. No:66 Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6of00_nrml.png",
    "isFree": false,
    "offers": [
     {
@@ -6970,7 +6733,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/2.jpg",
    "isFree": false,
    "offers": [
     {
@@ -6989,6 +6751,26 @@
    ]
   },
   {
+   "id": "bx-60045",
+   "title": "Heykel - Hedwig",
+   "summary": "Kendi Heykelinizi Şekillendirin! Keyifli bir ortamda, harika müzikler eşliğinde, kendi ellerinizle üç boyutlu bir eser yaratmanın büyüsünü keşfedin. Masterpiece, sanatla dolu bir deneyim atölyesi ve…",
+   "category": "workshop",
+   "startsAt": "2027-01-14T19:00:00+03:00",
+   "venue": {
+    "name": "Masterpiece Ümitköy",
+    "district": "Çankaya"
+   },
+   "isFree": false,
+   "offers": [
+    {
+     "source": "Biletix",
+     "url": "https://www.biletix.com/etkinlik/60045/TURKIYE/tr/other-heykel-hedwig-14-01-2027-ankara",
+     "price": 981.9
+    }
+   ],
+   "updatedAt": "2026-12-20T16:52:02+03:00"
+  },
+  {
    "id": "bx-6HC00",
    "title": "Alim Qasımov – 70. Yıl Konseri",
    "summary": "The New York Times’ın “yaşayan en büyük şarkıcılardan biri” olarak tanımladığı Alim Qasımov, 70. Yıl Konseri ile 14 Ocak’ta Ankara’da müzikseverlerle buluşuyor. Azerbaycan muğam geleneğinin dünyaca…",
@@ -6998,7 +6780,6 @@
     "name": "Yenimahalle Nazım Hikmet Kültür Merkezi - Genco Erkal Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6HC00AQ1920x.png",
    "isFree": false,
    "offers": [
     {
@@ -7007,7 +6788,7 @@
      "price": 1400.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-62901",
@@ -7019,7 +6800,6 @@
     "name": "MEB Şura Salonu",
     "district": "Beşevler"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/52694-28-8-26.png",
    "isFree": false,
    "offers": [
     {
@@ -7028,7 +6808,7 @@
      "price": 2750.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6AST1",
@@ -7040,7 +6820,6 @@
     "name": "Ankara Sanat Tiyatrosu",
     "district": "Bilkent"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5AST0-GORSEL.png",
    "isFree": false,
    "offers": [
     {
@@ -7049,7 +6828,7 @@
      "price": 487.5
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6MS02",
@@ -7062,7 +6841,6 @@
     "name": "CerModern",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5MS0P-cimri.png",
    "isFree": false,
    "offers": [
     {
@@ -7071,7 +6849,7 @@
      "price": 1100.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6IB00",
@@ -7083,7 +6861,6 @@
     "name": "Yılmaz Güney Sahnesi",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5IB11-BU27-NEW.png",
    "isFree": false,
    "offers": [
     {
@@ -7092,7 +6869,7 @@
      "price": 672.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6LW00",
@@ -7108,7 +6885,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5LWB726su.png",
    "isFree": false,
    "offers": [
     {
@@ -7140,7 +6916,6 @@
     "district": "Kavaklıdere",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/4K751_thefve_2025bu.jpg",
    "isFree": false,
    "offers": [
     {
@@ -7172,7 +6947,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5BDL2-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -7207,7 +6981,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-60008",
@@ -7223,7 +6997,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/resim-bambi-325816.avif",
    "isFree": false,
    "offers": [
     {
@@ -7259,7 +7032,7 @@
      "price": 981.9
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-57R2A",
@@ -7276,7 +7049,6 @@
     "district": "Çankaya",
     "address": "Bahçelievler Mah. Azerbaycan Cad. No:41 Bahçelievler"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/57RB0-aynabu26.png",
    "isFree": false,
    "offers": [
     {
@@ -7311,7 +7083,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-324647",
@@ -7327,7 +7099,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/2000ler-turkce-pop-partisi-324647.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -7350,7 +7121,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5dt46_gnl.png",
    "isFree": false,
    "offers": [
     {
@@ -7382,7 +7152,6 @@
     "district": "Kavaklıdere",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6K707-GORSEL.png",
    "isFree": false,
    "offers": [
     {
@@ -7410,7 +7179,6 @@
     "name": "Route Ankara Sahnesi",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/4RNKC-yusuf.jpg",
    "isFree": false,
    "offers": [
     {
@@ -7419,7 +7187,7 @@
      "price": 650.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6HKF1",
@@ -7435,7 +7203,6 @@
     "district": "Çankaya",
     "address": "Tunus Cad. No:66 Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5HKF0_19201080.png",
    "isFree": false,
    "offers": [
     {
@@ -7467,7 +7234,6 @@
     "district": "Çankaya",
     "address": "Besa Kule İş Merkezi Çukurambar, 1480. Sk., 06510"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/4ZTO1-gorsel.jpg",
    "isFree": false,
    "offers": [
     {
@@ -7501,7 +7267,6 @@
     "district": "Çayyolu",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5EBUUhayaladasi26su.png",
    "isFree": false,
    "offers": [
     {
@@ -7533,7 +7298,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/resim-van-goghun-sonbahar-evi-325821.avif",
    "isFree": false,
    "offers": [
     {
@@ -7566,7 +7330,6 @@
     "district": "Yenimahalle",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/hayal-adasi-muzikali-324004.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -7591,7 +7354,6 @@
     "district": "Çayyolu",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5EBUC-31-7-26.png",
    "isFree": false,
    "offers": [
     {
@@ -7623,7 +7385,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/3.jpg",
    "isFree": false,
    "offers": [
     {
@@ -7651,7 +7412,6 @@
     "name": "Yakîn Tiyatro",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5KKF0-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -7660,7 +7420,7 @@
      "price": 572.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-60037",
@@ -7680,7 +7440,7 @@
      "price": 981.9
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "tvf-20270116-i-lbank-galatasaray-daikin",
@@ -7697,7 +7457,7 @@
      "url": "https://tvf.org.tr/lig/sultanlar-ligi"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6MS03",
@@ -7709,7 +7469,6 @@
     "name": "Çayyolu Sahne",
     "district": "Çayyolu"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5MS0P-cimri.png",
    "isFree": false,
    "offers": [
     {
@@ -7718,7 +7477,7 @@
      "price": 990.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-57R1A",
@@ -7734,7 +7493,6 @@
     "district": "Çankaya",
     "address": "Bahçelievler Mah. Azerbaycan Cad. No:41 Bahçelievler"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5ADBA-seksendort-bu26.png",
    "isFree": false,
    "offers": [
     {
@@ -7762,7 +7520,6 @@
     "name": "Bambu Sahne",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5EST0-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -7771,7 +7528,7 @@
      "price": 550.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6YSM4",
@@ -7783,7 +7540,6 @@
     "name": "Yenimahalle Nazım Hikmet Kültür Merkezi - Genco Erkal Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/salihbademcietknlk470110156-25su.jpg",
    "isFree": false,
    "offers": [
     {
@@ -7792,7 +7548,7 @@
      "price": 750.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-324388",
@@ -7808,7 +7564,6 @@
     "district": "Çankaya",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/90lar-turkce-pop-partisi-324388.jpg",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -7831,7 +7586,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/9/alphaville-306903.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -7854,7 +7608,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/turkce-pop-partisi-324643.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -7877,7 +7630,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/yasar-7-10-26.png",
    "isFree": false,
    "offers": [
     {
@@ -7905,7 +7657,6 @@
     "name": "Route Ankara Sahnesi",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5YD11-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -7914,7 +7665,7 @@
      "price": 1250.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-306904",
@@ -7930,7 +7681,6 @@
     "district": "Altındağ",
     "address": "ULUS, Talatpaşa Bulvarı 38-A Ulus"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/9/berkay-306904.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -7953,7 +7703,6 @@
     "district": "Altındağ",
     "address": "Kale Mahallesi, Gözcü Sokak, No: 10"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/66F06BU26.png",
    "isFree": false,
    "offers": [
     {
@@ -7985,7 +7734,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/3.jpg",
    "isFree": false,
    "offers": [
     {
@@ -8017,7 +7765,6 @@
     "district": "Yenimahalle",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/rapunzel-326179.jpg",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -8040,7 +7787,6 @@
     "district": "Altındağ",
     "address": "Kale Mahallesi, Gözcü Sokak, No: 10"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/66F07-BU26.png",
    "isFree": false,
    "offers": [
     {
@@ -8072,7 +7818,6 @@
     "district": "Yenimahalle",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/kucuk-prens-326186.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -8095,7 +7840,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/resim-starry-autumn-325830.avif",
    "isFree": false,
    "offers": [
     {
@@ -8123,7 +7867,6 @@
     "name": "Ankara Sanat Tiyatrosu",
     "district": "Bilkent"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/4AFAE-miray-2025bu.jpg",
    "isFree": false,
    "offers": [
     {
@@ -8132,7 +7875,7 @@
      "price": 1200.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6PE02",
@@ -8144,7 +7887,6 @@
     "name": "Congresium Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/swanank_guncel_19201080_271126.png",
    "isFree": false,
    "offers": [
     {
@@ -8153,7 +7895,7 @@
      "price": 1695.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6MG02",
@@ -8169,7 +7911,6 @@
     "district": "Kavaklıdere",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5FMB2-11-8.png",
    "isFree": false,
    "offers": [
     {
@@ -8197,7 +7938,6 @@
     "name": "Çankaya Belediyesi Atatürk Sanat Merkezi",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5D802-duspayibu26.png",
    "isFree": false,
    "offers": [
     {
@@ -8206,7 +7946,7 @@
      "price": 1540.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5FFT4",
@@ -8218,7 +7958,6 @@
     "name": "MEB Şura Salonu",
     "district": "Beşevler"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/sütkardesler26V34.png",
    "isFree": false,
    "offers": [
     {
@@ -8227,7 +7966,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5FFT3",
@@ -8239,7 +7978,6 @@
     "name": "Etimesgut Belediyesi Korkut Ata Kültür ve Kongre Merkezi",
     "district": "Etimesgut"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5FFT3-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -8248,7 +7986,7 @@
      "price": 1250.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6AHM4",
@@ -8260,7 +7998,6 @@
     "name": "Congresium Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/tolgashow-8-10-26.png",
    "isFree": false,
    "offers": [
     {
@@ -8269,7 +8006,7 @@
      "price": 1750.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5BDGK",
@@ -8286,7 +8023,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5BDGK-90lar.png",
    "isFree": false,
    "offers": [
     {
@@ -8318,7 +8054,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/resim-dolunaya-yururken-winter-edition-325834.avif",
    "isFree": false,
    "offers": [
     {
@@ -8351,7 +8086,7 @@
      "url": "https://tvf.org.tr/"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6CX07",
@@ -8363,7 +8098,6 @@
     "name": "Çayyolu Sahne",
     "district": "Çayyolu"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5CXBI-olaganustubu26.png",
    "isFree": false,
    "offers": [
     {
@@ -8372,7 +8106,7 @@
      "price": 650.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6MS04",
@@ -8384,7 +8118,6 @@
     "name": "CerModern",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/piraye-9-12-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -8393,7 +8126,7 @@
      "price": 880.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6AHM2",
@@ -8405,7 +8138,6 @@
     "name": "Congresium Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/tolgashow-8-10-26.png",
    "isFree": false,
    "offers": [
     {
@@ -8414,7 +8146,7 @@
      "price": 2250.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6YD24",
@@ -8426,7 +8158,6 @@
     "name": "Route Ankara Sahnesi",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6YD17-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -8435,7 +8166,7 @@
      "price": 500.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6BD02",
@@ -8451,7 +8182,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6BD02-tomcrash.png",
    "isFree": false,
    "offers": [
     {
@@ -8483,7 +8213,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/1.jpg",
    "isFree": false,
    "offers": [
     {
@@ -8511,7 +8240,6 @@
     "name": "Congresium Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/tolgashow-8-10-26.png",
    "isFree": false,
    "offers": [
     {
@@ -8520,7 +8248,7 @@
      "price": 1750.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5MSAO",
@@ -8532,7 +8260,6 @@
     "name": "Ve Sahne Panora",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/4MSK5-ilker-0310.jpg",
    "isFree": false,
    "offers": [
     {
@@ -8541,7 +8268,7 @@
      "price": 1100.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6K704",
@@ -8557,7 +8284,6 @@
     "district": "Kavaklıdere",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6K704-GORSEL.png",
    "isFree": false,
    "offers": [
     {
@@ -8589,7 +8315,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5BDL3-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -8621,7 +8346,6 @@
     "district": "Çankaya",
     "address": "Tunus Cad. No:66 Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6HM02-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -8654,7 +8378,6 @@
     "district": "Çankaya",
     "address": "Bahçelievler Mah. Azerbaycan Cad. No:41 Bahçelievler"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/57RB4-GUNCEL-091226.png",
    "isFree": false,
    "offers": [
     {
@@ -8682,7 +8405,6 @@
     "name": "Milyon Performance Hall Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/57RB4-GUNCEL-091226.png",
    "isFree": false,
    "offers": [
     {
@@ -8691,7 +8413,7 @@
      "price": 335.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6FK32",
@@ -8703,7 +8425,6 @@
     "name": "Kinesis Stage & Art Space",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5R316bu26.png",
    "isFree": false,
    "offers": [
     {
@@ -8712,7 +8433,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6FK33",
@@ -8724,7 +8445,6 @@
     "name": "Kinesis Stage & Art Space",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5R318bu26.png",
    "isFree": false,
    "offers": [
     {
@@ -8733,7 +8453,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6FK34",
@@ -8745,7 +8465,6 @@
     "name": "Kinesis Stage & Art Space",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5R312sinekli-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -8754,7 +8473,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-60012",
@@ -8770,7 +8489,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/resim-betty-325838.avif",
    "isFree": false,
    "offers": [
     {
@@ -8806,7 +8524,7 @@
      "price": 981.9
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6FK35",
@@ -8818,7 +8536,6 @@
     "name": "Kinesis Stage & Art Space",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5FKDG-28-8-26.png",
    "isFree": false,
    "offers": [
     {
@@ -8827,7 +8544,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6CX08",
@@ -8839,7 +8556,6 @@
     "name": "Başkent Sanat Merkezi",
     "district": "Mamak"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/4CZ83-bosanmateklifi.jpg",
    "isFree": false,
    "offers": [
     {
@@ -8848,7 +8564,7 @@
      "price": 650.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6MN06",
@@ -8860,7 +8576,6 @@
     "name": "MEB Şura Salonu",
     "district": "Beşevler"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/cimriyeni-2025suetkn.jpg",
    "isFree": false,
    "offers": [
     {
@@ -8869,7 +8584,7 @@
      "price": 1728.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6IB01",
@@ -8881,7 +8596,6 @@
     "name": "CerModern",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5IB11-BU27-NEW.png",
    "isFree": false,
    "offers": [
     {
@@ -8890,7 +8604,7 @@
      "price": 560.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6FK36",
@@ -8902,7 +8616,6 @@
     "name": "Kinesis Stage & Art Space",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5R319-bu26.png",
    "isFree": false,
    "offers": [
     {
@@ -8911,7 +8624,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-324651",
@@ -8927,7 +8640,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/90lar-turkce-pop-partisi-324651.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -8946,7 +8658,6 @@
     "name": "Congresium Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5mn26_afifee.png",
    "isFree": false,
    "offers": [
     {
@@ -8955,7 +8666,7 @@
      "price": 2052.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6K708",
@@ -8971,7 +8682,6 @@
     "district": "Kavaklıdere",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6K708-GORSEL.png",
    "isFree": false,
    "offers": [
     {
@@ -9003,7 +8713,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/44U10-oguzhan-2025bu.jpg",
    "isFree": false,
    "offers": [
     {
@@ -9035,7 +8744,6 @@
     "district": "Çankaya",
     "address": "Tunus Cad. No:66 Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5HKF0_19201080.png",
    "isFree": false,
    "offers": [
     {
@@ -9068,7 +8776,6 @@
     "district": "Çankaya",
     "address": "Selanik Cd No:70, 06420 Çankaya/Ankara"
    },
-   "imageURL": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65434/1920x1080.jpg",
    "isFree": false,
    "offers": [
     {
@@ -9078,7 +8785,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-326163",
@@ -9094,7 +8801,6 @@
     "district": "Yenimahalle",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/bloklarla-koy-macerasi-326163.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -9117,7 +8823,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/resim-starry-christmas-325841.avif",
    "isFree": false,
    "offers": [
     {
@@ -9150,7 +8855,6 @@
     "district": "Beşevler",
     "address": "BEŞEVLER, Milli Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğü Beşevler Kampüsü K Blok"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6MN07-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -9178,7 +8882,6 @@
     "name": "Milyon Performance Hall Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/57RB4-GUNCEL-091226.png",
    "isFree": false,
    "offers": [
     {
@@ -9187,7 +8890,7 @@
      "price": 335.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6ZE00",
@@ -9203,7 +8906,6 @@
     "district": "Altındağ",
     "address": "Hamam Arkası Sakarya Mah. Basamaklı Sok. No:3"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6ZE00-GORSEL.png",
    "isFree": false,
    "offers": [
     {
@@ -9235,7 +8937,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/1.jpg",
    "isFree": false,
    "offers": [
     {
@@ -9269,7 +8970,7 @@
      "url": "https://ankaragucu.org.tr/fikstur/"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-60039",
@@ -9287,7 +8988,7 @@
      "url": "https://www.biletix.com/etkinlik/60039/TURKIYE/tr/other-resim-starry-christmas-23-01-2027-ankara"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6LW16",
@@ -9299,7 +9000,6 @@
     "name": "Yenimahalle Bld.4 Mevsim Tiyatro Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5LWG7-22-9-26.png",
    "isFree": false,
    "offers": [
     {
@@ -9308,7 +9008,7 @@
      "price": 1430.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6BR04",
@@ -9320,7 +9020,6 @@
     "name": "Ankara Sanat Tiyatrosu",
     "district": "Bilkent"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5BR26bu26.png",
    "isFree": false,
    "offers": [
     {
@@ -9329,7 +9028,7 @@
      "price": 1650.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6MN08",
@@ -9341,7 +9040,6 @@
     "name": "MEB Şura Salonu",
     "district": "Beşevler"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5MN49-bu26.png",
    "isFree": false,
    "offers": [
     {
@@ -9350,7 +9048,7 @@
      "price": 1620.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-324389",
@@ -9366,7 +9064,6 @@
     "district": "Çankaya",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/90lar-turkce-pop-partisi-324389.jpg",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -9385,7 +9082,6 @@
     "name": "Congresium Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5mn26_afifee.png",
    "isFree": false,
    "offers": [
     {
@@ -9394,7 +9090,7 @@
      "price": 2052.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6VV01",
@@ -9410,7 +9106,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/4JG57-emircan-2409.jpg",
    "isFree": false,
    "offers": [
     {
@@ -9442,7 +9137,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/turkce-pop-partisi-324644.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -9469,7 +9163,7 @@
      "price": 600.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-326187",
@@ -9485,7 +9179,6 @@
     "district": "Yenimahalle",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/kucuk-prens-326187.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -9508,7 +9201,6 @@
     "name": "Tatbikat Sahnesi Ankara",
     "district": "Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/sermeterkin-kucukgorsell.png",
    "isFree": false,
    "offers": [
     {
@@ -9517,7 +9209,7 @@
      "price": 864.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-57RB5",
@@ -9529,7 +9221,6 @@
     "name": "Milyon Performance Hall Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/57RB4-GUNCEL-091226.png",
    "isFree": false,
    "offers": [
     {
@@ -9538,7 +9229,7 @@
      "price": 335.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-60014",
@@ -9554,7 +9245,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/resim-wonderland-325850.avif",
    "isFree": false,
    "offers": [
     {
@@ -9585,7 +9275,6 @@
     "name": "Yenimahalle Nazım Hikmet Kültür Merkezi - Genco Erkal Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6FFDB-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -9617,7 +9306,6 @@
     "district": "Çayyolu",
     "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/pirsultan-gelincanlarr.png",
    "isFree": false,
    "offers": [
     {
@@ -9648,7 +9336,6 @@
     "name": "Yenimahalle Nazım Hikmet Kültür Merkezi - Genco Erkal Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/oyununoyunu-15-10-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -9657,7 +9344,7 @@
      "price": 1195.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-69O02",
@@ -9673,7 +9360,6 @@
     "district": "Ulus",
     "address": "ULUS, Talatpaşa Bulvarı 38-A Ulus"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/4LD0T_egunlugu2-1920.png",
    "isFree": false,
    "offers": [
     {
@@ -9705,7 +9391,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6BD03-miras.png",
    "isFree": false,
    "offers": [
     {
@@ -9733,7 +9418,6 @@
     "name": "IF Performance Hall",
     "district": "Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6K702-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -9742,7 +9426,7 @@
      "price": 330.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6HM01",
@@ -9758,7 +9442,6 @@
     "district": "Çankaya",
     "address": "Tunus Cad. No:66 Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6HM01-31226.png",
    "isFree": false,
    "offers": [
     {
@@ -9786,7 +9469,6 @@
     "name": "Congresium Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6HYK0-14ocak.png",
    "isFree": false,
    "offers": [
     {
@@ -9795,7 +9477,7 @@
      "price": 1300.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "tvf-20270126-ziraat-bankkart-dinamo-bucuresti-rou",
@@ -9812,7 +9494,7 @@
      "url": "https://tvf.org.tr/"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-66F00",
@@ -9828,7 +9510,6 @@
     "district": "Altındağ",
     "address": "Kale Mahallesi, Gözcü Sokak, No: 10"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/66F00-bu26.png",
    "isFree": false,
    "offers": [
     {
@@ -9860,7 +9541,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6LW01-191126su.png",
    "isFree": false,
    "offers": [
     {
@@ -9896,7 +9576,7 @@
      "price": 981.9
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6FN05",
@@ -9908,7 +9588,6 @@
     "name": "Yenimahalle Nazım Hikmet K.M - Yıldız Kenter Tiyatro Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5FN07-ruhokuzubu26.png",
    "isFree": false,
    "offers": [
     {
@@ -9917,7 +9596,7 @@
      "price": 1320.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6VV23",
@@ -9933,7 +9612,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6VV23-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -9961,7 +9639,6 @@
     "name": "Congresium Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/25AS9_zengin_harbiye.jpg",
    "isFree": false,
    "offers": [
     {
@@ -9970,7 +9647,7 @@
      "price": 990.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6MG05",
@@ -9986,7 +9663,6 @@
     "district": "Kızılay",
     "address": "KIZILAY, Yenişehir Postanesi Karşısı Tüpgeçit Ayağı"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/dssmc1920x.png",
    "isFree": false,
    "offers": [
     {
@@ -10018,7 +9694,6 @@
     "district": "Çankaya",
     "address": "Besa Kule İş Merkezi Çukurambar, 1480. Sk., 06510"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/4MAMB-kerimcan-2025bu.jpg",
    "isFree": false,
    "offers": [
     {
@@ -10050,7 +9725,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/3.jpg",
    "isFree": false,
    "offers": [
     {
@@ -10078,7 +9752,6 @@
     "name": "Yenimahalle Nazım Hikmet Kültür Merkezi - Genco Erkal Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6ODD3-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -10087,7 +9760,7 @@
      "price": 935.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6YBB2",
@@ -10103,7 +9776,6 @@
     "district": "Kavaklıdere",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/reckol-17-12-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -10135,7 +9807,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6BD04-halildikman.png",
    "isFree": false,
    "offers": [
     {
@@ -10168,7 +9839,6 @@
     "district": "Çankaya",
     "address": "Tunus Cad. No:66 Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5WL9T-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -10200,7 +9870,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/2.jpg",
    "isFree": false,
    "offers": [
     {
@@ -10236,7 +9905,7 @@
      "price": 981.9
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6ZE01",
@@ -10252,7 +9921,6 @@
     "district": "Altındağ",
     "address": "Hamam Arkası Sakarya Mah. Basamaklı Sok. No:3"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6ZE01-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -10280,7 +9948,6 @@
     "name": "Yenimahalle Nazım Hikmet K.M - Yıldız Kenter Tiyatro Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5RSAS-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -10289,7 +9956,7 @@
      "price": 684.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6LW15",
@@ -10301,7 +9968,6 @@
     "name": "Ve Sahne Panora",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/mahsericumbus-31226-su.png",
    "isFree": false,
    "offers": [
     {
@@ -10310,7 +9976,7 @@
      "price": 1372.5
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6MS12",
@@ -10322,7 +9988,6 @@
     "name": "Çayyolu Sahne",
     "district": "Çayyolu"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5MS2026.png",
    "isFree": false,
    "offers": [
     {
@@ -10331,7 +9996,7 @@
      "price": 672.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-324648",
@@ -10347,7 +10012,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/2000ler-turkce-pop-partisi-324648.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -10370,7 +10034,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/koray-7-10-26-su.png",
    "isFree": false,
    "offers": [
     {
@@ -10402,7 +10065,6 @@
     "district": "Çankaya",
     "address": "Tunus Cad. No:66 Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5HKF0_19201080.png",
    "isFree": false,
    "offers": [
     {
@@ -10434,7 +10096,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/4.jpg",
    "isFree": false,
    "offers": [
     {
@@ -10466,7 +10127,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/2.jpg",
    "isFree": false,
    "offers": [
     {
@@ -10500,7 +10160,7 @@
      "url": "https://www.biletix.com/etkinlik/60041/TURKIYE/tr/other-resim-yin-yang-30-01-2027-ankara"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6RS10",
@@ -10512,7 +10172,6 @@
     "name": "Ve Sahne Panora",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5RSAS-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -10521,7 +10180,7 @@
      "price": 684.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6AST2",
@@ -10533,14 +10192,13 @@
     "name": "Ankara Sanat Tiyatrosu",
     "district": "Bilkent"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5AST2-GORSEL.png",
    "offers": [
     {
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6AST2/TURKIYE/tr/art-generallerin-bes-cayi-30-01-2027-ankara"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6LW17",
@@ -10552,7 +10210,6 @@
     "name": "Yenimahalle Bld.4 Mevsim Tiyatro Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/mahsericumbus-31226-su.png",
    "isFree": false,
    "offers": [
     {
@@ -10561,7 +10218,7 @@
      "price": 1372.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6BO04",
@@ -10573,7 +10230,6 @@
     "name": "Çankaya Belediyesi Atatürk Sanat Merkezi",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6BO01-BOmaskara-1920.png",
    "isFree": false,
    "offers": [
     {
@@ -10582,7 +10238,7 @@
      "price": 1250.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6DT05",
@@ -10594,7 +10250,6 @@
     "name": "Yenimahalle Nazım Hikmet Kültür Merkezi - Genco Erkal Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5DTD2-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -10603,7 +10258,7 @@
      "price": 910.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-324390",
@@ -10619,7 +10274,6 @@
     "district": "Çankaya",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/90lar-turkce-pop-partisi-324390.jpg",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -10642,7 +10296,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/sonerarica-7-10-26.png",
    "isFree": false,
    "offers": [
     {
@@ -10674,7 +10327,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/turkce-pop-partisi-324645.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -10697,7 +10349,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/4.jpg",
    "isFree": false,
    "offers": [
     {
@@ -10725,7 +10376,6 @@
     "name": "Çayyolu Sahne",
     "district": "Çayyolu"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6MS07-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -10734,7 +10384,7 @@
      "price": 784.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-60018",
@@ -10750,7 +10400,6 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/3.jpg",
    "isFree": false,
    "offers": [
     {
@@ -10778,7 +10427,6 @@
     "name": "Aralık Sahne",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5KKF0-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -10787,7 +10435,7 @@
      "price": 572.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6MS05",
@@ -10799,7 +10447,6 @@
     "name": "Çayyolu Sahne",
     "district": "Çayyolu"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/piraye-9-12-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -10808,7 +10455,7 @@
      "price": 672.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5AI44",
@@ -10826,7 +10473,6 @@
     "district": "Çankaya",
     "address": "Oran, 235, Panora, AVM, Turan Güneş Blv. No:182, 06450"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/charlieYCX33.png",
    "isFree": false,
    "offers": [
     {
@@ -10859,7 +10505,6 @@
     "name": "Yenimahalle Bld.4 Mevsim Tiyatro Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/52S36-ckedi-1920.png",
    "isFree": false,
    "offers": [
     {
@@ -10891,7 +10536,6 @@
     "district": "Çankaya",
     "address": "Oran, 235, Panora, AVM, Turan Güneş Blv. No:182, 06450"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/charlienin-cikolata-fabrikasinda-324416.png",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -10910,7 +10554,6 @@
     "name": "Yenimahalle Bld.4 Mevsim Tiyatro Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/52S25_CRock_1920.png",
    "isFree": false,
    "offers": [
     {
@@ -10919,7 +10562,7 @@
      "price": 600.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6ANL6",
@@ -10931,7 +10574,6 @@
     "name": "Route Ankara Sahnesi",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5NL60-BU266.png",
    "isFree": false,
    "offers": [
     {
@@ -10940,7 +10582,7 @@
      "price": 660.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6VV15",
@@ -10956,7 +10598,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5JK51-BU26.png",
    "isFree": false,
    "offers": [
     {
@@ -10988,7 +10629,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5BDL5-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -11020,7 +10660,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6SK04-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -11053,7 +10692,6 @@
     "district": "Beşevler",
     "address": "BEŞEVLER, Milli Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğü Beşevler Kampüsü K Blok"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5UCOS-BU26.png",
    "isFree": false,
    "offers": [
     {
@@ -11085,7 +10723,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/newanadoluatesi3MK54.png",
    "isFree": false,
    "offers": [
     {
@@ -11116,7 +10753,6 @@
     "name": "Etimesgut Belediyesi Korkut Ata Kültür ve Kongre Merkezi",
     "district": "Etimesgut"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/4BYO6_ynitrk_2025bu.png",
    "isFree": false,
    "offers": [
     {
@@ -11148,7 +10784,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/elif-buse-dogan-326354.avif",
    "isFree": false,
    "offers": [
     {
@@ -11180,7 +10815,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6BD06-metafor.png",
    "isFree": false,
    "offers": [
     {
@@ -11208,7 +10842,6 @@
     "name": "Ankara Sanat Tiyatrosu",
     "district": "Bilkent"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6BY26-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -11217,7 +10850,7 @@
      "price": 2000.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6VV04",
@@ -11233,7 +10866,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5S540-kalbenbu26.png",
    "isFree": false,
    "offers": [
     {
@@ -11265,7 +10897,6 @@
     "district": "Kavaklıdere",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/4POCC_onurr_914504.jpg",
    "isFree": false,
    "offers": [
     {
@@ -11293,7 +10924,6 @@
     "name": "Çankaya Sahne",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5STDC-osman1304.png",
    "isFree": false,
    "offers": [
     {
@@ -11302,7 +10932,7 @@
      "price": 1944.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6YSMR",
@@ -11314,7 +10944,6 @@
     "name": "Çankaya Belediyesi Atatürk Sanat Merkezi",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/4YSMY-kirlisepeti.jpg",
    "isFree": false,
    "offers": [
     {
@@ -11323,7 +10952,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6LW02",
@@ -11339,7 +10968,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/ajdapekkan-14-10-26-su.png",
    "isFree": false,
    "offers": [
     {
@@ -11371,7 +10999,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/deryabdvci-1-10-26-su.png",
    "isFree": false,
    "offers": [
     {
@@ -11405,7 +11032,7 @@
      "url": "https://ankaragucu.org.tr/fikstur/"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6VV05",
@@ -11421,7 +11048,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5HP80BU26.png",
    "isFree": false,
    "offers": [
     {
@@ -11454,7 +11080,6 @@
     "district": "Kavaklıdere",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5K7CG-GORSEL-011226.png",
    "isFree": false,
    "offers": [
     {
@@ -11486,7 +11111,6 @@
     "district": "Ulus",
     "address": "ULUS, Talatpaşa Bulvarı 38-A Ulus"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6CNG0-BU277.png",
    "isFree": false,
    "offers": [
     {
@@ -11517,7 +11141,6 @@
     "name": "IF Performance Hall",
     "district": "Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5EIE0-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -11549,7 +11172,6 @@
     "district": "Çankaya",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/brazzaville-324421.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -11572,7 +11194,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5SC13-26su.jpg",
    "isFree": false,
    "offers": [
     {
@@ -11604,7 +11225,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5VV99-bu26.png",
    "isFree": false,
    "offers": [
     {
@@ -11636,7 +11256,6 @@
     "district": "Altındağ",
     "address": "Kale Mahallesi, Gözcü Sokak, No: 10"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/66F01-bu26.png",
    "isFree": false,
    "offers": [
     {
@@ -11669,7 +11288,6 @@
     "district": "Çankaya",
     "address": "MALTEPE, Şehit Gönenç Cad. (Maltepe Park AVM - Maltepe Camii Karşısı)"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5KZ25-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -11697,7 +11315,6 @@
     "name": "Etimesgut 100. Yıl Cumhuriyet Kültür ve Sanat Merkezi",
     "district": "Etimesgut"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5KMGD-herkeskocama26bu.png",
    "isFree": false,
    "offers": [
     {
@@ -11706,7 +11323,7 @@
      "price": 1320.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6BK00",
@@ -11718,7 +11335,6 @@
     "name": "IF Performance Hall",
     "district": "Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6BK00JF1920x.png",
    "isFree": false,
    "offers": [
     {
@@ -11727,7 +11343,7 @@
      "price": 499.5
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6VV26",
@@ -11743,7 +11359,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://ifyazilim.nyc3.digitaloceanspaces.com/EtkIO/PublicSite/VarsayilanAfisler/1.jpg",
    "isFree": false,
    "offers": [
     {
@@ -11775,7 +11390,6 @@
     "district": "Kavaklıdere",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6K709-GORSEL.png",
    "isFree": false,
    "offers": [
     {
@@ -11803,7 +11417,6 @@
     "name": "Ankara Sanat Tiyatrosu",
     "district": "Bilkent"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5AST0-GORSEL.png",
    "isFree": false,
    "offers": [
     {
@@ -11812,7 +11425,7 @@
      "price": 487.5
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6VV16",
@@ -11828,7 +11441,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/rafetelrmn-4-12-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -11860,7 +11472,6 @@
     "district": "Altındağ",
     "address": "Kale Mahallesi, Gözcü Sokak, No: 10"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/66F08-BU26.png",
    "isFree": false,
    "offers": [
     {
@@ -11892,7 +11503,6 @@
     "district": "Altındağ",
     "address": "Kale Mahallesi, Gözcü Sokak, No: 10"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/66F09-BU26.png",
    "isFree": false,
    "offers": [
     {
@@ -11926,7 +11536,7 @@
      "url": "https://ankaragucu.org.tr/fikstur/"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6HAY2",
@@ -11938,7 +11548,6 @@
     "name": "Yenimahalle Nazım Hikmet Kültür Merkezi - Genco Erkal Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/hayrettinjojo-15-9-26-su.png",
    "isFree": false,
    "offers": [
     {
@@ -11947,7 +11556,7 @@
      "price": 1425.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6VV19",
@@ -11963,7 +11572,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6VV19-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -11991,7 +11599,6 @@
     "name": "Ankara Sanat Tiyatrosu",
     "district": "Bilkent"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5AST2-GORSEL.png",
    "isFree": false,
    "offers": [
     {
@@ -12000,7 +11607,7 @@
      "price": 487.5
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6YSMT",
@@ -12012,7 +11619,6 @@
     "name": "Yenimahalle Nazım Hikmet Kültür Merkezi - Genco Erkal Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5RG11-katarsiswidebu26.png",
    "isFree": false,
    "offers": [
     {
@@ -12021,7 +11627,7 @@
      "price": 900.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6VV21",
@@ -12037,7 +11643,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6JW18-nrml.png",
    "isFree": false,
    "offers": [
     {
@@ -12065,7 +11670,6 @@
     "name": "Çankaya Sahne",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/3YK18-betularim.jpg",
    "isFree": false,
    "offers": [
     {
@@ -12074,7 +11678,7 @@
      "price": 474.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6YSMN",
@@ -12086,7 +11690,6 @@
     "name": "Yenimahalle Nazım Hikmet Kültür Merkezi - Genco Erkal Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6YSML-BU27NEW.png",
    "isFree": false,
    "offers": [
     {
@@ -12095,7 +11698,7 @@
      "price": 900.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6HM04",
@@ -12111,7 +11714,6 @@
     "district": "Çankaya",
     "address": "Tunus Cad. No:66 Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6HM04-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -12139,7 +11741,6 @@
     "name": "MEB Şura Salonu",
     "district": "Beşevler"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/kac-baba-kac-27-10-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -12148,7 +11749,7 @@
      "price": 1320.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6HM00",
@@ -12164,7 +11765,6 @@
     "district": "Çankaya",
     "address": "Tunus Cad. No:66 Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6HM00-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -12192,7 +11792,6 @@
     "name": "Ve Sahne Panora",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/kac-baba-kac-27-10-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -12201,7 +11800,7 @@
      "price": 1540.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6VV18",
@@ -12217,7 +11816,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/34T9A-dedubluman.jpg",
    "isFree": false,
    "offers": [
     {
@@ -12251,7 +11849,7 @@
      "url": "https://ankaragucu.org.tr/fikstur/"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5LN11",
@@ -12268,7 +11866,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5LN10WC1920x.png",
    "isFree": false,
    "offers": [
     {
@@ -12300,7 +11897,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/wicked-the-musical-325344.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -12323,7 +11919,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/wicked-the-musical-325345.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -12346,7 +11941,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6JLY1-BU277.png",
    "isFree": false,
    "offers": [
     {
@@ -12378,7 +11972,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/wicked-the-musical-325346.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -12401,7 +11994,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/wicked-the-musical-325347.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -12424,7 +12016,6 @@
     "district": "Altındağ",
     "address": "Kale Mahallesi, Gözcü Sokak, No: 10"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/66F03-bu26.png",
    "isFree": false,
    "offers": [
     {
@@ -12456,7 +12047,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/wicked-the-musical-325348.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -12479,7 +12069,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/wicked-the-musical-325349.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -12502,7 +12091,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/wicked-the-musical-325350.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -12525,7 +12113,6 @@
     "district": "Beşevler",
     "address": "BEŞEVLER, Milli Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğü Beşevler Kampüsü K Blok"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6AHM5-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -12558,7 +12145,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5JW85BU26.png",
    "isFree": false,
    "offers": [
     {
@@ -12590,7 +12176,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/wicked-the-musical-325351.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -12615,7 +12200,7 @@
      "url": "https://ankaragucu.org.tr/fikstur/"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-325352",
@@ -12631,7 +12216,6 @@
     "district": "Çankaya",
     "address": "Söğütözü Cad. No:1/A"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/wicked-the-musical-325352.avif",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -12654,7 +12238,6 @@
     "district": "Altındağ",
     "address": "Kale Mahallesi, Gözcü Sokak, No: 10"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/66F10BU26.png",
    "isFree": false,
    "offers": [
     {
@@ -12686,7 +12269,6 @@
     "district": "Altındağ",
     "address": "Kale Mahallesi, Gözcü Sokak, No: 10"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/66F11-BU26.png",
    "isFree": false,
    "offers": [
     {
@@ -12714,7 +12296,6 @@
     "name": "Çankaya Belediyesi Atatürk Sanat Merkezi",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5BR05_26su.png",
    "isFree": false,
    "offers": [
     {
@@ -12723,7 +12304,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6VV25",
@@ -12739,7 +12320,6 @@
     "district": "Kavaklıdere",
     "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6TX20-nrml.png",
    "isFree": false,
    "offers": [
     {
@@ -12767,7 +12347,6 @@
     "name": "Ata Sahne - TED Ankara Koleji Sahne Sanatları ve Gösteri Merkezi",
     "district": "Gölbaşı"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6PE05_19201080.png",
    "isFree": false,
    "offers": [
     {
@@ -12776,7 +12355,7 @@
      "price": 1895.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6OR07",
@@ -12788,7 +12367,6 @@
     "name": "MEB Şura Salonu",
     "district": "Beşevler"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5OR91-adudu-1920.png",
    "isFree": false,
    "offers": [
     {
@@ -12797,7 +12375,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6PE13",
@@ -12809,7 +12387,6 @@
     "name": "Ata Sahne - TED Ankara Koleji Sahne Sanatları ve Gösteri Merkezi",
     "district": "Gölbaşı"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6PE05_19201080.png",
    "isFree": false,
    "offers": [
     {
@@ -12818,7 +12395,7 @@
      "price": 1610.75
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "eio-325355",
@@ -12834,7 +12411,6 @@
     "district": "Çankaya",
     "address": "Eskişehir Yolu, Tepe Prime, 06800"
    },
-   "imageURL": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/ayna-325355.jpg",
    "offers": [
     {
      "source": "etkinlik.io",
@@ -12857,7 +12433,6 @@
     "district": "Kavaklıdere",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6HBT7-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -12885,7 +12460,6 @@
     "name": "Etimesgut Belediyesi Korkut Ata Kültür ve Kongre Merkezi",
     "district": "Etimesgut"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5OR91-adudu-1920.png",
    "isFree": false,
    "offers": [
     {
@@ -12894,7 +12468,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6ODDI",
@@ -12906,7 +12480,6 @@
     "name": "Yenimahalle Nazım Hikmet Kültür Merkezi - Genco Erkal Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5ON45-23-9-26.png",
    "isFree": false,
    "offers": [
     {
@@ -12915,7 +12488,7 @@
      "price": 880.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6PE14",
@@ -12927,7 +12500,6 @@
     "name": "Ata Sahne - TED Ankara Koleji Sahne Sanatları ve Gösteri Merkezi",
     "district": "Gölbaşı"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6PE05_19201080.png",
    "isFree": false,
    "offers": [
     {
@@ -12936,7 +12508,7 @@
      "price": 1995.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6PE15",
@@ -12948,7 +12520,6 @@
     "name": "Ata Sahne - TED Ankara Koleji Sahne Sanatları ve Gösteri Merkezi",
     "district": "Gölbaşı"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6PE05_19201080.png",
    "isFree": false,
    "offers": [
     {
@@ -12957,7 +12528,7 @@
      "price": 1695.75
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-67R00",
@@ -12973,7 +12544,6 @@
     "district": "Çankaya",
     "address": "Bahçelievler Mah. Azerbaycan Cad. No:41 Bahçelievler"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5PSLJ-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -13001,7 +12571,6 @@
     "name": "Ata Sahne - TED Ankara Koleji Sahne Sanatları ve Gösteri Merkezi",
     "district": "Gölbaşı"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6PE05_19201080.png",
    "isFree": false,
    "offers": [
     {
@@ -13010,7 +12579,7 @@
      "price": 1695.75
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6MO31",
@@ -13026,7 +12595,6 @@
     "name": "Yenimahalle Nazım Hikmet Kültür Merkezi - Genco Erkal Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/kral_sakir_19201080_19122026.png",
    "isFree": false,
    "offers": [
     {
@@ -13054,7 +12622,6 @@
     "name": "Ata Sahne - TED Ankara Koleji Sahne Sanatları ve Gösteri Merkezi",
     "district": "Gölbaşı"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6PE05_19201080.png",
    "isFree": false,
    "offers": [
     {
@@ -13063,7 +12630,7 @@
      "price": 1695.75
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "agc-20270328-ekinciler-i-skenderunspor-a-s",
@@ -13081,7 +12648,7 @@
      "url": "https://ankaragucu.org.tr/fikstur/"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6PE27",
@@ -13093,7 +12660,6 @@
     "name": "Congresium Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/amadeus-vedabu26.png",
    "isFree": false,
    "offers": [
     {
@@ -13102,7 +12668,7 @@
      "price": 1495.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6PE18",
@@ -13114,7 +12680,6 @@
     "name": "Ata Sahne - TED Ankara Koleji Sahne Sanatları ve Gösteri Merkezi",
     "district": "Gölbaşı"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6PE05_19201080.png",
    "isFree": false,
    "offers": [
     {
@@ -13123,7 +12688,7 @@
      "price": 1695.75
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6MO19",
@@ -13138,7 +12703,6 @@
     "name": "Yenimahalle Nazım Hikmet Kültür Merkezi - Genco Erkal Salonu",
     "district": "Yenimahalle"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/zerdüş_hirai_19201080_031226.png",
    "isFree": false,
    "offers": [
     {
@@ -13171,7 +12735,6 @@
     "district": "Çankaya",
     "address": "KAVAKLIDERE, Kennedy Cad. No:4"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5TU02-bu26.png",
    "isFree": false,
    "offers": [
     {
@@ -13199,7 +12762,6 @@
     "name": "CSO Ada Ankara - Ana Salon",
     "district": "Ulus"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6CNG1-GORSEL.png",
    "isFree": false,
    "offers": [
     {
@@ -13208,7 +12770,7 @@
      "price": 1375.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6OR27",
@@ -13220,7 +12782,6 @@
     "name": "MEB Şura Salonu",
     "district": "Beşevler"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5ORA4-DEC-1920.png",
    "isFree": false,
    "offers": [
     {
@@ -13229,7 +12790,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5CNG2",
@@ -13245,7 +12806,6 @@
     "district": "Ulus",
     "address": "ULUS, Talatpaşa Bulvarı 38-A Ulus"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5CNG2BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -13273,7 +12833,6 @@
     "name": "Etimesgut Belediyesi Korkut Ata Kültür ve Kongre Merkezi",
     "district": "Etimesgut"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5ORA4-DEC-1920.png",
    "isFree": false,
    "offers": [
     {
@@ -13282,7 +12841,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6VV22",
@@ -13294,7 +12853,6 @@
     "name": "Jolly Joker Ankara",
     "district": "Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/54T89-aytabu26.png",
    "isFree": false,
    "offers": [
     {
@@ -13303,7 +12861,7 @@
      "price": 1710.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "agc-20270411-erzincan-futbol-yatirimlari-a-s",
@@ -13321,7 +12879,7 @@
      "url": "https://ankaragucu.org.tr/fikstur/"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6AHMB",
@@ -13333,7 +12891,6 @@
     "name": "Congresium Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/dehablmlr-4-12-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -13342,7 +12899,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-66F12",
@@ -13358,7 +12915,6 @@
     "district": "Altındağ",
     "address": "Kale Mahallesi, Gözcü Sokak, No: 10"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/66F12-BU26.png",
    "isFree": false,
    "offers": [
     {
@@ -13390,7 +12946,6 @@
     "district": "Altındağ",
     "address": "Kale Mahallesi, Gözcü Sokak, No: 10"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/66F12-BU26.png",
    "isFree": false,
    "offers": [
     {
@@ -13418,7 +12973,6 @@
     "name": "Erimtan Arkeoloji ve Sanat Müzesi",
     "district": "Altındağ"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/66F04-bu26.png",
    "isFree": false,
    "offers": [
     {
@@ -13427,7 +12981,7 @@
      "price": 1100.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6VV24",
@@ -13439,7 +12993,6 @@
     "name": "Jolly Joker Ankara",
     "district": "Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6VV24-nrml.png",
    "isFree": false,
    "offers": [
     {
@@ -13448,7 +13001,7 @@
      "price": 969.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6X001",
@@ -13460,7 +13013,6 @@
     "name": "SoldOut Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6X001-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -13469,7 +13021,7 @@
      "price": 1375.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6DAS3",
@@ -13481,7 +13033,6 @@
     "name": "Congresium Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/emreaydinnnn2VV26.png",
    "isFree": false,
    "offers": [
     {
@@ -13490,7 +13041,7 @@
      "price": 900.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "agc-20270424-52-orduspor-fk",
@@ -13508,7 +13059,7 @@
      "url": "https://ankaragucu.org.tr/fikstur/"
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5HMBV",
@@ -13520,7 +13071,6 @@
     "name": "SoldOut Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5SCDIkaan-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -13529,7 +13079,7 @@
      "price": 750.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6BD07",
@@ -13541,7 +13091,6 @@
     "name": "IF Performance Hall Tepe Prime",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/2AYN0_ayna.jpg",
    "isFree": false,
    "offers": [
     {
@@ -13550,7 +13099,7 @@
      "price": 770.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6JB10",
@@ -13562,7 +13111,6 @@
     "name": "Congresium Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/tantasci_2027.png",
    "isFree": false,
    "offers": [
     {
@@ -13571,7 +13119,7 @@
      "price": 2260.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6VV14",
@@ -13583,7 +13131,6 @@
     "name": "Jolly Joker Ankara",
     "district": "Kavaklıdere"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/campcld-3-12-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -13592,7 +13139,7 @@
      "price": 675.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6JB11",
@@ -13604,7 +13151,6 @@
     "name": "Congresium Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/tantasci_2027.png",
    "isFree": false,
    "offers": [
     {
@@ -13613,7 +13159,7 @@
      "price": 2260.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-66F05",
@@ -13625,7 +13171,6 @@
     "name": "Erimtan Arkeoloji ve Sanat Müzesi",
     "district": "Altındağ"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/66F05-bu26.png",
    "isFree": false,
    "offers": [
     {
@@ -13634,7 +13179,7 @@
      "price": 1100.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6RG02",
@@ -13646,7 +13191,6 @@
     "name": "SoldOut Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6RG02-BU27.png",
    "isFree": false,
    "offers": [
     {
@@ -13655,7 +13199,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-66F14",
@@ -13667,7 +13211,6 @@
     "name": "Erimtan Arkeoloji ve Sanat Müzesi",
     "district": "Altındağ"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/66F14BU26.png",
    "isFree": false,
    "offers": [
     {
@@ -13676,7 +13219,7 @@
      "price": 1080.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-66F15",
@@ -13688,7 +13231,6 @@
     "name": "Erimtan Arkeoloji ve Sanat Müzesi",
     "district": "Altındağ"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/66F15-BU26.png",
    "isFree": false,
    "offers": [
     {
@@ -13697,7 +13239,7 @@
      "price": 1080.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6X004",
@@ -13709,7 +13251,6 @@
     "name": "Milyon Performance Hall Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/nevermore-26su.png",
    "isFree": false,
    "offers": [
     {
@@ -13718,7 +13259,7 @@
      "price": 2000.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-6EP01",
@@ -13730,7 +13271,6 @@
     "name": "CerModern",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/6EP01_19201080.png",
    "isFree": false,
    "offers": [
     {
@@ -13739,7 +13279,7 @@
      "price": 1950.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-66F16",
@@ -13751,7 +13291,6 @@
     "name": "Erimtan Arkeoloji ve Sanat Müzesi",
     "district": "Altındağ"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/66F16BU26.png",
    "isFree": false,
    "offers": [
     {
@@ -13760,7 +13299,7 @@
      "price": 1080.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-66F17",
@@ -13772,7 +13311,6 @@
     "name": "Erimtan Arkeoloji ve Sanat Müzesi",
     "district": "Altındağ"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/66F17-BU26.png",
    "isFree": false,
    "offers": [
     {
@@ -13781,7 +13319,7 @@
      "price": 1080.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   },
   {
    "id": "bx-5X026",
@@ -13793,7 +13331,6 @@
     "name": "SoldOut Ankara",
     "district": "Çankaya"
    },
-   "imageURL": "https://www.biletix.com/static/images/live/event/eventimages/5X023-blackbu26.png",
    "isFree": false,
    "offers": [
     {
@@ -13802,7 +13339,7 @@
      "price": 1120.0
     }
    ],
-   "updatedAt": "2026-12-20T15:33:37+03:00"
+   "updatedAt": "2026-12-20T16:52:02+03:00"
   }
  ]
 }

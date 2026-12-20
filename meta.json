@@ -1,16 +1,16 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-20T12:33:37Z",
- "count": 533,
+ "generatedAt": "2026-12-20T13:52:02Z",
+ "count": 536,
  "sources": [
   {
    "id": "etkinlikio",
    "name": "etkinlik.io",
-   "count": 354,
-   "fetched": 359,
+   "count": 353,
+   "fetched": 358,
    "status": "ok",
    "note": null,
-   "imagesAllowed": true,
+   "imagesAllowed": false,
    "enabled": true,
    "possiblyIncomplete": [
     "Atölye × Hobi & Yaşam Tarzı",
@@ -26,11 +26,11 @@
   {
    "id": "biletix",
    "name": "Biletix",
-   "count": 344,
-   "fetched": 346,
+   "count": 346,
+   "fetched": 348,
    "status": "ok",
    "note": null,
-   "imagesAllowed": true,
+   "imagesAllowed": false,
    "enabled": true
   },
   {
@@ -40,7 +40,7 @@
    "fetched": 37,
    "status": "ok",
    "note": null,
-   "imagesAllowed": true,
+   "imagesAllowed": false,
    "enabled": true
   },
   {
@@ -50,7 +50,7 @@
    "fetched": 74,
    "status": "ok",
    "note": null,
-   "imagesAllowed": true,
+   "imagesAllowed": false,
    "enabled": true
   },
   {
@@ -60,7 +60,7 @@
    "fetched": 16,
    "status": "ok",
    "note": null,
-   "imagesAllowed": true,
+   "imagesAllowed": false,
    "enabled": true
   },
   {
@@ -70,7 +70,7 @@
    "fetched": 33,
    "status": "ok",
    "note": null,
-   "imagesAllowed": true,
+   "imagesAllowed": false,
    "enabled": true
   }
  ]
