@@ -1,0 +1,77 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-20T11:57:39Z",
+ "count": 526,
+ "sources": [
+  {
+   "id": "etkinlikio",
+   "name": "etkinlik.io",
+   "count": 356,
+   "fetched": 361,
+   "status": "ok",
+   "note": null,
+   "imagesAllowed": false,
+   "enabled": true,
+   "possiblyIncomplete": [
+    "Atölye × Hobi & Yaşam Tarzı",
+    "Konser × Pop Müzik",
+    "Sahne Sanatları × Tiyatro ve Gösteriler",
+    "* × Hobi & Yaşam Tarzı",
+    "* × Pop Müzik",
+    "* × Sanat",
+    "* × Tiyatro ve Gösteriler"
+   ],
+   "completeUntil": "2026-12-30T20:00:00+03:00"
+  },
+  {
+   "id": "biletix",
+   "name": "Biletix",
+   "count": 335,
+   "fetched": 337,
+   "status": "ok",
+   "note": null,
+   "imagesAllowed": false,
+   "enabled": true
+  },
+  {
+   "id": "biletino",
+   "name": "Biletino",
+   "count": 17,
+   "fetched": 37,
+   "status": "ok",
+   "note": null,
+   "imagesAllowed": false,
+   "enabled": true
+  },
+  {
+   "id": "ankara_bel",
+   "name": "Ankara Büyükşehir Kültür Sanat",
+   "count": 5,
+   "fetched": 74,
+   "status": "ok",
+   "note": null,
+   "imagesAllowed": false,
+   "enabled": true
+  },
+  {
+   "id": "ankaragucu",
+   "name": "MKE Ankaragücü",
+   "count": 8,
+   "fetched": 16,
+   "status": "ok",
+   "note": null,
+   "imagesAllowed": false,
+   "enabled": true
+  },
+  {
+   "id": "tvf",
+   "name": "TVF Voleybol",
+   "count": 9,
+   "fetched": 33,
+   "status": "ok",
+   "note": null,
+   "imagesAllowed": false,
+   "enabled": true
+  }
+ ]
+}
