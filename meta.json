@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-22T01:00:09Z",
- "count": 526,
+ "generatedAt": "2026-12-23T01:00:10Z",
+ "count": 530,
  "sources": [
   {
    "id": "etkinlikio",
    "name": "etkinlik.io",
-   "count": 359,
-   "fetched": 364,
+   "count": 360,
+   "fetched": 365,
    "status": "ok",
    "note": null,
    "imagesAllowed": false,
@@ -22,13 +22,13 @@
     "* × Sanat",
     "* × Tiyatro ve Gösteriler"
    ],
-   "completeUntil": "2027-01-03T14:30:00+03:00"
+   "completeUntil": "2027-01-04T14:30:00+03:00"
   },
   {
    "id": "biletix",
    "name": "Biletix",
-   "count": 345,
-   "fetched": 346,
+   "count": 349,
+   "fetched": 350,
    "status": "ok",
    "note": null,
    "imagesAllowed": false,
@@ -37,8 +37,8 @@
   {
    "id": "biletino",
    "name": "Biletino",
-   "count": 16,
-   "fetched": 37,
+   "count": 17,
+   "fetched": 38,
    "status": "ok",
    "note": null,
    "imagesAllowed": false,
@@ -47,8 +47,8 @@
   {
    "id": "ankara_bel",
    "name": "Ankara Büyükşehir Kültür Sanat",
-   "count": 5,
-   "fetched": 74,
+   "count": 6,
+   "fetched": 75,
    "status": "ok",
    "note": null,
    "imagesAllowed": false,
