@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-25T01:00:08Z",
+ "generatedAt": "2026-12-26T01:00:09Z",
  "events": [
   {
    "id": "abb-halacli-mehmet-aga-konagi",
@@ -18,7 +18,7 @@
      "url": "https://kultursanat.ankara.bel.tr/event/halacli-mehmet-aga-konagi"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "abb-beygir-gucu-sergisi-esat-hal-galeride",
@@ -40,7 +40,7 @@
      "url": "https://kultursanat.ankara.bel.tr/event/beygir-gucu-sergisi-esat-hal-galeride"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "abb-yalan-makinesi-komedi",
@@ -58,61 +58,7 @@
      "url": "https://biletinial.com/tr-tr/tiyatro/yalan-makinasi-abb"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
-  },
-  {
-   "id": "bx-5FRS7",
-   "title": "Kuzey Masalı Kış Festivali - 8.Gün",
-   "summary": "Kuzey Masalı Kış Festivali, 18–27 Aralık 2026 tarihleri arasında Ankara ATO Congresium’da ziyaretçilerini masalsı bir kış atmosferinde buluşturuyor. On gün boyunca her yaştan misafire hitap eden…",
-   "category": "family",
-   "tags": [
-    "Parti & Canlı Müzik"
-   ],
-   "startsAt": "2026-12-25T11:00:00+03:00",
-   "endsAt": "2026-12-25T22:00:00+03:00",
-   "venue": {
-    "name": "Congresium Ankara",
-    "district": "Çankaya",
-    "address": "Söğütözü Cad. No:1/A"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletix",
-     "url": "https://www.biletix.com/etkinlik/5FRS7/TURKIYE/tr/art-kuzey-masali-kis-festivali-8-gun-25-12-2026-ankara",
-     "price": 806.5
-    },
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/319666/kuzey-masali-kis-festivali-8gun"
-    }
-   ],
-   "updatedAt": "2026-11-16T21:13:03Z",
-   "aliases": [
-    "eio-319666"
-   ]
-  },
-  {
-   "id": "eio-323906",
-   "title": "Ankara Açık Büfe Mum Workshop - Ankara Mum Atölyesi",
-   "summary": "Bu kez ne yapacağına biz değil, sen karar veriyorsun! Birbirinden renkli çiçekler, meyveler, kurdeleler, kalpler, deniz kabukları, doğal süslemeler ve çok daha fazlası... Tıpkı bir açık büfede olduğu…",
-   "category": "workshop",
-   "tags": [
-    "Hobi & Yaşam Tarzı"
-   ],
-   "startsAt": "2026-12-25T12:30:00+03:00",
-   "venue": {
-    "name": "Bo Essences & Workshop Studio",
-    "district": "Yenimahalle",
-    "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
-   },
-   "offers": [
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/323906/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi"
-    }
-   ],
-   "updatedAt": "2026-12-01T17:26:08Z"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bt-1e9h",
@@ -135,715 +81,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
-  },
-  {
-   "id": "eio-323259",
-   "title": "Parfüm Workshop - Ankara Parfüm Atölyesi",
-   "summary": "TÜRKİYE'NİN EN KAPSAMLI PARFÜM WORKSHOP DENEYİMİ120 farklı esans. Binlerce olası kombinasyon. Tek bir sonuç: Tamamen sana ait bir koku.Çiçeksi, odunsu, meyvemsi, baharatlı, ferah ve çok daha fazlası……",
-   "category": "workshop",
-   "tags": [
-    "Hobi & Yaşam Tarzı"
-   ],
-   "startsAt": "2026-12-25T14:30:00+03:00",
-   "venue": {
-    "name": "Bo Essences & Workshop Studio",
-    "district": "Yenimahalle",
-    "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
-   },
-   "offers": [
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/323259/parfum-workshop-ankara-parfum-atolyesi"
-    }
-   ],
-   "updatedAt": "2026-11-30T17:32:07Z"
-  },
-  {
-   "id": "bt-1epg",
-   "title": "Christmas with Umutcan Tütüncü - Random Play Dance - Just Dance",
-   "summary": "We waited a year for this #INTERNATIONAL #Christmas #PARTY Plus Random Play Dance and Just Dance With World Champion Umutcan Tütüncü @can_ttnc Friday 25th of December LOCATION: Midas Hotel Roof Club…",
-   "category": "expo",
-   "tags": [
-    "yilbasi"
-   ],
-   "startsAt": "2026-12-25T15:00:00+03:00",
-   "endsAt": "2026-12-26T00:00:00+03:00",
-   "venue": {
-    "name": "Midas Hotel",
-    "district": "Çankaya",
-    "address": "Tunus Cd. No:20 Kavaklıdere"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletino",
-     "url": "https://biletino.com/tr/e-1epg/christmas-with-umutcan-tutuncu-random-play-dance-just-dance/",
-     "price": 310.0,
-     "availability": "available"
-    }
-   ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
-  },
-  {
-   "id": "bt-1eus",
-   "title": "Vision Board Atölyesi 2027",
-   "summary": "KAHVENİ AL, HAYALLERİNİ KAP GEL!2027'den neler bekliyorsun? Aşk mı, kariyer mi, bol para mı, gezgin gibi seyahat mi, yepyeni başlangıçlar mı?Kahve falında üç vakte kadar çıkacak ne varsa hepsini…",
-   "category": "workshop",
-   "startsAt": "2026-12-25T16:00:00+03:00",
-   "endsAt": "2026-12-25T18:00:00+03:00",
-   "venue": {
-    "name": "Maya Cafe Bistro",
-    "district": "Çankaya",
-    "address": "İlkadım Mahallesi Sinan Caddesi, Dikmen Cd No:9/E, 06660 Çankaya/Ankara"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletino",
-     "url": "https://biletino.com/tr/e-1eus/vision-board-atolyesi-2027/",
-     "price": 510.0,
-     "availability": "available"
-    }
-   ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
-  },
-  {
-   "id": "eio-323907",
-   "title": "Ankara Açık Büfe Mum Workshop - Ankara Mum Atölyesi",
-   "summary": "Bu kez ne yapacağına biz değil, sen karar veriyorsun! Birbirinden renkli çiçekler, meyveler, kurdeleler, kalpler, deniz kabukları, doğal süslemeler ve çok daha fazlası... Tıpkı bir açık büfede olduğu…",
-   "category": "workshop",
-   "tags": [
-    "Hobi & Yaşam Tarzı"
-   ],
-   "startsAt": "2026-12-25T16:30:00+03:00",
-   "venue": {
-    "name": "Bo Essences & Workshop Studio",
-    "district": "Yenimahalle",
-    "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
-   },
-   "offers": [
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/323907/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi"
-    }
-   ],
-   "updatedAt": "2026-12-01T17:26:08Z"
-  },
-  {
-   "id": "bt-1eqk",
-   "title": "Zeki Müren Anma Konseri",
-   "summary": "Uzun yıllardır çalışmalarını sürdüren ODTÜ Klasik Türk Müziği Topluluğu olarak, şef Poyraz ARCASOY yönetimindeki öğrenci koromuzdan ünlü bestekar ve yorumcu Zeki Müren'in yorumuyla özdeşleşmiş…",
-   "category": "concert",
-   "startsAt": "2026-12-25T17:00:00+03:00",
-   "endsAt": "2026-12-25T19:00:00+03:00",
-   "venue": {
-    "name": "ODTÜ Mimarlık Amfisi",
-    "district": "Çankaya",
-    "address": "Üniversiteler, ODTÜ Kampüsü, Çankaya/Ankara, Türkiye"
-   },
-   "offers": [
-    {
-     "source": "Biletino",
-     "url": "https://biletino.com/tr/e-1eqk/zeki-muren-anma-konseri/",
-     "availability": "soldout"
-    }
-   ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
-  },
-  {
-   "id": "bt-1etr",
-   "title": "GEN Z Pop - Christmas (IF Performance - 25 Aralık)",
-   "summary": "SANTA'S GOT PLANS. AND SO DO WE!Bu Christmas, GEN Z POP ve RED NOEL aynı dans pistinde buluşuyor!Britney’den Rihanna’ya, Lady Gaga’dan One Direction’a… Bir neslin unutamadığı şarkılar, yılın en…",
-   "category": "concert",
-   "tags": [
-    "yilbasi"
-   ],
-   "startsAt": "2026-12-25T17:30:00+03:00",
-   "endsAt": "2026-12-25T22:00:00+03:00",
-   "venue": {
-    "name": "IF Performance Hall",
-    "district": "Çankaya",
-    "address": "Kavaklıdere Mah. Tunus Cad. No:14/A"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletino",
-     "url": "https://biletino.com/tr/e-1etr/gen-z-pop-christmas-if-performance-25-aralik/",
-     "price": 410.0,
-     "availability": "available"
-    }
-   ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
-  },
-  {
-   "id": "bt-1egy",
-   "title": "Red Noel Party / 25 Aralık IF Performance Tunus",
-   "summary": "SANTA'S GOT PLANS. AND SO DO WE! Yıllar sonra ara verdiğimiz yerden Red Noel etkinliğimiz devam ediyor!Bu Noel'de uslu çocuklar listesinde olmaya gerek yok! Kırmızının en güzel tonları, gecenin…",
-   "category": "expo",
-   "tags": [
-    "yilbasi"
-   ],
-   "startsAt": "2026-12-25T17:30:00+03:00",
-   "endsAt": "2026-12-25T23:00:00+03:00",
-   "venue": {
-    "name": "IF Performance Hall",
-    "district": "Çankaya",
-    "address": "Kavaklıdere Mah. Tunus Cad. No:14/A"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletino",
-     "url": "https://biletino.com/tr/e-1egy/red-noel-party-25-aralik-if-performance-tunus/",
-     "price": 410.0,
-     "availability": "available"
-    }
-   ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
-  },
-  {
-   "id": "bt-1enl",
-   "title": "Berkcan Demir",
-   "summary": "Berkcan Demir, 25 Aralık Cuma akşamı The Clubhouse Jazz Bar sahnesinde! Kendine özgü müzik tarzı ve enerjik DJ performansıyla Berkcan Demir, müzikseverlere ritim ve eğlence dolu bir gece yaşatmaya…",
-   "category": "concert",
-   "startsAt": "2026-12-25T18:00:00+03:00",
-   "endsAt": "2026-12-25T20:55:00+03:00",
-   "venue": {
-    "name": "The Clubhouse Jazz Bar, Sheraton Ankara",
-    "district": "Çankaya",
-    "address": "Gaziosmanpaşa, Şht. Ömer Haluk Sipahioğlu Sk., Çankaya/Ankara, Türkiye"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletino",
-     "url": "https://biletino.com/tr/e-1enl/berkcan-demir/",
-     "price": 610.0,
-     "availability": "available"
-    }
-   ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
-  },
-  {
-   "id": "eio-323260",
-   "title": "Parfüm Workshop - Ankara Parfüm Atölyesi",
-   "summary": "TÜRKİYE'NİN EN KAPSAMLI PARFÜM WORKSHOP DENEYİMİ120 farklı esans. Binlerce olası kombinasyon. Tek bir sonuç: Tamamen sana ait bir koku.Çiçeksi, odunsu, meyvemsi, baharatlı, ferah ve çok daha fazlası……",
-   "category": "workshop",
-   "tags": [
-    "Hobi & Yaşam Tarzı"
-   ],
-   "startsAt": "2026-12-25T18:30:00+03:00",
-   "venue": {
-    "name": "Bo Essences & Workshop Studio",
-    "district": "Yenimahalle",
-    "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
-   },
-   "offers": [
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/323260/parfum-workshop-ankara-parfum-atolyesi"
-    }
-   ],
-   "updatedAt": "2026-11-30T17:32:07Z"
-  },
-  {
-   "id": "bx-53306",
-   "title": "Resim - Çifte Kumrular",
-   "summary": "Kendi Sanat Yağlıboya Tablonuzu Yaratın! Keyifli bir ortamda, harika müzikler eşliğinde, sonunda sizi bile şaşırtacak bir yağlıboya tablo yaratmaya ne dersiniz? Masterpiece, sanatla dolu bir deneyim…",
-   "category": "workshop",
-   "tags": [
-    "Sanat"
-   ],
-   "startsAt": "2026-12-25T19:00:00+03:00",
-   "venue": {
-    "name": "Masterpiece Ankara",
-    "district": "Çankaya"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletix",
-     "url": "https://www.biletix.com/etkinlik/53306/TURKIYE/tr/other-resim-cifte-kumrular-25-12-2026-ankara",
-     "price": 777.3
-    },
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/320121/resim-cifte-kumrular"
-    }
-   ],
-   "updatedAt": "2026-11-17T20:56:03Z",
-   "aliases": [
-    "eio-320121"
-   ]
-  },
-  {
-   "id": "bx-53384",
-   "title": "Resim - Çifte Kumrular",
-   "summary": "Kendi Sanat Yağlıboya Tablonuzu Yaratın! Keyifli bir ortamda, harika müzikler eşliğinde, sonunda sizi bile şaşırtacak bir yağlıboya tablo yaratmaya ne dersiniz? Masterpiece, sanatla dolu bir deneyim…",
-   "category": "workshop",
-   "tags": [
-    "Sanat"
-   ],
-   "startsAt": "2026-12-25T19:00:00+03:00",
-   "venue": {
-    "name": "Masterpiece Ümitköy",
-    "district": "Çankaya"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletix",
-     "url": "https://www.biletix.com/etkinlik/53384/TURKIYE/tr/other-resim-cifte-kumrular-25-12-2026-ankara",
-     "price": 777.3
-    },
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/321024/resim-cifte-kumrular"
-    }
-   ],
-   "updatedAt": "2026-11-23T21:11:03Z",
-   "aliases": [
-    "eio-321024"
-   ]
-  },
-  {
-   "id": "bt-1eh1",
-   "title": "CHRISTMAS PARTY @ AVALON",
-   "summary": "CHRISTMAS PARTY @ AVALON 99 Production sunar! Yıl sonu enerjisini Avalon Ankara’da zirveye taşıyoruz. DJ Doğancan Gülseçgin ve DJ Selim Gezer’in setleriyle gece boyu kesintisiz ritim ve eğlence seni…",
-   "category": "concert",
-   "startsAt": "2026-12-25T19:30:00+03:00",
-   "endsAt": "2026-12-26T00:00:00+03:00",
-   "venue": {
-    "name": "Avalon",
-    "district": "Çankaya",
-    "address": "Kavaklıdere, Tahran Cd. Ankara Hiltonsa no: 12/1, 06690 Çankaya/Ankara"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletino",
-     "url": "https://biletino.com/tr/e-1eh1/christmas-party-avalon/",
-     "price": 835.0,
-     "availability": "available"
-    }
-   ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
-  },
-  {
-   "id": "bt-1eul",
-   "title": "CHRISTMAS MARKET @terrace",
-   "summary": "GAIA PROJECT PRESENTS | CHRISTMAS MARKET25 Aralık’ta Noel gecesini GAIA ruhuyla kutluyoruz! Kimimiz stüdyoda bir bassline’ın, kimimiz bir tuvalde renklerin peşinde saatleri unutuyoruz. Günün sonunda…",
-   "category": "concert",
-   "tags": [
-    "yilbasi"
-   ],
-   "startsAt": "2026-12-25T20:00:00+03:00",
-   "endsAt": "2026-12-26T02:00:00+03:00",
-   "venue": {
-    "name": "PIXEL @terrace",
-    "district": "Çankaya",
-    "address": "Kavaklıdere, Tunus Cd no 66, 06680 Çankaya/Ankara, Türkiye"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletino",
-     "url": "https://biletino.com/tr/e-1eul/christmas-market-terrace/",
-     "price": 410.0,
-     "availability": "available"
-    }
-   ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
-  },
-  {
-   "id": "bx-5LA78",
-   "title": "Hakan Altun",
-   "summary": "Hakan Altun, Günay Restaurant Ankara sahnesinde sizlerle..",
-   "category": "concert",
-   "tags": [
-    "Pop Müzik"
-   ],
-   "startsAt": "2026-12-25T20:00:00+03:00",
-   "venue": {
-    "name": "Günay Restaurant Ankara",
-    "district": "Gölbaşı"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletix",
-     "url": "https://www.biletix.com/etkinlik/5LA78/TURKIYE/tr/music-hakan-altun-25-12-2026-ankara",
-     "price": 12500.0
-    },
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/325044/hakan-altun"
-    }
-   ],
-   "updatedAt": "2026-12-09T18:31:03Z",
-   "aliases": [
-    "eio-325044"
-   ]
-  },
-  {
-   "id": "bx-5RSAX",
-   "title": "Hisseli Harikalar Kumpanyası",
-   "summary": "Hisseli Harikalar Kumpanyası Oyun, Anadolu'da turneye çıkan bir gezici tiyatronun içerdiği renkli karakterler aracılığıyla sahne sanatlarının zorluklarını ve sanatçıların yaşadığı durumları mizahi…",
-   "category": "stage",
-   "tags": [
-    "Tiyatro ve Gösteriler"
-   ],
-   "startsAt": "2026-12-25T20:00:00+03:00",
-   "venue": {
-    "name": "Ve Sahne Panora",
-    "district": "Çankaya",
-    "address": "Oran, 235, Panora, AVM, Turan Güneş Blv. No:182, 06450"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletix",
-     "url": "https://www.biletix.com/etkinlik/5RSAX/TURKIYE/tr/art-hisseli-harikalar-kumpanyasi-25-12-2026-ankara",
-     "price": 684.0
-    },
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/318210/hisseli-harikalar-kumpanyasi"
-    }
-   ],
-   "updatedAt": "2026-11-04T22:28:06Z",
-   "aliases": [
-    "eio-318210"
-   ]
-  },
-  {
-   "id": "eio-320728",
-   "title": "Kaç Baba Kaç",
-   "summary": "Her saniyesi entrika ile döşenmiş çok hareketli çok eğlenceli, bol bol kahkahalı dertten tasadan uzak bir oyun. DR. David Morgan'ın hayatının en önemli anı olacak sempozyuma çıkmak için…",
-   "category": "stage",
-   "tags": [
-    "Tiyatro ve Gösteriler"
-   ],
-   "startsAt": "2026-12-25T20:00:00+03:00",
-   "venue": {
-    "name": "Elya Center Avm",
-    "district": "Çankaya",
-    "address": "Konutkent, Dumlupınar Blv. No:399"
-   },
-   "offers": [
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/320728/kac-baba-kac"
-    }
-   ],
-   "updatedAt": "2026-11-21T20:01:05Z"
-  },
-  {
-   "id": "eio-320775",
-   "title": "Milenaya Mektuplar",
-   "summary": "Kafka ve Milena, Prag’da tanışmışlardır. Milena gazetecidir ve iyi derecede Çek diline hakimdir. Kafka ile olan dostlukları, Kafka'nın yazılarını Çekçe’ye çevirmesini istemesiyle başlar. Milena…",
-   "category": "stage",
-   "tags": [
-    "Tiyatro ve Gösteriler"
-   ],
-   "startsAt": "2026-12-25T20:00:00+03:00",
-   "venue": {
-    "name": "Era Tiyatro Gösteri Merkezi",
-    "district": "Çankaya",
-    "address": "Erzurum, Talatpaşa Blv 156D"
-   },
-   "offers": [
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/320775/milenaya-mektuplar"
-    }
-   ],
-   "updatedAt": "2026-11-22T20:13:04Z"
-  },
-  {
-   "id": "bx-5IB12",
-   "title": "Paşa Konağına Kaç Talip Sığar?",
-   "summary": "Perde Sanat Tiyatrosu’nun 10. yılına özel olarak sahneye taşıdığı Paşa Konağına Kaç Talip Sığar? , aşkın, entrikanın ve beklenmedik karşılaşmaların iç içe geçtiği eğlenceli bir güldürüklü temaşa! Bir…",
-   "category": "stage",
-   "tags": [
-    "Tiyatro ve Gösteriler"
-   ],
-   "startsAt": "2026-12-25T20:00:00+03:00",
-   "venue": {
-    "name": "CerModern",
-    "district": "Çankaya",
-    "address": "Altınsoy Cad. No:3 06101"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletix",
-     "url": "https://www.biletix.com/etkinlik/5IB12/TURKIYE/tr/art-pasa-konagina-kac-talip-sigar-25-12-2026-ankara",
-     "price": 560.0
-    },
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/318654/pasa-konagina-kac-talip-sigar"
-    }
-   ],
-   "updatedAt": "2026-11-23T21:04:04Z",
-   "aliases": [
-    "eio-318654"
-   ]
-  },
-  {
-   "id": "abb-seb-i-arus",
-   "title": "Şeb-i Arus",
-   "summary": "Kur’an-ı Kerim tilaveti, kasideler ve tasavvuf musikisi dinletisinin yer alacağı programda, Mevlânâ’nın sevgi, hoşgörü ve birlik anlayışı tasavvuf kültürünün zengin müzik geleneğiyle bir araya…",
-   "category": "concert",
-   "startsAt": "2026-12-25T20:00:00+03:00",
-   "venue": {
-    "name": "Kültür ve Sanat Merkezi"
-   },
-   "offers": [
-    {
-     "source": "Biletinial",
-     "url": "https://biletinial.com/tr-tr/tiyatro/seb-i-arus-"
-    }
-   ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
-  },
-  {
-   "id": "eio-315587",
-   "title": "3lü Stand Up Gecesi - Falan",
-   "summary": "Yeni neslin en iyi stand up komedyenleri 3’lü Stand Up Gecesi Falan’da!Arif Şengel-Türkiye’nin ilk ve tek metalci komedyeniFerhat Demirci - kültürel çatışmaları azınlıkların bakış açısından değil de…",
-   "category": "standup",
-   "tags": [
-    "Tiyatro ve Gösteriler"
-   ],
-   "startsAt": "2026-12-25T20:30:00+03:00",
-   "venue": {
-    "name": "Fade Stage & Coffee",
-    "district": "Çankaya",
-    "address": "Güvenevler Mahallesi, Cinnah Caddesi, Farabi Sk. 39/A, 06690"
-   },
-   "offers": [
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/315587/3lu-stand-up-gecesi-falan"
-    }
-   ],
-   "updatedAt": "2026-10-27T00:01:02Z"
-  },
-  {
-   "id": "eio-318471",
-   "title": "Boşanma Teklifi",
-   "summary": "Merve Sevi ve Barbaros Uzunöner’den harika bir komedi..İktidarı destekleyen bir adam ile muhalefeti destekleyen bir kadının ilişkisi tüm komik ayrıntıları ile sahnede.Farklı partilerin insanları…",
-   "category": "stage",
-   "tags": [
-    "Tiyatro ve Gösteriler"
-   ],
-   "startsAt": "2026-12-25T20:30:00+03:00",
-   "venue": {
-    "name": "Çayyolu Sahne",
-    "district": "Yenimahalle",
-    "address": "ÇAYYOLU, Dumlupınar Bulvarı No:381 Sisa Kule B Blok No:4"
-   },
-   "offers": [
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/318471/bosanma-teklifi"
-    }
-   ],
-   "updatedAt": "2026-11-04T23:23:02Z"
-  },
-  {
-   "id": "eio-313763",
-   "title": "Hayrettin ile Kaos Night",
-   "summary": "Hayrettin ile Kaos Night,25 Aralık günü Yenimahalle Nazım Hikmet Kültür Merkezi - Genco Erkal Salonu sahnesinde sizlerle..YouTube’dan Instagram’a, TikTok’tan televizyona kadar birçok platformda…",
-   "category": "stage",
-   "tags": [
-    "Tiyatro ve Gösteriler"
-   ],
-   "startsAt": "2026-12-25T20:30:00+03:00",
-   "venue": {
-    "name": "Yenimahalle Nazım Hikmet KM",
-    "district": "Yenimahalle",
-    "address": "Urankent Girişi, No: 50"
-   },
-   "offers": [
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/313763/hayrettin-ile-kaos-night"
-    }
-   ],
-   "updatedAt": "2026-11-23T21:08:02Z"
-  },
-  {
-   "id": "bx-5MN89",
-   "title": "Afife",
-   "summary": "Afife Tiyatro ve Zorlu PSM ortaklığıyla, Ment Event organizasyonunda sezonun en iddialı oyunu ‘’Afife’’ seyircisiyle buluşuyor. “Bu dünyada kadın olmanın gereği… Var olmak istiyorsan yanman gerek…",
-   "category": "stage",
-   "tags": [
-    "Tiyatro ve Gösteriler"
-   ],
-   "startsAt": "2026-12-25T21:00:00+03:00",
-   "venue": {
-    "name": "Congresium Ankara",
-    "district": "Çankaya",
-    "address": "Söğütözü Cad. No:1/A"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletix",
-     "url": "https://www.biletix.com/etkinlik/5MN89/TURKIYE/tr/art-afife-25-12-2026-ankara",
-     "price": 2052.0
-    },
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/314652/afife"
-    }
-   ],
-   "updatedAt": "2026-10-21T22:38:02Z",
-   "aliases": [
-    "eio-314652"
-   ]
-  },
-  {
-   "id": "eio-322067",
-   "title": "Altı Üstü Stand Up Gecesi",
-   "summary": "Terapi Stand Up’ın öne çıkan komedyenleri Altı Üstü sahnesinde buluşuyor.Bol kahkahalı, enerjisi yüksek, sürprizlerle dolu bir gece sizi bekliyor. Her anı eğlenceli, her anı hareketli bir stand-up…",
-   "category": "standup",
-   "tags": [
-    "Tiyatro ve Gösteriler"
-   ],
-   "startsAt": "2026-12-25T21:00:00+03:00",
-   "venue": {
-    "name": "Altı Üstü Bar",
-    "district": "Çankaya",
-    "address": "Konur Sk. No:26"
-   },
-   "offers": [
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/322067/alti-ustu-stand-up-gecesi"
-    }
-   ],
-   "updatedAt": "2026-11-25T18:12:05Z"
-  },
-  {
-   "id": "eio-320246",
-   "title": "Wonderluma",
-   "summary": "Bu kış, ışıkları takip et. WONDERLUMA, CEPA’da başlıyor! CEPA’da bambaşka bir kış dünyasının kapıları açılıyor. Işıl ışıl sokaklar, her köşede yeni bir keşif ve sevdiklerinle paylaşacağın unutulmaz…",
-   "category": "expo",
-   "tags": [
-    "Parti & Canlı Müzik"
-   ],
-   "startsAt": "2026-12-25T21:00:00+03:00",
-   "endsAt": "2026-12-25T23:00:00+03:00",
-   "venue": {
-    "name": "CEPA Alışveriş Merkezi",
-    "district": "Çankaya",
-    "address": "Mustafa Kemal, 2123. Cad. No:2 D:424"
-   },
-   "offers": [
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/320246/wonderluma"
-    }
-   ],
-   "updatedAt": "2026-12-08T17:30:07Z"
-  },
-  {
-   "id": "bx-5VV86",
-   "title": "Çelik",
-   "summary": "Çelik, 25 Aralık akşamı Jolly Joker Ankara sahnesinde. Sınırlı sayıda Avantajlı Dönem biletlerini kaçırmayın ! Sahne Önü (VIP) - İkramlı * Sahne önünde yer alan ilk 3 sıra bistroların bulunduğu alanı…",
-   "category": "concert",
-   "tags": [
-    "Pop Müzik"
-   ],
-   "startsAt": "2026-12-25T21:00:00+03:00",
-   "venue": {
-    "name": "Jolly Joker Ankara",
-    "district": "Kavaklıdere",
-    "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletix",
-     "url": "https://www.biletix.com/etkinlik/5VV86/TURKIYE/tr/music-celik-25-12-2026-ankara",
-     "price": 1710.0
-    },
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/302254/celik"
-    }
-   ],
-   "updatedAt": "2026-11-04T23:29:03Z",
-   "aliases": [
-    "eio-302254"
-   ]
-  },
-  {
-   "id": "bx-5OT9C",
-   "title": "Ahiyan",
-   "summary": "Ahiyan, 25 Aralık'ta Milyon Performance Hall Ankara'da sizlerle..",
-   "category": "concert",
-   "tags": [
-    "Diğer"
-   ],
-   "startsAt": "2026-12-25T22:00:00+03:00",
-   "venue": {
-    "name": "Milyon Performance Hall Ankara",
-    "district": "Çankaya",
-    "address": "Bahçelievler Mah. Azerbaycan Cad. No:41 Bahçelievler"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletix",
-     "url": "https://www.biletix.com/etkinlik/5OT9C/TURKIYE/tr/music-ahiyan-25-12-2026-ankara",
-     "price": 1300.0
-    },
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/321843/ahiyan"
-    }
-   ],
-   "updatedAt": "2026-12-03T18:55:05Z",
-   "aliases": [
-    "eio-321843"
-   ]
-  },
-  {
-   "id": "bx-5HKF5",
-   "title": "DJ Hakan Küfündür'le 90'lar 2000'ler Türkçe Pop Parti",
-   "summary": "90’lar ve 2000'lerin Türkçe pop şarkıları ve nostaljik görsellerle muhteşem bir eğlence... DJ Hakan Küfündür ile 90'lar 2000'ler Türkçe Pop Parti \"Yonca Evcimik ’ten Abone, Kenan Doğulu 'dan Yaparım…",
-   "category": "concert",
-   "tags": [
-    "Parti & Canlı Müzik"
-   ],
-   "startsAt": "2026-12-25T22:00:00+03:00",
-   "venue": {
-    "name": "SoldOut Ankara",
-    "district": "Çankaya",
-    "address": "Tunus Cad. No:66 Kavaklıdere"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletix",
-     "url": "https://www.biletix.com/etkinlik/5HKF5/TURKIYE/tr/music-dj-hakan-kufundur-le-90-lar-2000-ler-turkce-pop-parti-25-12-2026-ankara",
-     "price": 499.0
-    },
-    {
-     "source": "etkinlik.io",
-     "url": "https://etkinlik.io/etkinlik/322397/dj-hakan-kufundurle-90lar-2000ler-turkce-pop-parti"
-    }
-   ],
-   "updatedAt": "2026-11-25T22:28:02Z",
-   "aliases": [
-    "eio-322397"
-   ]
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-5FRS8",
@@ -1168,9 +406,6 @@
    "title": "Ankara Açık Mikrofon Stand-up Gecesi",
    "summary": "Editör Dükkan'da Açık Mikrofon Stand-up Gecesi! İster ismini yazdırıp sahneye çık, ister kahveni yudumlarken keyifli bir gösteri izle. Yeni komedyenlerin sıçrama tahtası, deneyimli komedyenlerin taze…",
    "category": "standup",
-   "tags": [
-    "Stand-Up"
-   ],
    "startsAt": "2026-12-26T17:00:00+03:00",
    "endsAt": "2026-12-26T19:00:00+03:00",
    "venue": {
@@ -1187,7 +422,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "eio-320363",
@@ -1329,7 +564,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bt-1epr",
@@ -1352,7 +587,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bt-1ep6",
@@ -1369,16 +604,14 @@
     "district": "Çankaya",
     "address": "İşçi Blokları Mah. 1536. Sok. No 7"
    },
-   "isFree": false,
    "offers": [
     {
      "source": "Biletino",
      "url": "https://biletino.com/tr/e-1ep6/teddy-s-christmas-party-iaeste-x-pulse/",
-     "price": 510.0,
-     "availability": "available"
+     "availability": "soldout"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-5ZEA5",
@@ -1410,6 +643,32 @@
    "aliases": [
     "eio-312843"
    ]
+  },
+  {
+   "id": "bt-1euo",
+   "title": "Christmass Ball",
+   "summary": "Event Details26 Aralık Cumartesi günü müzik ve dans dolu bir Noel gecesi için şimdiden yerinizi ayırın.KOI Event'in bu Noel seni dansa kaldıracağı, adı balo ama kendisi hiç ciddi olmayan KOI…",
+   "category": "concert",
+   "tags": [
+    "yilbasi"
+   ],
+   "startsAt": "2026-12-26T18:10:00+03:00",
+   "endsAt": "2026-12-26T23:10:00+03:00",
+   "venue": {
+    "name": "Kolejİn",
+    "district": "Gölbaşı",
+    "address": "Federation of TED Schools Alumni Associations, Taşpınar, 2800. Cadde No: 5/B, 06830 Gölbaşı/Ankara, Türkiye"
+   },
+   "isFree": false,
+   "offers": [
+    {
+     "source": "Biletino",
+     "url": "https://biletino.com/tr/e-1euo/christmass-ball/",
+     "price": 610.0,
+     "availability": "available"
+    }
+   ],
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "eio-323262",
@@ -1463,6 +722,29 @@
    "aliases": [
     "eio-321022"
    ]
+  },
+  {
+   "id": "bt-1ene",
+   "title": "LEVEL CODE",
+   "summary": "LEVEL CODEGONDOL ANKARA !26 ARALIK CUMARTESİ günü Kite'da Ankara'nın local sahnesi ile farklı şehirlerden gelen sanatçılar aynı çatı altında buluşuyor.Her sanatçının kendi karakterini koruduğu, ancak…",
+   "category": "concert",
+   "startsAt": "2026-12-26T19:00:00+03:00",
+   "endsAt": "2026-12-27T02:00:00+03:00",
+   "venue": {
+    "name": "Kite Ankara",
+    "district": "Çankaya",
+    "address": "Güvenevler Mah. Güvenlik Cad. No:97"
+   },
+   "isFree": false,
+   "offers": [
+    {
+     "source": "Biletino",
+     "url": "https://biletino.com/tr/e-1ene/level-code/",
+     "price": 360.0,
+     "availability": "available"
+    }
+   ],
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-53385",
@@ -1629,7 +911,30 @@
      "url": "https://biletinial.com/tr-tr/tiyatro/gunun-adi-kizilca?cinemaId=62"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
+  },
+  {
+   "id": "bt-1ej9",
+   "title": "Jayron Ankara",
+   "summary": "Hard technosahnesinin sınırları zorlayan Hollandalı ismi JAYRON, yüksekyoğunluklu ve karanlık enerjisiyle Floyd Project gecesine konukoluyor! Hip-hop, metal ve sinematik gerilim öğelerini…",
+   "category": "concert",
+   "startsAt": "2026-12-26T20:00:00+03:00",
+   "endsAt": "2026-12-27T02:00:00+03:00",
+   "venue": {
+    "name": "Pixel",
+    "district": "Çankaya",
+    "address": "Kavaklıdere, Tunus Cd no 66, 06680 Çankaya/Ankara, Türkiye"
+   },
+   "isFree": false,
+   "offers": [
+    {
+     "source": "Biletino",
+     "url": "https://biletino.com/tr/e-1ej9/jayron-ankara/",
+     "price": 760.0,
+     "availability": "available"
+    }
+   ],
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-5BYOO",
@@ -1986,7 +1291,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "eio-323910",
@@ -2011,9 +1316,9 @@
    "updatedAt": "2026-12-01T17:26:09Z"
   },
   {
-   "id": "bx-53321",
+   "id": "eio-321027",
    "title": "Heykel - Huzurlu Boynuzlar",
-   "summary": "Kendi Heykelinizi Şekillendirin! Keyifli bir ortamda, harika müzikler eşliğinde, kendi ellerinizle üç boyutlu bir eser yaratmanın büyüsünü keşfedin. Masterpiece, sanatla dolu bir deneyim atölyesi ve…",
+   "summary": "Kendi Heykelinizi Şekillendirin!Keyifli bir ortamda, harika müzikler eşliğinde, kendi ellerinizle üç boyutlu bir eser yaratmanın büyüsünü keşfedin. Masterpiece, sanatla dolu bir deneyim atölyesi ve…",
    "category": "workshop",
    "tags": [
     "Sanat"
@@ -2024,22 +1329,13 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "isFree": false,
    "offers": [
-    {
-     "source": "Biletix",
-     "url": "https://www.biletix.com/etkinlik/53321/TURKIYE/tr/other-heykel-huzurlu-boynuzlar-27-12-2026-ankara",
-     "price": 475.0
-    },
     {
      "source": "etkinlik.io",
      "url": "https://etkinlik.io/etkinlik/321027/heykel-huzurlu-boynuzlar"
     }
    ],
-   "updatedAt": "2026-11-23T21:15:03Z",
-   "aliases": [
-    "eio-321027"
-   ]
+   "updatedAt": "2026-11-23T21:15:03Z"
   },
   {
    "id": "bx-5GX43",
@@ -2295,9 +1591,9 @@
    "updatedAt": "2026-12-10T18:08:08Z"
   },
   {
-   "id": "bx-53393",
+   "id": "eio-320142",
    "title": "Heykel - Huzurlu Boynuzlar",
-   "summary": "Kendi Heykelinizi Şekillendirin! Keyifli bir ortamda, harika müzikler eşliğinde, kendi ellerinizle üç boyutlu bir eser yaratmanın büyüsünü keşfedin. Masterpiece, sanatla dolu bir deneyim atölyesi ve…",
+   "summary": "Kendi Heykelinizi Şekillendirin!Keyifli bir ortamda, harika müzikler eşliğinde, kendi ellerinizle üç boyutlu bir eser yaratmanın büyüsünü keşfedin. Masterpiece, sanatla dolu bir deneyim atölyesi ve…",
    "category": "workshop",
    "tags": [
     "Sanat"
@@ -2308,27 +1604,18 @@
     "district": "Çankaya",
     "address": "Mutlukent Mah. Doğan Taşdelen Bulv. No: 97-A35 K:2 Galleria Avm"
    },
-   "isFree": false,
    "offers": [
-    {
-     "source": "Biletix",
-     "url": "https://www.biletix.com/etkinlik/53393/TURKIYE/tr/other-heykel-huzurlu-boynuzlar-27-12-2026-ankara",
-     "price": 475.0
-    },
     {
      "source": "etkinlik.io",
      "url": "https://etkinlik.io/etkinlik/320142/heykel-huzurlu-boynuzlar"
     }
    ],
-   "updatedAt": "2026-11-17T21:04:03Z",
-   "aliases": [
-    "eio-320142"
-   ]
+   "updatedAt": "2026-11-17T21:04:03Z"
   },
   {
-   "id": "bx-53308",
+   "id": "eio-321033",
    "title": "Resim - Wonderland",
-   "summary": "Kendi Sanat Yağlıboya Tablonuzu Yaratın! Keyifli bir ortamda, harika müzikler eşliğinde, sonunda sizi bile şaşırtacak bir yağlıboya tablo yaratmaya ne dersiniz? Masterpiece, sanatla dolu bir deneyim…",
+   "summary": "Kendi Sanat Yağlıboya Tablonuzu Yaratın!Keyifli bir ortamda, harika müzikler eşliğinde, sonunda sizi bile şaşırtacak bir yağlıboya tablo yaratmaya ne dersiniz? Masterpiece, sanatla dolu bir deneyim…",
    "category": "workshop",
    "tags": [
     "Sanat"
@@ -2339,22 +1626,13 @@
     "district": "Çankaya",
     "address": "Remzi Oğuz Arık Mah. Tunus Cad. 91/A Kavaklıdere"
    },
-   "isFree": false,
    "offers": [
-    {
-     "source": "Biletix",
-     "url": "https://www.biletix.com/etkinlik/53308/TURKIYE/tr/other-resim-wonderland-27-12-2026-ankara",
-     "price": 475.0
-    },
     {
      "source": "etkinlik.io",
      "url": "https://etkinlik.io/etkinlik/321033/resim-wonderland"
     }
    ],
-   "updatedAt": "2026-11-23T21:21:02Z",
-   "aliases": [
-    "eio-321033"
-   ]
+   "updatedAt": "2026-11-23T21:21:02Z"
   },
   {
    "id": "eio-323264",
@@ -2846,6 +2124,26 @@
    "updatedAt": "2026-11-22T20:12:06Z"
   },
   {
+   "id": "abb-cocuklarla-yeni-yil-sarkilari",
+   "title": "Çocuklarla Yeni Yıl Şarkıları",
+   "summary": "Zafer Gökçer yönetimindeki Kent Orkestrası, Gökçer Sanat Merkezi Çocuk Korosu ve Ankara Gelişim Korosu ile aynı sahnede buluşuyor. Solistler Ezgi Kaya, Emre Kaya ve Okyay Şenocak’ın da yer alacağı…",
+   "category": "family",
+   "tags": [
+    "yilbasi"
+   ],
+   "startsAt": "2026-12-29T20:00:00+03:00",
+   "venue": {
+    "name": "Kültür ve Sanat Merkezi"
+   },
+   "offers": [
+    {
+     "source": "Biletinial",
+     "url": "https://biletinial.com/tr-tr/tiyatro/cocuklarla-yeni-yil-sarkilari?cinemaId=62"
+    }
+   ],
+   "updatedAt": "2026-12-26T04:00:09+03:00"
+  },
+  {
    "id": "eio-320251",
    "title": "Wonderluma",
    "summary": "Bu kış, ışıkları takip et. WONDERLUMA, CEPA’da başlıyor! CEPA’da bambaşka bir kış dünyasının kapıları açılıyor. Işıl ışıl sokaklar, her köşede yeni bir keşif ve sevdiklerinle paylaşacağın unutulmaz…",
@@ -3143,6 +2441,32 @@
    "updatedAt": "2026-12-08T17:48:07Z"
   },
   {
+   "id": "bt-1esm",
+   "title": "SECRET SANTA CHRISTMAS BASH",
+   "summary": "SECRET SANTA CHRISTMAS BASHBu kez Türkçe pop yalnızca çalmayacak; yılbaşı ruhuyla birlikte Persona’yı ele geçirecek.Hepimizin ezbere bildiği, ilk notasında eşlik etmeye başladığı Türkçe pop…",
+   "category": "concert",
+   "tags": [
+    "yilbasi"
+   ],
+   "startsAt": "2026-12-31T15:00:00+03:00",
+   "endsAt": "2027-01-01T02:00:00+03:00",
+   "venue": {
+    "name": "Persona Ankara",
+    "district": "Çankaya",
+    "address": "Güzeltepe, Yunus Nadi Sokak 11/A, Çankaya/Ankara, Türkiye"
+   },
+   "isFree": false,
+   "offers": [
+    {
+     "source": "Biletino",
+     "url": "https://biletino.com/tr/e-1esm/secret-santa-christmas-bash/",
+     "price": 1207.5,
+     "availability": "available"
+    }
+   ],
+   "updatedAt": "2026-12-26T04:00:09+03:00"
+  },
+  {
    "id": "bt-1eel",
    "title": "ANKARA YILBAŞI FESTİVALİ",
    "summary": "ankara’da yeni bir yılbaşı hikâyesi başlıyor!Bu hikâyede müzik var, dans var, yeni yılın heyecanını paylaşacağın kocaman bir festival var! ANKARA YILBAŞI FESTİVALİ ile 2027’ye birlikte merhaba…",
@@ -3166,7 +2490,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bt-1ewr",
@@ -3192,7 +2516,33 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
+  },
+  {
+   "id": "bt-1etz",
+   "title": "The Last Night - Büyük Yılbaşı Partisi",
+   "summary": "2026 İYİ GEÇMEDİ, BARİ İYİ BİTSİN.Yanlış insanlara verdiğimiz şansları, tutmayan diyetleri, bitmeyen borçları, gerçekleşmeyen hayalleri ve yıl boyunca aldığımız bütün yanlış kararları geride bırakmak…",
+   "category": "expo",
+   "tags": [
+    "yilbasi"
+   ],
+   "startsAt": "2026-12-31T16:00:00+03:00",
+   "endsAt": "2027-01-01T00:00:00+03:00",
+   "venue": {
+    "name": "Hilton Garden Inn Ankara",
+    "district": "Çankaya",
+    "address": "Çamlıca, Anadolu Blv No:26, 06200 Yenimahalle/Ankara"
+   },
+   "isFree": false,
+   "offers": [
+    {
+     "source": "Biletino",
+     "url": "https://biletino.com/tr/e-1etz/the-last-night-buyuk-yilbasi-partisi/",
+     "price": 600.0,
+     "availability": "available"
+    }
+   ],
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "eio-324913",
@@ -3276,12 +2626,14 @@
    "summary": "Ankara New Year's Eve Festivity, 31 Aralık akşamı sizlerle...",
    "category": "expo",
    "tags": [
+    "Parti & Canlı Müzik",
     "yilbasi"
    ],
    "startsAt": "2026-12-31T20:00:00+03:00",
    "venue": {
     "name": "Milyon Performance Hall Ankara",
-    "district": "Çankaya"
+    "district": "Çankaya",
+    "address": "Bahçelievler Mah. Azerbaycan Cad. No:41 Bahçelievler"
    },
    "isFree": false,
    "offers": [
@@ -3289,9 +2641,16 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/57RAA/TURKIYE/tr/music-ankara-new-year-s-eve-festivity-31-12-2026-ankara",
      "price": 505.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/328965/ankara-new-years-eve-festivity"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-25T18:31:04Z",
+   "aliases": [
+    "eio-328965"
+   ]
   },
   {
    "id": "eio-320766",
@@ -3770,6 +3129,7 @@
    "summary": "Uzaydan gelen yaramaz bir kaçak ile kendine bir dost arayan küçük bir kızın yolları kesişirse ne olur? Lilo, karşısına çıkan sıra dışı canlıya Stitch adını verir ve onu hayatına alır. Ancak yeni…",
    "category": "family",
    "tags": [
+    "Tiyatro ve Gösteriler",
     "Çocuk Gelişimi"
    ],
    "startsAt": "2027-01-02T14:00:00+03:00",
@@ -3784,9 +3144,16 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6VF04/TURKIYE/tr/family-stitch-02-01-2027-ankara",
      "price": 250.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/329007/stitch"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-25T18:38:03Z",
+   "aliases": [
+    "eio-329007"
+   ]
   },
   {
    "id": "eio-325686",
@@ -3848,7 +3215,8 @@
    "summary": "Konuşan bir tavşanın peşinden giderseniz kendinizi nerede bulursunuz? Alice için sıradan bir gün, her köşesinde başka bir sürprizin saklandığı Harikalar Diyarı’na uzanan bir maceraya dönüşür! Telaşlı…",
    "category": "family",
    "tags": [
-    "Çocuk Gelişimi"
+    "Çocuk Gelişimi",
+    "Çocuk Tiyatrosu"
    ],
    "startsAt": "2027-01-02T16:00:00+03:00",
    "endsAt": "2027-01-16T14:00:00+03:00",
@@ -3862,9 +3230,16 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6VF06/TURKIYE/tr/family-alice-harikalar-diyarinda-02-01-2027-ankara",
      "price": 250.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/328972/alice-harikalar-diyarinda"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-25T18:35:03Z",
+   "aliases": [
+    "eio-328972"
+   ]
   },
   {
    "id": "eio-325625",
@@ -4019,7 +3394,7 @@
      "url": "https://tvf.org.tr/lig/sultanlar-ligi"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-69I01",
@@ -4292,7 +3667,8 @@
    "summary": "Buzullar yaklaşırken herkes sıcak diyarlara göç etmeye çalışıyor. Huysuz mamut Manny ile konuşkan miskin Sid’in yolu ise ailesinden ayrı düşmüş bir bebekle kesişiyor. Bebeği ailesine ulaştırmak için…",
    "category": "family",
    "tags": [
-    "Çocuk Gelişimi"
+    "Çocuk Gelişimi",
+    "Çocuk Tiyatrosu"
    ],
    "startsAt": "2027-01-03T14:00:00+03:00",
    "endsAt": "2027-01-23T16:00:00+03:00",
@@ -4306,9 +3682,39 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6VF07/TURKIYE/tr/family-buz-devri-03-01-2027-ankara",
      "price": 250.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/329015/buz-devri"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-25T18:41:03Z",
+   "aliases": [
+    "eio-329015"
+   ]
+  },
+  {
+   "id": "eio-328063",
+   "title": "Yılbaşı Özel STEM Atölyesi",
+   "summary": "Bu yılbaşında çocuklar eğlenirken oyuncakların nasıl bir araya geldiğini keşfediyor! Üstelik ortaya çıkan oyuncakların hareket ettiğini görmenin heyecanını yaşıyor. Vida ve yapıştırıcı kullanmadan…",
+   "category": "workshop",
+   "tags": [
+    "Bilim Teknoloji",
+    "yilbasi"
+   ],
+   "startsAt": "2027-01-03T14:00:00+03:00",
+   "venue": {
+    "name": "Elya Center Avm",
+    "district": "Çankaya",
+    "address": "Konutkent, Dumlupınar Blv. No:399"
+   },
+   "offers": [
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/328063/yilbasi-ozel-stem-atolyesi"
+    }
+   ],
+   "updatedAt": "2026-12-24T18:28:06Z"
   },
   {
    "id": "eio-325688",
@@ -4371,7 +3777,8 @@
    "summary": "Elsa’nın kontrol etmekte zorlandığı buz sihri, krallığı beklenmedik bir kışa sürükler. Kardeşinden ayrı kalmak istemeyen Anna, Elsa’yı bulmak ve yazı geri getirmek için cesur bir yolculuğa çıkar. Yol…",
    "category": "family",
    "tags": [
-    "Çocuk Gelişimi"
+    "Çocuk Gelişimi",
+    "Çocuk Tiyatrosu"
    ],
    "startsAt": "2027-01-03T16:00:00+03:00",
    "endsAt": "2027-01-23T14:00:00+03:00",
@@ -4385,9 +3792,16 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6VF10/TURKIYE/tr/family-karlar-ulkesi-03-01-2027-ankara",
      "price": 250.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/329027/karlar-ulkesi"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-25T18:46:03Z",
+   "aliases": [
+    "eio-329027"
+   ]
   },
   {
    "id": "eio-325627",
@@ -4888,6 +4302,28 @@
    "updatedAt": "2026-12-16T18:07:05Z"
   },
   {
+   "id": "eio-325633",
+   "title": "Ankara Açık Büfe Mum Workshop - Ankara Mum Atölyesi",
+   "summary": "Bu kez ne yapacağına biz değil, sen karar veriyorsun!Birbirinden renkli çiçekler, meyveler, kurdeleler, kalpler, deniz kabukları, doğal süslemeler ve çok daha fazlası... Tıpkı bir açık büfede olduğu…",
+   "category": "workshop",
+   "tags": [
+    "Hobi & Yaşam Tarzı"
+   ],
+   "startsAt": "2027-01-06T16:30:00+03:00",
+   "venue": {
+    "name": "Bo Essences & Workshop Studio",
+    "district": "Yenimahalle",
+    "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
+   },
+   "offers": [
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/325633/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi"
+    }
+   ],
+   "updatedAt": "2026-12-16T18:06:07Z"
+  },
+  {
    "id": "tvf-20270106-halkbank-modena-volley-ita",
    "title": "Halkbank - Modena Volley (ITA)",
    "summary": "CEV Challenge Cup, 1/16 fi̇nal.",
@@ -4902,7 +4338,29 @@
      "url": "https://tvf.org.tr/"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
+  },
+  {
+   "id": "eio-325695",
+   "title": "Parfüm Workshop - Ankara Parfüm Atölyesi",
+   "summary": "TÜRKİYE'NİN EN KAPSAMLI PARFÜM WORKSHOP DENEYİMİ120 farklı esans. Binlerce olası kombinasyon. Tek bir sonuç: Tamamen sana ait bir koku.Çiçeksi, odunsu, meyvemsi, baharatlı, ferah ve çok daha fazlası……",
+   "category": "workshop",
+   "tags": [
+    "Hobi & Yaşam Tarzı"
+   ],
+   "startsAt": "2027-01-06T18:30:00+03:00",
+   "venue": {
+    "name": "Bo Essences & Workshop Studio",
+    "district": "Yenimahalle",
+    "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
+   },
+   "offers": [
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/325695/parfum-workshop-ankara-parfum-atolyesi"
+    }
+   ],
+   "updatedAt": "2026-12-16T18:07:05Z"
   },
   {
    "id": "bx-60003",
@@ -5003,7 +4461,51 @@
      "url": "https://tvf.org.tr/"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
+  },
+  {
+   "id": "eio-325634",
+   "title": "Ankara Açık Büfe Mum Workshop - Ankara Mum Atölyesi",
+   "summary": "Bu kez ne yapacağına biz değil, sen karar veriyorsun!Birbirinden renkli çiçekler, meyveler, kurdeleler, kalpler, deniz kabukları, doğal süslemeler ve çok daha fazlası... Tıpkı bir açık büfede olduğu…",
+   "category": "workshop",
+   "tags": [
+    "Hobi & Yaşam Tarzı"
+   ],
+   "startsAt": "2027-01-07T12:30:00+03:00",
+   "venue": {
+    "name": "Bo Essences & Workshop Studio",
+    "district": "Yenimahalle",
+    "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
+   },
+   "offers": [
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/325634/ankara-acik-bufe-mum-workshop-ankara-mum-atolyesi"
+    }
+   ],
+   "updatedAt": "2026-12-16T18:06:07Z"
+  },
+  {
+   "id": "eio-325696",
+   "title": "Parfüm Workshop - Ankara Parfüm Atölyesi",
+   "summary": "TÜRKİYE'NİN EN KAPSAMLI PARFÜM WORKSHOP DENEYİMİ120 farklı esans. Binlerce olası kombinasyon. Tek bir sonuç: Tamamen sana ait bir koku.Çiçeksi, odunsu, meyvemsi, baharatlı, ferah ve çok daha fazlası……",
+   "category": "workshop",
+   "tags": [
+    "Hobi & Yaşam Tarzı"
+   ],
+   "startsAt": "2027-01-07T14:30:00+03:00",
+   "venue": {
+    "name": "Bo Essences & Workshop Studio",
+    "district": "Yenimahalle",
+    "address": "Akkent 6 Twins Trade AVM, Turgut Özal, 2167. Sokak 3C C Blok No: 19, 06370"
+   },
+   "offers": [
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/325696/parfum-workshop-ankara-parfum-atolyesi"
+    }
+   ],
+   "updatedAt": "2026-12-16T18:07:05Z"
   },
   {
    "id": "bx-60021",
@@ -5121,7 +4623,7 @@
    ]
   },
   {
-   "id": "eio-320183",
+   "id": "bx-6HO01",
    "title": "Mert Çodur",
    "summary": "Mert Çodur, 7 Ocak'ta IF Performance Hall sahnesinde sizlerle.",
    "category": "concert",
@@ -5131,27 +4633,40 @@
    "startsAt": "2027-01-07T21:45:00+03:00",
    "venue": {
     "name": "IF Performance Hall",
-    "district": "Çankaya",
+    "district": "Kavaklıdere",
     "address": "KAVAKLIDERE, Tunus Caddesi, Remzi Oğuz Arık Mahallesi"
    },
+   "isFree": false,
    "offers": [
+    {
+     "source": "Biletix",
+     "url": "https://www.biletix.com/etkinlik/6HO01/TURKIYE/tr/music-mert-codur-07-01-2027-ankara",
+     "price": 399.0
+    },
     {
      "source": "etkinlik.io",
      "url": "https://etkinlik.io/etkinlik/320183/mert-codur"
     }
    ],
-   "updatedAt": "2026-11-17T21:10:13Z"
+   "updatedAt": "2026-11-17T21:10:13Z",
+   "aliases": [
+    "eio-320183"
+   ]
   },
   {
    "id": "bx-6FK29",
    "title": "Kuyucaklı Yusuf Muazzez",
    "summary": "Kuyucaklı Yusuf Muazzez, Kinesis Stage & Art Space sahnesinde sizlerle.",
    "category": "stage",
+   "tags": [
+    "Tiyatro ve Gösteriler"
+   ],
    "startsAt": "2027-01-08T16:00:00+03:00",
    "endsAt": "2027-01-29T18:00:00+03:00",
    "venue": {
     "name": "Kinesis Stage & Art Space",
-    "district": "Çankaya"
+    "district": "Çankaya",
+    "address": "Bestekar Cad. 32/12 Kavaklıdere"
    },
    "isFree": false,
    "offers": [
@@ -5159,20 +4674,31 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6FK29/TURKIYE/tr/art-kuyucakli-yusuf-muazzez-08-01-2027-ankara",
      "price": 350.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/326227/kuyucakli-yusuf-muazzez"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-17T19:26:03Z",
+   "aliases": [
+    "eio-326227"
+   ]
   },
   {
    "id": "bx-6FK28",
    "title": "Çalıkuşu",
    "summary": "Reşat Nuri Güntekin’in Türk edebiyatında derin izler bırakmış zamansız başyapıtı Çalıkuşu, yürekleri ısıtan ve ilham veren sahne uyarlamasıyla seyircisiyle buluşuyor. İstanbul’un köklü konaklarından…",
    "category": "stage",
+   "tags": [
+    "Tiyatro ve Gösteriler"
+   ],
    "startsAt": "2027-01-08T18:00:00+03:00",
    "endsAt": "2027-01-29T16:00:00+03:00",
    "venue": {
     "name": "Kinesis Stage & Art Space",
-    "district": "Çankaya"
+    "district": "Çankaya",
+    "address": "Bestekar Cad. 32/12 Kavaklıdere"
    },
    "isFree": false,
    "offers": [
@@ -5180,9 +4706,16 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6FK28/TURKIYE/tr/art-calikusu-08-01-2027-ankara",
      "price": 350.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/326230/calikusu"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-17T19:27:03Z",
+   "aliases": [
+    "eio-326230"
+   ]
   },
   {
    "id": "bx-60004",
@@ -5249,12 +4782,17 @@
   {
    "id": "bx-6FK27",
    "title": "Lady Macbeth",
+   "summary": "İçerik girilmemiş.",
    "category": "stage",
+   "tags": [
+    "Tiyatro ve Gösteriler"
+   ],
    "startsAt": "2027-01-08T19:30:00+03:00",
    "endsAt": "2027-01-29T19:30:00+03:00",
    "venue": {
     "name": "Kinesis Stage & Art Space",
-    "district": "Çankaya"
+    "district": "Çankaya",
+    "address": "Bestekar Cad. 32/12 Kavaklıdere"
    },
    "isFree": false,
    "offers": [
@@ -5262,15 +4800,25 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6FK27/TURKIYE/tr/art-lady-macbeth-08-01-2027-ankara",
      "price": 350.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/326236/lady-macbeth"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-25T20:06:06Z",
+   "aliases": [
+    "eio-326236"
+   ]
   },
   {
    "id": "bx-6AST0",
    "title": "Bir Anarşistin Kaza Sonucu Ölümü",
    "summary": "Nobel edebiyat ödüllü Dario Fo tarafından yazılan oyun, 1969’da Milano’da geçer. Duomo Meydanı yakınlarında bir bomba patlar ve 16 kişi yaşamını yitirir. Polis ve iktidar yanlısı bir kısım medya…",
    "category": "stage",
+   "tags": [
+    "Tiyatro ve Gösteriler"
+   ],
    "startsAt": "2027-01-08T20:00:00+03:00",
    "venue": {
     "name": "Ankara Sanat Tiyatrosu",
@@ -5282,19 +4830,30 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6AST0/TURKIYE/tr/art-bir-anarsistin-kaza-sonucu-olumu-08-01-2027-ankara",
      "price": 487.5
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/322805/bir-anarsistin-kaza-sonucu-olumu"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-11-26T20:24:03Z",
+   "aliases": [
+    "eio-322805"
+   ]
   },
   {
    "id": "bx-6RS11",
    "title": "Hisseli Harikalar Kumpanyası",
    "summary": "Hisseli Harikalar Kumpanyası Oyun, Anadolu'da turneye çıkan bir gezici tiyatronun içerdiği renkli karakterler aracılığıyla sahne sanatlarının zorluklarını ve sanatçıların yaşadığı durumları mizahi…",
    "category": "stage",
+   "tags": [
+    "Tiyatro ve Gösteriler"
+   ],
    "startsAt": "2027-01-08T20:00:00+03:00",
    "venue": {
     "name": "Yaşar Kemal Kültür ve Sanat Merkezi",
-    "district": "Çankaya"
+    "district": "Çankaya",
+    "address": "Oran, Zülfü Tiğrel Cd. No:3, 06450<br />"
    },
    "isFree": false,
    "offers": [
@@ -5302,15 +4861,25 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6RS11/TURKIYE/tr/art-hisseli-harikalar-kumpanyasi-08-01-2027-ankara",
      "price": 684.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/324977/hisseli-harikalar-kumpanyasi"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-08T19:28:03Z",
+   "aliases": [
+    "eio-324977"
+   ]
   },
   {
    "id": "bx-6VF02",
    "title": "La Bize Her Angara",
    "summary": "Nursel Aras’ın yönettiği oyun Ankar yöresinin tarih, sanat, kültür ve halkının tanıtıldığı kısa hikayeleri, Ankara türküleri ve Seymen oyunları ile harmanlayarak meddah formatında 4 kadın 4 erkek…",
    "category": "stage",
+   "tags": [
+    "Tiyatro ve Gösteriler"
+   ],
    "startsAt": "2027-01-08T20:00:00+03:00",
    "endsAt": "2027-01-29T20:00:00+03:00",
    "venue": {
@@ -5323,9 +4892,38 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6VF02/TURKIYE/tr/art-la-bize-her-angara-08-01-2027-ankara",
      "price": 300.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/328818/la-bize-her-angara"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-24T19:19:03Z",
+   "aliases": [
+    "eio-328818"
+   ]
+  },
+  {
+   "id": "eio-327682",
+   "title": "Milenaya Mektuplar",
+   "summary": "Kafka ve Milena, Prag’da tanışmışlardır. Milena gazetecidir ve iyi derecede Çek diline hakimdir. Kafka ile olan dostlukları, Kafka'nın yazılarını Çekçe’ye çevirmesini istemesiyle başlar. Milena…",
+   "category": "stage",
+   "tags": [
+    "Tiyatro ve Gösteriler"
+   ],
+   "startsAt": "2027-01-08T20:00:00+03:00",
+   "venue": {
+    "name": "Era Tiyatro Gösteri Merkezi",
+    "district": "Çankaya",
+    "address": "Erzurum, Talatpaşa Blv 156D"
+   },
+   "offers": [
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/327682/milenaya-mektuplar"
+    }
+   ],
+   "updatedAt": "2026-12-22T18:51:03Z"
   },
   {
    "id": "bx-6YD19",
@@ -5345,7 +4943,29 @@
      "price": 250.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
+  },
+  {
+   "id": "eio-322116",
+   "title": "İsmail Nuri - Stand Up (Yeni Gösteri)",
+   "summary": "Youtube'da yayınladığı \"Hayatın Yüzde Doksan Beşi \" gösterisiyle büyük beğeni toplayan İsmail Nuri, yeni gösterisiyle şehrinize geliyor. Gülmeyi, eğlenmeyi seviyorsanız bu gösteri tam size göre.",
+   "category": "standup",
+   "tags": [
+    "Tiyatro ve Gösteriler"
+   ],
+   "startsAt": "2027-01-08T20:30:00+03:00",
+   "venue": {
+    "name": "Route Ankara",
+    "district": "Çankaya",
+    "address": "Selanik II Sok. No:70 Kızılay"
+   },
+   "offers": [
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/322116/ismail-nuri-stand-up-yeni-gosteri"
+    }
+   ],
+   "updatedAt": "2026-11-25T19:48:03Z"
   },
   {
    "id": "bx-6FK26",
@@ -5366,7 +4986,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6VV03",
@@ -5615,7 +5235,8 @@
    "summary": "Gökkuşağının renkleriyle bezeli, sihir ve neşe dolu Equestria ülkesinde heyecan verici bir macera başlıyor! Kitap okumayı ve ders çalışmayı çok seven Twilight Sparkle, eski bir kitapta Equestria'yı…",
    "category": "family",
    "tags": [
-    "Çocuk Gelişimi"
+    "Çocuk Gelişimi",
+    "Çocuk Tiyatrosu"
    ],
    "startsAt": "2027-01-09T14:00:00+03:00",
    "endsAt": "2027-01-17T16:00:00+03:00",
@@ -5629,9 +5250,16 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6VF11/TURKIYE/tr/family-my-little-ponny-09-01-2027-ankara",
      "price": 250.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/329033/my-little-ponny"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-25T18:52:05Z",
+   "aliases": [
+    "eio-329033"
+   ]
   },
   {
    "id": "eio-326185",
@@ -5661,7 +5289,8 @@
    "summary": "Neşeli bir piknik, sürpriz bir doğum günü partisi ve heyecan dolu bir rap yarışması! Hello Kitty ve arkadaşlarının birlikte geçirecekleri gün için harika planları vardır. Ancak Kuromi’nin…",
    "category": "family",
    "tags": [
-    "Çocuk Gelişimi"
+    "Çocuk Gelişimi",
+    "Çocuk Tiyatrosu"
    ],
    "startsAt": "2027-01-09T16:00:00+03:00",
    "endsAt": "2027-01-17T14:00:00+03:00",
@@ -5675,9 +5304,16 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6VF09/TURKIYE/tr/family-hello-kitty-ve-kuromi-09-01-2027-ankara",
      "price": 250.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/329042/hello-kitty-ve-kuromi"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-25T18:55:03Z",
+   "aliases": [
+    "eio-329042"
+   ]
   },
   {
    "id": "bx-6EM03",
@@ -5726,7 +5362,7 @@
      "url": "https://tvf.org.tr/lig/sultanlar-ligi"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-60022",
@@ -5808,7 +5444,7 @@
      "price": 650.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6TED0",
@@ -5859,7 +5495,7 @@
      "price": 1250.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "eio-324387",
@@ -6036,7 +5672,8 @@
    "summary": "Denizin altında işler karışıyor! Bay Yengeç’in meşhur Yengeç Burgerlerinin gizli formülünü ele geçirmek isteyen Plankton, yeni bir planın peşinde. Sünger Bob ve arkadaşları ise sakarlıklar, yanlış…",
    "category": "family",
    "tags": [
-    "Çocuk Gelişimi"
+    "Çocuk Gelişimi",
+    "Çocuk Tiyatrosu"
    ],
    "startsAt": "2027-01-10T14:00:00+03:00",
    "venue": {
@@ -6049,9 +5686,16 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6VF13/TURKIYE/tr/family-sunger-bob-10-01-2027-ankara",
      "price": 250.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/329046/sunger-bob"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-25T19:00:06Z",
+   "aliases": [
+    "eio-329046"
+   ]
   },
   {
    "id": "eio-324527",
@@ -6082,7 +5726,8 @@
    "summary": "Garfield’ın keyifli bir gün için ihtiyacı olan şeyler bellidir: bol yemek, rahat bir yatak ve kimsenin onu rahatsız etmemesi! Ancak John’un teyzeleri, kıymetli bir aile mücevheri ve bu mücevherin…",
    "category": "family",
    "tags": [
-    "Çocuk Gelişimi"
+    "Çocuk Gelişimi",
+    "Çocuk Tiyatrosu"
    ],
    "startsAt": "2027-01-10T16:00:00+03:00",
    "venue": {
@@ -6095,9 +5740,16 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6VF08/TURKIYE/tr/family-garfield-10-01-2027-ankara",
      "price": 250.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/329044/garfield"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-25T18:57:02Z",
+   "aliases": [
+    "eio-329044"
+   ]
   },
   {
    "id": "eio-324528",
@@ -6202,7 +5854,7 @@
      "price": 1200.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6PE21",
@@ -6313,7 +5965,7 @@
      "url": "https://tvf.org.tr/"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-5BDL7",
@@ -6458,7 +6110,7 @@
      "price": 1400.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-62901",
@@ -6478,7 +6130,7 @@
      "price": 2750.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6AST1",
@@ -6498,7 +6150,7 @@
      "price": 487.5
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6MS02",
@@ -6519,7 +6171,7 @@
      "price": 1100.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6IB00",
@@ -6539,7 +6191,7 @@
      "price": 672.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6LW00",
@@ -6652,7 +6304,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-60008",
@@ -6766,7 +6418,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "eio-324647",
@@ -6870,7 +6522,7 @@
      "price": 650.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6HKF1",
@@ -7061,6 +6713,28 @@
    ]
   },
   {
+   "id": "eio-328973",
+   "title": "Alice Harikalar Diyarında",
+   "summary": "Konuşan bir tavşanın peşinden giderseniz kendinizi nerede bulursunuz? Alice için sıradan bir gün, her köşesinde başka bir sürprizin saklandığı Harikalar Diyarı’na uzanan bir maceraya dönüşür!Telaşlı…",
+   "category": "family",
+   "tags": [
+    "Çocuk Tiyatrosu"
+   ],
+   "startsAt": "2027-01-16T14:00:00+03:00",
+   "venue": {
+    "name": "Elya Center Avm",
+    "district": "Çankaya",
+    "address": "Konutkent, Dumlupınar Blv. No:399"
+   },
+   "offers": [
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/328973/alice-harikalar-diyarinda"
+    }
+   ],
+   "updatedAt": "2026-12-25T18:35:04Z"
+  },
+  {
    "id": "eio-324004",
    "title": "Hayal Adası Müzikali",
    "summary": "HAYAL ADASI MÜZİKALİİnteraktif Çocuk Müzikal TiyatrosuHayal kurmaya hazır mısınız? Çünkü Hayal Adası’nın size ihtiyacı var!Adanın kalbinde ışıldayan Hayal Yıldızı sönmeye başlıyor! Onu yeniden…",
@@ -7089,7 +6763,8 @@
    "summary": "Bir kule, sihirli saçlar ve gökyüzünü aydınlatan fenerler… Rapunzel’in en büyük hayali, her yıl doğum gününde uzaktan izlediği ışıkları yakından görebilmektir. Beklenmedik bir misafirin kuleye…",
    "category": "family",
    "tags": [
-    "Çocuk Gelişimi"
+    "Çocuk Gelişimi",
+    "Çocuk Tiyatrosu"
    ],
    "startsAt": "2027-01-16T16:00:00+03:00",
    "venue": {
@@ -7102,9 +6777,16 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6VF12/TURKIYE/tr/family-rapunzel-16-01-2027-ankara",
      "price": 250.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/329055/rapunzel"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-25T19:12:03Z",
+   "aliases": [
+    "eio-329055"
+   ]
   },
   {
    "id": "bx-5EBEF",
@@ -7158,7 +6840,7 @@
      "price": 300.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-60025",
@@ -7209,7 +6891,7 @@
      "price": 572.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-60037",
@@ -7257,7 +6939,7 @@
      "url": "https://tvf.org.tr/lig/sultanlar-ligi"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6MS03",
@@ -7277,7 +6959,7 @@
      "price": 990.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-57R1A",
@@ -7328,7 +7010,7 @@
      "price": 550.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6YSM4",
@@ -7348,7 +7030,7 @@
      "price": 750.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "eio-324388",
@@ -7465,7 +7147,7 @@
      "price": 1250.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "eio-306904",
@@ -7574,6 +7256,28 @@
    "updatedAt": "2026-12-17T19:16:08Z"
   },
   {
+   "id": "eio-329043",
+   "title": "Hello Kitty ve Kuromi",
+   "summary": "Neşeli bir piknik, sürpriz bir doğum günü partisi ve heyecan dolu bir rap yarışması! Hello Kitty ve arkadaşlarının birlikte geçirecekleri gün için harika planları vardır. Ancak Kuromi’nin…",
+   "category": "family",
+   "tags": [
+    "Çocuk Tiyatrosu"
+   ],
+   "startsAt": "2027-01-17T14:00:00+03:00",
+   "venue": {
+    "name": "Elya Center Avm",
+    "district": "Çankaya",
+    "address": "Konutkent, Dumlupınar Blv. No:399"
+   },
+   "offers": [
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/329043/hello-kitty-ve-kuromi"
+    }
+   ],
+   "updatedAt": "2026-12-25T18:55:04Z"
+  },
+  {
    "id": "bx-66F07",
    "title": "Hisleri Harika - Picasso ile Duyguların Rengi (8-12 Yaş)",
    "summary": "Hisleri Harika yürütücülüğünde gerçekleştirilecek olan atölyede çocuklar, Pablo Picasso’nun farklı dönemlerinden ilham alarak; duyguların renk, biçim ve kompozisyonla nasıl ifade edilebileceğini…",
@@ -7605,6 +7309,37 @@
    ]
   },
   {
+   "id": "bx-6WE16",
+   "title": "Seksen Günde Dünya Turu",
+   "summary": "Seksen Günde Dünya Turu çocuk oyunu, minik seyircileriyle buluşuyor. Phileas Fogg dünya turunu tamamlayan kişinin çok önemli bir bilgi öğreneceğini bilir.Bir gün bu bilgiyi öğrenmek için uşağı…",
+   "category": "family",
+   "tags": [
+    "Çocuk Gelişimi",
+    "Çocuk Tiyatrosu"
+   ],
+   "startsAt": "2027-01-17T14:00:00+03:00",
+   "venue": {
+    "name": "Ankara Devlet Tiyatrosu Şinasi Sahnesi",
+    "district": "Kavaklıdere"
+   },
+   "isFree": false,
+   "offers": [
+    {
+     "source": "Biletix",
+     "url": "https://www.biletix.com/etkinlik/6WE16/TURKIYE/tr/family-seksen-gunde-dunya-turu-17-01-2027-ankara",
+     "price": 660.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/329057/seksen-gunde-dunya-turu"
+    }
+   ],
+   "updatedAt": "2026-12-25T19:15:03Z",
+   "aliases": [
+    "eio-329057"
+   ]
+  },
+  {
    "id": "eio-326186",
    "title": "Küçük Prens",
    "summary": "Küçük PrensAntoine de Saint-Exupéry’nin dünyaca ünlü ölümsüz eseri Küçük Prens, çocukların hayal gücünü besleyecek, yetişkinlerin ise kalbine dokunacak büyüleyici bir sahne uyarlamasıyla seyirciyle…",
@@ -7625,6 +7360,28 @@
     }
    ],
    "updatedAt": "2026-12-17T19:18:04Z"
+  },
+  {
+   "id": "eio-329034",
+   "title": "My Little Ponny",
+   "summary": "Gökkuşağının renkleriyle bezeli, sihir ve neşe dolu Equestria ülkesinde heyecan verici bir macera başlıyor!Kitap okumayı ve ders çalışmayı çok seven Twilight Sparkle, eski bir kitapta Equestria'yı…",
+   "category": "family",
+   "tags": [
+    "Çocuk Tiyatrosu"
+   ],
+   "startsAt": "2027-01-17T16:00:00+03:00",
+   "venue": {
+    "name": "Elya Center Avm",
+    "district": "Çankaya",
+    "address": "Konutkent, Dumlupınar Blv. No:399"
+   },
+   "offers": [
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/329034/my-little-ponny"
+    }
+   ],
+   "updatedAt": "2026-12-25T18:52:06Z"
   },
   {
    "id": "bx-60046",
@@ -7737,7 +7494,7 @@
      "price": 1200.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6PE02",
@@ -7757,7 +7514,7 @@
      "price": 1695.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6MG02",
@@ -7808,7 +7565,7 @@
      "price": 1540.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-5FFT4",
@@ -7828,7 +7585,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-5FFT3",
@@ -7848,7 +7605,7 @@
      "price": 1250.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6AHM4",
@@ -7868,7 +7625,7 @@
      "price": 1750.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-5BDGK",
@@ -7948,7 +7705,7 @@
      "url": "https://tvf.org.tr/"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6CX07",
@@ -7968,7 +7725,7 @@
      "price": 650.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6MS04",
@@ -7988,7 +7745,7 @@
      "price": 880.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6AHM2",
@@ -8008,7 +7765,7 @@
      "price": 2250.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6YD24",
@@ -8028,7 +7785,7 @@
      "price": 500.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6BD02",
@@ -8141,7 +7898,7 @@
      "price": 1750.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-5MSAO",
@@ -8161,7 +7918,7 @@
      "price": 1100.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6K704",
@@ -8306,7 +8063,7 @@
      "price": 335.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6FK32",
@@ -8326,7 +8083,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6FK33",
@@ -8346,7 +8103,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6FK34",
@@ -8366,7 +8123,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-60012",
@@ -8448,7 +8205,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6CX08",
@@ -8468,7 +8225,7 @@
      "price": 650.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6MN06",
@@ -8488,7 +8245,7 @@
      "price": 1728.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6IB01",
@@ -8508,7 +8265,7 @@
      "price": 560.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6FK36",
@@ -8528,7 +8285,7 @@
      "price": 350.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "eio-324651",
@@ -8570,7 +8327,7 @@
      "price": 2052.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6K708",
@@ -8689,7 +8446,7 @@
      "availability": "available"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "eio-326163",
@@ -8728,7 +8485,7 @@
      "url": "https://tvf.org.tr/lig/sultanlar-ligi"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-60013",
@@ -8760,6 +8517,28 @@
    "aliases": [
     "eio-325841"
    ]
+  },
+  {
+   "id": "eio-329028",
+   "title": "Karlar Ülkesi",
+   "summary": "Elsa’nın kontrol etmekte zorlandığı buz sihri, krallığı beklenmedik bir kışa sürükler. Kardeşinden ayrı kalmak istemeyen Anna, Elsa’yı bulmak ve yazı geri getirmek için cesur bir yolculuğa çıkar. Yol…",
+   "category": "family",
+   "tags": [
+    "Çocuk Tiyatrosu"
+   ],
+   "startsAt": "2027-01-23T14:00:00+03:00",
+   "venue": {
+    "name": "Elya Center Avm",
+    "district": "Çankaya",
+    "address": "Konutkent, Dumlupınar Blv. No:399"
+   },
+   "offers": [
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/329028/karlar-ulkesi"
+    }
+   ],
+   "updatedAt": "2026-12-25T18:46:04Z"
   },
   {
    "id": "bx-6MN07",
@@ -8811,7 +8590,29 @@
      "price": 335.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
+  },
+  {
+   "id": "eio-329016",
+   "title": "Buz Devri",
+   "summary": "Buzullar yaklaşırken herkes sıcak diyarlara göç etmeye çalışıyor. Huysuz mamut Manny ile konuşkan miskin Sid’in yolu ise ailesinden ayrı düşmüş bir bebekle kesişiyor. Bebeği ailesine ulaştırmak için…",
+   "category": "family",
+   "tags": [
+    "Çocuk Tiyatrosu"
+   ],
+   "startsAt": "2027-01-23T16:00:00+03:00",
+   "venue": {
+    "name": "Elya Center Avm",
+    "district": "Çankaya",
+    "address": "Konutkent, Dumlupınar Blv. No:399"
+   },
+   "offers": [
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/329016/buz-devri"
+    }
+   ],
+   "updatedAt": "2026-12-25T18:41:04Z"
   },
   {
    "id": "bx-6ZE00",
@@ -8891,7 +8692,7 @@
      "url": "https://ankaragucu.org.tr/fikstur/"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-60039",
@@ -8942,7 +8743,7 @@
      "price": 1430.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6BR04",
@@ -8962,7 +8763,7 @@
      "price": 1650.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6MN08",
@@ -8982,7 +8783,7 @@
      "price": 1620.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6SK26",
@@ -9002,7 +8803,7 @@
      "price": 1120.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "eio-324389",
@@ -9044,7 +8845,7 @@
      "price": 2052.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6MU00",
@@ -9065,7 +8866,7 @@
      "price": 672.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6VV01",
@@ -9138,7 +8939,7 @@
      "price": 600.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "eio-326187",
@@ -9184,7 +8985,7 @@
      "price": 864.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-57RB5",
@@ -9204,7 +9005,7 @@
      "price": 335.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6VF05",
@@ -9212,7 +9013,8 @@
    "summary": "Aladdin’in Sihirli Lambası Aladdin’in tesadüfen bulduğu sihirli bir lamba, onu hayallerinin ötesinde büyülü bir maceraya sürükler. Lambadan çıkan cin ile birlikte heyecan dolu bir yolculuğa çıkan…",
    "category": "family",
    "tags": [
-    "Çocuk Gelişimi"
+    "Çocuk Gelişimi",
+    "Çocuk Tiyatrosu"
    ],
    "startsAt": "2027-01-24T16:00:00+03:00",
    "venue": {
@@ -9225,9 +9027,16 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6VF05/TURKIYE/tr/family-aladdin-in-sihirli-lambasi-24-01-2027-ankara",
      "price": 250.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/329062/aladdinin-sihirli-lambasi"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-25T19:33:13Z",
+   "aliases": [
+    "eio-329062"
+   ]
   },
   {
    "id": "bx-60048",
@@ -9247,7 +9056,7 @@
      "price": 600.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-60014",
@@ -9362,7 +9171,7 @@
      "price": 1195.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-69O02",
@@ -9444,7 +9253,7 @@
      "price": 330.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6HM01",
@@ -9495,7 +9304,7 @@
      "price": 1300.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "tvf-20270126-ziraat-bankkart-dinamo-bucuresti-rou",
@@ -9512,7 +9321,7 @@
      "url": "https://tvf.org.tr/"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-66F00",
@@ -9594,7 +9403,7 @@
      "price": 981.9
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6FN05",
@@ -9614,7 +9423,7 @@
      "price": 1320.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6VV23",
@@ -9665,7 +9474,7 @@
      "price": 990.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6MG05",
@@ -9809,7 +9618,7 @@
      "price": 935.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6YBB2",
@@ -9999,26 +9808,6 @@
    ]
   },
   {
-   "id": "bx-6RS09",
-   "title": "7 Kocalı Hürmüz",
-   "summary": "Türk komedya geleneğinin efsane hikayesi \"7 Kocalı Hürmüz\" seyircisiyle buluşuyor! Türk komedya geleneğinin efsane hikayesi Yedi Kocalı Hürmüz yeniden sizlerle. 1800’lü yılların sonlarında İstanbul…",
-   "category": "stage",
-   "startsAt": "2027-01-29T19:30:00+03:00",
-   "venue": {
-    "name": "Yenimahalle Nazım Hikmet K.M - Yıldız Kenter Tiyatro Salonu",
-    "district": "Yenimahalle"
-   },
-   "isFree": false,
-   "offers": [
-    {
-     "source": "Biletix",
-     "url": "https://www.biletix.com/etkinlik/6RS09/TURKIYE/tr/art-7-kocali-hurmuz-29-01-2027-ankara",
-     "price": 684.0
-    }
-   ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
-  },
-  {
    "id": "bx-6LW15",
    "title": "Mahşer-i Cümbüş",
    "summary": "Türkiye’de modern doğaçlama tiyatronun öncüsü olan Mahşer-i Cümbüş, tiyatroseverler ile buluşmaya devam ediyor. 2001 yılı Mayıs ayında Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi Tiyatro…",
@@ -10036,7 +9825,7 @@
      "price": 1372.5
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6MS12",
@@ -10056,7 +9845,7 @@
      "price": 672.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "eio-324648",
@@ -10248,7 +10037,7 @@
      "url": "https://tvf.org.tr/lig/sultanlar-ligi"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6AST2",
@@ -10268,7 +10057,7 @@
      "price": 487.5
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6LW17",
@@ -10288,7 +10077,7 @@
      "price": 1372.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6BO04",
@@ -10308,7 +10097,7 @@
      "price": 1250.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6DT05",
@@ -10328,7 +10117,7 @@
      "price": 910.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "eio-324390",
@@ -10485,7 +10274,7 @@
      "price": 784.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-60050",
@@ -10567,7 +10356,7 @@
      "price": 572.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6MS05",
@@ -10587,7 +10376,7 @@
      "price": 672.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-5AI44",
@@ -10694,7 +10483,7 @@
      "price": 1100.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-52S37",
@@ -10714,7 +10503,7 @@
      "price": 600.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6ANL6",
@@ -10734,7 +10523,7 @@
      "price": 660.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6VV15",
@@ -11002,7 +10791,7 @@
      "price": 1136.25
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6BY26",
@@ -11022,7 +10811,7 @@
      "price": 2000.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6VV04",
@@ -11104,7 +10893,7 @@
      "price": 1944.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6YSMR",
@@ -11124,7 +10913,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6LW02",
@@ -11204,7 +10993,7 @@
      "url": "https://ankaragucu.org.tr/fikstur/"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6VV05",
@@ -11526,7 +11315,7 @@
      "price": 1320.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6BK00",
@@ -11577,7 +11366,7 @@
      "price": 1100.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6VV26",
@@ -11659,7 +11448,7 @@
      "price": 487.5
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6MV05",
@@ -11679,7 +11468,7 @@
      "price": 1125.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6VV16",
@@ -11717,10 +11506,14 @@
    "title": "Hisleri Harika - Frida Kahlo’nun Hayvanları (5-7 Yaş)",
    "summary": "Hisleri Harika yürütücülüğünde gerçekleştirilecek olan atölyede çocuklar, hayat hikayesindeki zorluklara rağmen yaşam enerjisini koruyan ve bunu cesaretle eserlerine yansıtan Frida Kahlo’dan ilham…",
    "category": "family",
+   "tags": [
+    "Sanat"
+   ],
    "startsAt": "2027-02-21T12:00:00+03:00",
    "venue": {
     "name": "Erimtan Arkeoloji ve Sanat Müzesi",
-    "district": "Altındağ"
+    "district": "Altındağ",
+    "address": "Kale Mahallesi, Gözcü Sokak, No: 10"
    },
    "isFree": false,
    "offers": [
@@ -11728,19 +11521,30 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/66F08/TURKIYE/tr/other-hisleri-harika-frida-kahlonun-hayvanlari-5-7-yas-21-02-2027-ankara",
      "price": 1080.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/314677/hisleri-harika-frida-kahlonun-hayvanlari-5-7-yas"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-10-21T23:18:24Z",
+   "aliases": [
+    "eio-314677"
+   ]
   },
   {
    "id": "bx-66F09",
    "title": "Hisleri Harika - Louise Bourgeois: Nelere Bağlıyız?  (8-12 Yaş)",
    "summary": "Hisleri Harika yürütücülüğünde gerçekleştirilecek olan atölyede çocuklar, Louise Bourgeois’nın iplik, kumaş ve tekstil malzemeleriyle kurduğu dünyayı keşfeder; iplerin yalnızca bir malzeme değil…",
    "category": "family",
+   "tags": [
+    "Sanat"
+   ],
    "startsAt": "2027-02-21T14:00:00+03:00",
    "venue": {
     "name": "Erimtan Arkeoloji ve Sanat Müzesi",
-    "district": "Altındağ"
+    "district": "Altındağ",
+    "address": "Kale Mahallesi, Gözcü Sokak, No: 10"
    },
    "isFree": false,
    "offers": [
@@ -11748,9 +11552,16 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/66F09/TURKIYE/tr/other-hisleri-harika-louise-bourgeois-nelere-bagliyiz-8-12-yas-21-02-2027-ankara",
      "price": 1080.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/314680/hisleri-harika-louise-bourgeois-nelere-bagliyiz-8-12-yas"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-10-21T23:20:37Z",
+   "aliases": [
+    "eio-314680"
+   ]
   },
   {
    "id": "bx-6YSMZ",
@@ -11770,7 +11581,7 @@
      "price": 750.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "agc-20270224-fethiyespor",
@@ -11788,7 +11599,27 @@
      "url": "https://ankaragucu.org.tr/fikstur/"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
+  },
+  {
+   "id": "bx-6RS09",
+   "title": "7 Kocalı Hürmüz",
+   "summary": "Türk komedya geleneğinin efsane hikayesi \"7 Kocalı Hürmüz\" seyircisiyle buluşuyor! Türk komedya geleneğinin efsane hikayesi Yedi Kocalı Hürmüz yeniden sizlerle. 1800’lü yılların sonlarında İstanbul…",
+   "category": "stage",
+   "startsAt": "2027-02-26T19:30:00+03:00",
+   "venue": {
+    "name": "Yenimahalle Nazım Hikmet K.M - Yıldız Kenter Tiyatro Salonu",
+    "district": "Yenimahalle"
+   },
+   "isFree": false,
+   "offers": [
+    {
+     "source": "Biletix",
+     "url": "https://www.biletix.com/etkinlik/6RS09/TURKIYE/tr/art-7-kocali-hurmuz-26-02-2027-ankara",
+     "price": 684.0
+    }
+   ],
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6HAY2",
@@ -11808,7 +11639,7 @@
      "price": 1425.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6VV19",
@@ -11859,7 +11690,7 @@
      "price": 487.5
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6YSMT",
@@ -11879,7 +11710,7 @@
      "price": 900.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6VV21",
@@ -11930,7 +11761,7 @@
      "price": 474.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6YSMN",
@@ -11950,7 +11781,7 @@
      "price": 900.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6HM04",
@@ -12001,7 +11832,7 @@
      "price": 1320.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6HM00",
@@ -12052,7 +11883,7 @@
      "price": 1540.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6VV18",
@@ -12101,7 +11932,7 @@
      "url": "https://ankaragucu.org.tr/fikstur/"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-5LN11",
@@ -12140,10 +11971,14 @@
    "title": "Çelik",
    "summary": "Çelik, 12 Mart akşamı Jolly Joker Ankara sahnesinde. Sahne Önü (VIP) - İkramlı * Sahne önünde yer alan ilk 3 sıra bistroların bulunduğu alanı kapsar. * Ücrete 1 Şişe İmport içecek, meyve,çerez ve…",
    "category": "concert",
+   "tags": [
+    "Pop Müzik"
+   ],
    "startsAt": "2027-03-12T21:00:00+03:00",
    "venue": {
     "name": "Jolly Joker Ankara",
-    "district": "Kavaklıdere"
+    "district": "Kavaklıdere",
+    "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
    "isFree": false,
    "offers": [
@@ -12151,9 +11986,16 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6VV29/TURKIYE/tr/music-celik-12-03-2027-ankara",
      "price": 1140.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/329093/celik"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-25T20:34:03Z",
+   "aliases": [
+    "eio-329093"
+   ]
   },
   {
    "id": "eio-325344",
@@ -12367,7 +12209,7 @@
      "price": 1375.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6HM05",
@@ -12523,7 +12365,7 @@
      "url": "https://ankaragucu.org.tr/fikstur/"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "eio-325352",
@@ -12565,7 +12407,7 @@
      "price": 1080.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-66F11",
@@ -12585,7 +12427,27 @@
      "price": 1080.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
+  },
+  {
+   "id": "bx-6KMG7",
+   "title": "Herkes Kocama Benziyor",
+   "summary": "Sahnelendiği her şehirde adından büyük bir övgüyle söz ettiren 2 büyük ödüllü “Herkes Kocama Benziyor”, 4. sezonunda Pınar Güntürkün’ün muhteşem performansıyla Antalya izleyicisiyle buluşuyor. “Yok…",
+   "category": "stage",
+   "startsAt": "2027-03-21T20:00:00+03:00",
+   "venue": {
+    "name": "Ankara Sanat Tiyatrosu",
+    "district": "Bilkent"
+   },
+   "isFree": false,
+   "offers": [
+    {
+     "source": "Biletix",
+     "url": "https://www.biletix.com/etkinlik/6KMG7/TURKIYE/tr/art-herkes-kocama-benziyor-21-03-2027-ankara",
+     "price": 1320.0
+    }
+   ],
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6OR35",
@@ -12605,7 +12467,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6VV25",
@@ -12686,7 +12548,7 @@
      "price": 1895.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6OR07",
@@ -12706,7 +12568,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6PE13",
@@ -12726,7 +12588,7 @@
      "price": 1610.75
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "eio-325355",
@@ -12799,7 +12661,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6ODDI",
@@ -12819,7 +12681,7 @@
      "price": 880.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6PE14",
@@ -12839,17 +12701,21 @@
      "price": 1995.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6VV30",
    "title": "Cem Adrian",
    "summary": "Cem Adrian, 26 Mart akşamı Jolly Joker Ankara sahnesinde. Cem Adrian, eşsiz sahnesiyle dinleyicilerin kalbinde iz bırakmaya devam ediyor. “Kül”, “Sen Benim Şarkılarımsın”, “Herkes Gider mi?”…",
    "category": "concert",
+   "tags": [
+    "Pop Müzik"
+   ],
    "startsAt": "2027-03-26T21:00:00+03:00",
    "venue": {
     "name": "Jolly Joker Ankara",
-    "district": "Kavaklıdere"
+    "district": "Kavaklıdere",
+    "address": "KIZILAY, Kavaklıdere Mah. Kızılırmak Cad. No: 14"
    },
    "isFree": false,
    "offers": [
@@ -12857,9 +12723,16 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/6VV30/TURKIYE/tr/music-cem-adrian-26-03-2027-ankara",
      "price": 1995.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/329104/cem-adrian"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-25T20:50:04Z",
+   "aliases": [
+    "eio-329104"
+   ]
   },
   {
    "id": "bx-6PE15",
@@ -12879,7 +12752,7 @@
      "price": 1695.75
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-67R00",
@@ -12930,7 +12803,7 @@
      "price": 1695.75
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6SFR0",
@@ -13012,7 +12885,7 @@
      "price": 1695.75
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "agc-20270328-ekinciler-i-skenderunspor-a-s",
@@ -13030,7 +12903,7 @@
      "url": "https://ankaragucu.org.tr/fikstur/"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6PE27",
@@ -13050,7 +12923,7 @@
      "price": 1495.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6PE18",
@@ -13070,7 +12943,7 @@
      "price": 1695.75
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6FSP6",
@@ -13090,7 +12963,7 @@
      "price": 1375.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6MO19",
@@ -13203,7 +13076,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-5CNG2",
@@ -13254,7 +13127,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6VV22",
@@ -13274,7 +13147,7 @@
      "price": 1710.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "agc-20270411-erzincan-futbol-yatirimlari-a-s",
@@ -13292,7 +13165,7 @@
      "url": "https://ankaragucu.org.tr/fikstur/"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6FSP5",
@@ -13312,7 +13185,7 @@
      "price": 1100.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6AHMB",
@@ -13332,7 +13205,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-66F12",
@@ -13351,7 +13224,7 @@
      "price": 1080.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-66F13",
@@ -13371,7 +13244,7 @@
      "price": 1080.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-66F04",
@@ -13515,7 +13388,7 @@
      "price": 1710.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "agc-20270424-52-orduspor-fk",
@@ -13533,17 +13406,22 @@
      "url": "https://ankaragucu.org.tr/fikstur/"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-5HMBV",
    "title": "Kaan Tangöze",
    "summary": "Kaan Tangöze’nin sesini ilk kez duyan biri, muhtemelen onu başka bir şarkıcıyla kolay kolay karıştırmaz. Hafif çatallı, yer yer konuşmaya yaklaşan, bazen de bir anda yükselip sertleşen vokali yıllar…",
    "category": "concert",
+   "tags": [
+    "Rock Müzik"
+   ],
    "startsAt": "2027-04-24T22:00:00+03:00",
+   "endsAt": "2027-04-25T00:00:00+03:00",
    "venue": {
     "name": "SoldOut Ankara",
-    "district": "Çankaya"
+    "district": "Çankaya",
+    "address": "Tunus Cad. No:66 Kavaklıdere"
    },
    "isFree": false,
    "offers": [
@@ -13551,9 +13429,16 @@
      "source": "Biletix",
      "url": "https://www.biletix.com/etkinlik/5HMBV/TURKIYE/tr/music-kaan-tangoze-24-04-2027-ankara",
      "price": 750.0
+    },
+    {
+     "source": "etkinlik.io",
+     "url": "https://etkinlik.io/etkinlik/324454/kaan-tangoze"
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-25T21:16:02Z",
+   "aliases": [
+    "eio-324454"
+   ]
   },
   {
    "id": "bx-6BD07",
@@ -13573,7 +13458,7 @@
      "price": 770.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6JB10",
@@ -13593,7 +13478,7 @@
      "price": 2260.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6VV14",
@@ -13613,7 +13498,7 @@
      "price": 675.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6PDNE",
@@ -13633,7 +13518,7 @@
      "price": 1150.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6JB11",
@@ -13653,7 +13538,27 @@
      "price": 2260.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
+  },
+  {
+   "id": "bx-6FU13",
+   "title": "Sefa Doğanay - Tek mi Sandınız?",
+   "summary": "Sefa Doğanay Show, Fuego organizasyonu ile sevenleriyle buluşuyor... Güzel sesi ve eşsiz taklit yeteneği ile milyonları ekrana bağlayan Sefa Doğanay, stand-up gösterisiyle hayranlarıyla buluşuyor.",
+   "category": "standup",
+   "startsAt": "2027-05-08T20:00:00+03:00",
+   "venue": {
+    "name": "Etimesgut Belediyesi Korkut Ata Kültür ve Kongre Merkezi",
+    "district": "Etimesgut"
+   },
+   "isFree": false,
+   "offers": [
+    {
+     "source": "Biletix",
+     "url": "https://www.biletix.com/etkinlik/6FU13/TURKIYE/tr/art-sefa-doganay-tek-mi-sandiniz-08-05-2027-ankara",
+     "price": 1050.0
+    }
+   ],
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-66F05",
@@ -13673,7 +13578,7 @@
      "price": 1100.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6RG02",
@@ -13693,7 +13598,7 @@
      "price": 1000.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-66F14",
@@ -13713,7 +13618,7 @@
      "price": 1080.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-66F15",
@@ -13733,7 +13638,7 @@
      "price": 1080.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6X004",
@@ -13753,7 +13658,7 @@
      "price": 2000.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6EP01",
@@ -13773,7 +13678,7 @@
      "price": 1950.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-66F16",
@@ -13793,7 +13698,7 @@
      "price": 1080.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-66F17",
@@ -13813,7 +13718,7 @@
      "price": 1080.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-5X026",
@@ -13833,7 +13738,7 @@
      "price": 1120.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   },
   {
    "id": "bx-6BLA0",
@@ -13853,7 +13758,7 @@
      "price": 1350.0
     }
    ],
-   "updatedAt": "2026-12-25T04:00:08+03:00"
+   "updatedAt": "2026-12-26T04:00:09+03:00"
   }
  ]
 }
